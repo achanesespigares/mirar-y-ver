@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mirar y ver · la colección</title>
+<meta name="claude:search" content="Portada de la colección Mirar y ver: cuadro comparativo de doce lenguajes de programación: una cuadrícula panorámica que responde, lenguaje por lenguaje, a ocho preguntas como quién libera la memoria o qué pasa cuando algo falla, con cada casilla coloreada según quién se encarga. Debajo, las cifras medidas al contar las palabras del Quijote y una ficha por lenguaje con cuándo elegirlo. Estilo sobrio en vino y gris.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Arimo:wght@400;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171214);--ink:light-dark(#111,#eee6e8);--mute:light-dark(#6B6B6B,#a89da0);--vino:light-dark(#7A1F36,#c9576f);--oscuro:light-dark(#5A1628,#2a1419);--suave:light-dark(#F6F0EE,#241b1d);--rosa:light-dark(#ecd6dc,#4a2a32);--gris:light-dark(#6B6B6B,#5d5759);--linea:light-dark(#e4dadc,#3a2f32)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Arimo,"Liberation Sans",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Arial,sans-serif;line-height:1.1;margin:0}
+a{color:var(--vino)}code{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.92em;overflow-wrap:anywhere}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}.scroll{overflow-x:auto}
+section{padding:44px 0}section+section{border-top:1px solid var(--linea)}
+h2{font-size:clamp(24px,3.4vw,34px);margin-bottom:10px}.lead{max-width:68ch;color:var(--mute);margin:0 0 22px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:#5A1628;color:#fff;padding:38px 0 34px}
+header h1{font-size:clamp(32px,5vw,52px);font-weight:800;max-width:18ch}
+header p{max-width:64ch;margin:14px 0 0;color:#eddde1}
+.sello{display:inline-block;margin-bottom:14px;padding:3px 10px;border:1px solid #c99aa6;border-radius:20px;font-size:13px;color:#f3e4e8}
+</style>
+<header><div class="w">
+<span class="sello">Mirar y ver · la colección · AC Institut</span>
+<h1>Doce lenguajes, ocho preguntas</h1>
+<p>El mismo problema, resuelto en los doce libros de la colección. Cada casilla resume lo que dice un capítulo y enlaza con él. El color dice quién se encarga: tú a mano, el compilador antes de ejecutar, o el programa mientras corre.</p>
+</div></header>
+
+<style>
+.leyenda{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 18px;font-size:14px}
+.leyenda span{display:inline-flex;align-items:center;gap:7px}
+.leyenda i{width:18px;height:14px;border-radius:3px;display:inline-block}
+.m{background:var(--gris);color:#fff}.c{background:var(--vino);color:#fff}.e{background:var(--rosa);color:var(--ink)}
+.n{background:transparent;color:var(--mute)}.p{background:transparent;color:var(--mute);outline:1.5px dashed var(--mute);outline-offset:-3px}
+table.mapa{border-collapse:separate;border-spacing:4px;min-width:1180px;width:100%;table-layout:fixed}
+.mapa tbody th{vertical-align:middle}.mapa th{font:700 13px/1.2 Montserrat,Arial,sans-serif;text-align:left;vertical-align:bottom;padding:4px 6px}
+.mapa thead th a{color:var(--ink);text-decoration:none;font-size:14px}.mapa thead small{display:block;font:400 11px Arimo,sans-serif;color:var(--mute);margin-bottom:3px}
+.mapa tbody th{position:sticky;left:0;background:var(--bg);width:170px;font-size:14px;z-index:1}
+.mapa td{border-radius:6px;padding:7px 8px;font-size:13px;overflow-wrap:anywhere;hyphens:auto;line-height:1.3;vertical-align:top;height:66px}
+.mapa td a{color:inherit;text-decoration:none;display:block}.mapa td a:hover{text-decoration:underline}
+.mapa col.prim{width:170px}
+@media(max-width:600px){.mapa tbody th,.mapa col.prim{width:112px;font-size:12.5px}}
+.nota{font-size:14px;color:var(--mute);margin-top:14px;max-width:80ch}
+</style>
+<section id="mapa"><div class="w">
+<h2>La fotografía panorámica</h2>
+<p class="lead">Leída por filas, cada pregunta muestra a la vez la arquitectura de cada lenguaje: dónde decide el compilador, dónde decide el programa en marcha, y dónde te deja a ti.</p>
+<div class="leyenda">
+<span><i class="m"></i>A mano: te encargas tú</span>
+<span><i class="c"></i>Antes de ejecutar: lo vigila el compilador</span>
+<span><i class="e"></i>Al ejecutar: lo resuelve el programa en marcha</span>
+<span><i class="n" style="outline:1px solid var(--linea)"></i>No aplica o el libro no lo trata</span>
+<span><i class="p"></i>Pendiente de comprobar en el repaso</span>
+</div>
+<div class="scroll"><table class="mapa" id="tabla"></table></div>
+<p class="nota">Las casillas de borde discontinuo son lo que hoy no puedo respaldar con un capítulo concreto. El repaso de puentes las rellena o las deja en blanco. Ese hueco es justo la lista de trabajo.</p>
+</div></section>
+
+<style>
+.dos{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:34px}
+@media(max-width:860px){.dos{grid-template-columns:minmax(0,1fr)}}
+.barras{display:grid;gap:9px}
+.fila{display:grid;grid-template-columns:92px minmax(0,1fr) 84px;align-items:center;gap:10px;font-size:14px}
+.fila b{font-family:Montserrat,sans-serif}.pista{position:relative;height:24px;background:var(--suave);border-radius:4px}
+.pista span{position:absolute;inset:0 auto 0 0;background:var(--vino);border-radius:4px}
+.pista em{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--ink);border-radius:2px}
+.fila output{text-align:right;font-family:"IBM Plex Mono",monospace;font-size:13px}
+.eje{display:grid;grid-template-columns:92px minmax(0,1fr) 84px;gap:10px;font-size:12px;color:var(--mute)}
+.eje div{display:flex;justify-content:space-between}
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:26px}
+.cifras div{background:var(--suave);border-radius:8px;padding:12px 14px}
+.cifras strong{display:block;font:800 28px/1.1 Montserrat,sans-serif;color:var(--vino)}
+.cifras span{font-size:13px;color:var(--mute)}
+.atrapa{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.atrapa li{padding:12px 14px;border:1px solid var(--linea);border-radius:8px;font-size:15px}
+.atrapa b{font-family:Montserrat,sans-serif}
+h3{font-size:18px;margin:0 0 12px}
+</style>
+<section id="medido"><div class="w">
+<h2>Lo medido: contar las palabras del Quijote</h2>
+<p class="lead">Seis libros resuelven el mismo problema, con el mismo texto y las mismas reglas, y todos llegan a la misma salida: 383 633 palabras, 22 943 distintas. Ningún dato de esta sección es una opinión.</p>
+<div class="dos">
+<div>
+<h3>Tiempo de la mejor versión con un solo hilo</h3>
+<div class="barras" id="barras"></div>
+<div class="eje" aria-hidden="true"><span></span><div><span>10 ms</span><span>100 ms</span><span>1 s</span><span>10 s</span><span>100 s</span></div><span></span></div>
+<p class="nota">Escala logarítmica. La raya negra marca la versión con dos hilos. Cada libro mide en su máquina (un Xeon de dos núcleos), y no todos miden lo mismo: unos incluyen la lectura del archivo y otros no. Sirve para ver órdenes de magnitud, no para una carrera.</p>
+<div class="cifras" id="cifras"></div>
+</div>
+<div>
+<h3>Lo que atrapa cada uno</h3>
+<ul class="atrapa" id="atrapa"></ul>
+</div>
+</div>
+</div></section>
+
+<style>
+.pestanas{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.pestanas button{font:600 14px Montserrat,sans-serif;min-height:44px;padding:8px 14px;border-radius:22px;border:1.5px solid var(--linea);background:var(--bg);color:var(--ink);cursor:pointer}
+.pestanas button[aria-selected=true]{background:var(--vino);border-color:var(--vino);color:#fff}
+.pestanas button.vacia{border-style:dashed;color:var(--mute)}
+.pestanas button:focus-visible{outline:3px solid var(--vino);outline-offset:2px}
+.ficha{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media(max-width:760px){.ficha{grid-template-columns:minmax(0,1fr)}}
+.ficha>div{border-radius:10px;padding:18px 20px}
+.si{background:var(--suave)}.no{border:1px solid var(--linea)}
+.ficha h3{font-size:20px}.ficha ul{margin:0;padding-left:18px}.ficha li{margin-bottom:10px}
+.ficha li small{display:block;color:var(--mute);font-size:13px}
+.coste{grid-column:1/-1;border:1px solid var(--linea)}
+.porhacer{border:1.5px dashed var(--mute);border-radius:10px;padding:22px;color:var(--mute);max-width:70ch}
+</style>
+<section id="fichas"><div class="w">
+<h2>Una ficha por lenguaje</h2>
+<p class="lead">Después del mapa, la lente gran angular: para cada lenguaje, cuándo elegirlo y cuándo no, siempre con el dato que lo respalda. La de Rust ya está escrita; las otras once están en preparación.</p>
+<div class="pestanas" role="tablist" id="pestanas"></div>
+<div id="ficha" role="tabpanel"></div>
+</div></section>
+
+<style>
+footer{background:var(--suave);padding:30px 0;font-size:14px;color:var(--mute)}
+footer p{margin:0 0 8px;max-width:80ch}
+</style>
+<footer><div class="w">
+<p><strong>Fuentes:</strong> los doce libros de la colección «Mirar y ver · cómo piensa tu código» (AC Institut), en <code>c</code>, <code>cpp</code>, <code>rust</code>, <code>go</code>, <code>haskell</code>, <code>python</code>, <code>r</code>, <code>julia</code>, <code>matlab</code>, <code>sage</code>, <code>lean</code> y <code>sql</code>.antonychanes.com. Las cifras de «contar palabras» salen de los capítulos <code>/capitulos/palabras</code> de C, C++, Rust, Go y Haskell.</p>
+<p>Primera versión, diciembre de 2026. Las casillas pendientes y las fichas que faltan se completan en el repaso de puentes de cada libro.</p>
+</div></footer>
+
+<script>
+{
+const L=[
+ ['C','c','sistemas'],['C++','cpp','sistemas'],['Rust','rust','sistemas'],['Go','go','sistemas'],
+ ['Haskell','haskell','funcional'],['Python','python','datos'],['R','r','datos'],['Julia','julia','datos'],
+ ['MATLAB','matlab','datos'],['SageMath','sage','matemáticas'],['Lean 4','lean','matemáticas'],['SQL','sql','consultas']];
+const web=s=>'https://'+s+'.antonychanes.com';
+// [texto, tipo, ruta]  tipo: m a mano · c antes de ejecutar · e al ejecutar · n no aplica · p pendiente
+const F=[
+['¿Cómo llega a ejecutarse?',[
+ ['gcc lo traduce a código máquina','c','compilar'],['Se compila a código máquina','c','compilar'],['rustc da un ejecutable','c','compilar'],['go build da un binario','c','compilar'],
+ ['GHC compila; ghci para probar','c','ghci'],['Un intérprete de bytecode','e','como-funciona-python'],['Intérprete','p'],['Compila al vuelo, con LLVM','e','rendimiento'],
+ ['Intérprete con JIT','p'],['Un preparador, y debajo Python','e','preparador'],['Comprueba al compilar','p'],['Dices qué; el motor decide cómo','p']]],
+['¿Quién libera la memoria?',[
+ ['Tú: malloc y free','m','malloc'],['El destructor, al salir del ámbito','c','destructor'],['El dueño; lo vigila el compilador','c','propiedad'],['El recolector','e','recolector'],
+ ['El recolector; nada cambia','e','nombres'],['El recolector; b = a son dos nombres','e','variables-asignacion'],['Copia al modificar','p'],['El recolector','e','memoria'],
+ ['Copia al escribir','e','copia-al-escribir'],['El de Python','p'],['—','p'],['El motor','n']]],
+['El valor que falta',[
+ ['NULL: compruébalo tú','m','malloc'],['std::optional','c','opcional'],['Option: hay que abrirlo','c','option'],['nil','p'],
+ ['Maybe','c','maybe-either'],['None','p'],['NA, que se contagia','p'],['missing','p'],
+ ['NaN o missing','p'],['—','p'],['Option','p'],['NULL y la lógica de tres valores','e','where']]],
+['Cuando algo falla',[
+ ['Códigos de salida','m','funciones'],['Excepciones','e','excepciones'],['Result y el operador ?','c','option'],['if err != nil','m','errores'],
+ ['Either, en el tipo','c','maybe-either'],['Excepciones','e','excepciones'],['stop y tryCatch','e','errores-pruebas'],['Excepciones','e','errores-pruebas'],
+ ['try y catch','e','errores-pruebas'],['Las de Python','p'],['—','p'],['La restricción rechaza la fila','e','restricciones']]],
+['Un nombre, muchos tipos',[
+ ['No hay','n'],['Plantillas y virtual','c','plantillas'],['Traits','c','traits'],['Interfaces y genéricos','c','interfaces'],
+ ['Clases de tipos','c','clases'],['Clases; si anda como un pato…','p'],['S3: según la clase','e','objetos'],['Despacho múltiple','e','despacho-multiple'],
+ ['Clases','p'],['Padres y coerción','e','padres'],['Clases de tipos','p'],['No aplica','n']]],
+['Varias cosas a la vez',[
+ ['Fuera del libro','n'],['std::thread; la carrera es indefinida','m','hilos'],['Una carrera de datos no compila','c','hilos'],['Goroutines; -race la ve al ejecutar','e','goroutines'],
+ ['STM: transacciones en memoria','c','stm'],['—','p'],['—','n'],['Hilos y procesos','e','paralelismo'],
+ ['—','p'],['—','n'],['—','n'],['Transacciones y aislamiento','e','transacciones']]],
+['¿Cómo sabes que funciona?',[
+ ['Pruebas y sanitizers','e','sanitizers'],['Pruebas con Catch2','e','pruebas'],['cargo test','e','pruebas'],['go test','e','pruebas'],
+ ['Demostrar y QuickCheck','c','quickcheck'],['Probar y depurar','e','probar-y-depurar'],['Pruebas','e','errores-pruebas'],['Pruebas','e','errores-pruebas'],
+ ['Pruebas','e','errores-pruebas'],['Doctests','e','doctests-cython'],['Se demuestra: si compila, es verdad','c','proposiciones'],['Pruebas','e','pruebas']]],
+['Hablar con otro lenguaje',[
+ ['La puerta común de todos','p'],['extern "C" y pybind11','p'],['PyO3: un módulo de Python','c','modulo'],['cgo','m','medir#id-9-cruzar-a-c-cgo'],
+ ['FFI','p'],['Módulos e import','e','modulos'],['—','p'],['El problema de los dos lenguajes','p'],
+ ['—','p'],['Cython','c','doctests-cython'],['No aplica','n'],['Desde Python y R','e','python-r']]]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const t=document.getElementById('tabla');
+t.innerHTML='<colgroup><col class="prim">'+L.map(()=>'<col>').join('')+'</colgroup><thead><tr><th></th>'+
+ L.map(([n,s,f])=>`<th scope="col"><small>${f}</small><a href="${web(s)}">${esc(n)}</a></th>`).join('')+'</tr></thead><tbody>'+
+ F.map(([q,cs])=>'<tr><th scope="row">'+esc(q)+'</th>'+cs.map(([x,k,r],i)=>{
+  const txt=esc(x);const tit=k==='p'?' title="Pendiente de comprobar"':'';
+  return `<td class="${k}"${tit}>${r?`<a href="${web(L[i][1])}/capitulos/${r}">${txt}</a>`:txt}</td>`}).join('')+'</tr>').join('')+'</tbody>';
+
+// contar palabras · ms medidos en cada libro
+const B=[['C++',24.0,22,'cpp'],['Go',23.7,16.7,'go'],['Rust',25.8,15.7,'rust'],['C',29.4,null,'c'],['Haskell',190,125,'haskell'],['Python',280,null,'python'],['Lean 4',30000,null,'lean']];
+const pos=v=>(Math.log10(v)-1)/4*100;
+document.getElementById('barras').innerHTML=B.map(([n,v,h])=>`<div class="fila"><b>${n}</b><div class="pista"><span style="width:${pos(v)}%"></span>${h?`<em style="left:calc(${pos(h)}% - 1px)" title="Con dos hilos: ${String(h).replace('.',',')} ms"></em>`:''}</div><output>${v>=1000?Math.round(v/1000)+' s':String(v).replace('.',',')+' ms'}</output></div>`).join('');
+const C=[['18','líneas en Rust; 173 en C, 106 en C++, 7 en Python'],['28','reservas de memoria en Rust sin copias; 383 660 copiando cada palabra'],['45 918','reservas en C, todas liberadas (Valgrind)'],['3,7 MiB','en Go con el iterador; 43,6 MiB con la lista de FieldsFunc']];
+document.getElementById('cifras').innerHTML=C.map(([a,b])=>`<div><strong>${a}</strong><span>${b}</span></div>`).join('');
+const A=[['Rust','rechaza un archivo que no es UTF-8 válido al leerlo; Go no lo comprueba.','rust','palabras'],
+ ['Go','con dos goroutines y un mapa sin candado, el programa muere en ejecución («concurrent map writes»). -race lo ve; go vet, no.','go','palabras'],
+ ['Rust','el mismo error, una carrera de datos, no llega a compilar.','rust','hilos'],
+ ['Lean 4','su isAlpha solo reconoce letras ASCII: con «á» corta la palabra y el resultado cambia.','haskell','palabras'],
+ ['La tubería de McIlroy','tr trabaja con bytes, no con letras: cuenta 410 289 palabras en lugar de 383 633.','cpp','palabras']];
+document.getElementById('atrapa').innerHTML=A.map(([n,x,s,r])=>`<li><b>${n}:</b> ${esc(x)} <a href="${web(s)}/capitulos/${r}">Capítulo</a></li>`).join('');
+
+// fichas
+const R={si:[
+ ['Necesitas la velocidad de C sin liberar la memoria a mano.','Contar el Quijote: 25,8 ms frente a 29,4 de C, en la misma máquina, con 28 reservas.','palabras'],
+ ['Repartes el trabajo en hilos y no quieres carreras de datos.','Una carrera de datos no compila. En Go, el mismo error aparece al ejecutar.','hilos'],
+ ['Quieres acelerar un trozo de un programa en Python.','Un módulo con PyO3 cuenta las palabras en 35 ms; Counter tarda 274.','modulo'],
+ ['La entrada tiene que ser texto válido.','read_to_string comprueba el UTF-8: un archivo en Latin-1 da error al leerlo.','palabras']],
+ no:[['Exploras datos o haces un prototipo.','Python lo cuenta en 7 líneas; Rust necesita 18. R, Julia y MATLAB traen tablas y gráficos.','palabras'],
+ ['Quieres demostrar que un programa es correcto, no solo probarlo.','Para eso está Lean 4: si compila, el teorema es verdad.','pruebas']],
+ coste:'Antes del primer programa con referencias hay que entender propiedad, préstamos y vidas (capítulos 6, 7 y 10).'};
+const P=document.getElementById('pestanas'),Fi=document.getElementById('ficha');
+P.innerHTML=L.map(([n,s],i)=>`<button role="tab" id="t-${s}" aria-selected="${s==='rust'}" class="${s==='rust'?'':'vacia'}" data-i="${i}">${esc(n)}</button>`).join('');
+const li=([a,b,r])=>`<li>${esc(a)}<small>${esc(b)} <a href="${web('rust')}/capitulos/${r}">Ver capítulo</a></small></li>`;
+function ver(i){
+ const [n,s]=L[i];
+ for(const b of P.children)b.setAttribute('aria-selected',b.dataset.i==i);
+ Fi.innerHTML=s==='rust'
+  ?`<div class="ficha"><div class="si"><h3>Elige Rust cuando…</h3><ul>${R.si.map(li).join('')}</ul></div><div class="no"><h3>Mejor otro cuando…</h3><ul>${R.no.map(li).join('')}</ul></div><div class="coste"><h3>Lo que cuesta</h3>${esc(R.coste)}</div></div>`
+  :`<div class="porhacer"><h3>${esc(n)}: por escribir</h3>En preparación, con el mismo molde que la de Rust: cuándo elegirlo y cuándo no, y cada frase con su dato y su capítulo en <a href="${web(s)}">${s}.antonychanes.com</a>.</div>`;
+}
+P.addEventListener('click',e=>{const b=e.target.closest('button');if(b)ver(+b.dataset.i)});
+P.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(!k)return;const i=(+document.activeElement.dataset.i+k+L.length)%L.length;P.children[i].focus();ver(i)});
+ver(2);
+}
+</script>
+</body>
+</html>
