@@ -1,0 +1,42 @@
+{
+  "nombre": "SageMath",
+  "casillas": {
+    "ejecutar": {
+      "texto": "Un preparador, y debajo Python",
+      "tipo": "e",
+      "ruta": "/capitulos/preparador"
+    },
+    "memoria": {
+      "texto": "El de Python",
+      "tipo": "p"
+    },
+    "falta": {
+      "texto": "—",
+      "tipo": "p"
+    },
+    "falla": {
+      "texto": "Las de Python",
+      "tipo": "p"
+    },
+    "tipos": {
+      "texto": "Padres y coerción",
+      "tipo": "e",
+      "ruta": "/capitulos/padres"
+    },
+    "a-la-vez": {
+      "texto": "—",
+      "tipo": "n"
+    },
+    "probar": {
+      "texto": "Doctests",
+      "tipo": "e",
+      "ruta": "/capitulos/doctests-cython"
+    },
+    "otro-lenguaje": {
+      "texto": "Cython",
+      "tipo": "c",
+      "ruta": "/capitulos/doctests-cython"
+    }
+  },
+  "ficha": null
+}

@@ -1,0 +1,41 @@
+{
+  "nombre": "R",
+  "casillas": {
+    "ejecutar": {
+      "texto": "Intérprete",
+      "tipo": "p"
+    },
+    "memoria": {
+      "texto": "Copia al modificar",
+      "tipo": "p"
+    },
+    "falta": {
+      "texto": "NA, que se contagia",
+      "tipo": "p"
+    },
+    "falla": {
+      "texto": "stop y tryCatch",
+      "tipo": "e",
+      "ruta": "/capitulos/errores-pruebas"
+    },
+    "tipos": {
+      "texto": "S3: según la clase",
+      "tipo": "e",
+      "ruta": "/capitulos/objetos"
+    },
+    "a-la-vez": {
+      "texto": "—",
+      "tipo": "n"
+    },
+    "probar": {
+      "texto": "Pruebas",
+      "tipo": "e",
+      "ruta": "/capitulos/errores-pruebas"
+    },
+    "otro-lenguaje": {
+      "texto": "—",
+      "tipo": "p"
+    }
+  },
+  "ficha": null
+}

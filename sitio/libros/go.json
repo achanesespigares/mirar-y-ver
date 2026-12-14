@@ -1,0 +1,45 @@
+{
+  "nombre": "Go",
+  "casillas": {
+    "ejecutar": {
+      "texto": "go build da un binario",
+      "tipo": "c",
+      "ruta": "/capitulos/compilar"
+    },
+    "memoria": {
+      "texto": "El recolector",
+      "tipo": "e",
+      "ruta": "/capitulos/recolector"
+    },
+    "falta": {
+      "texto": "nil",
+      "tipo": "p"
+    },
+    "falla": {
+      "texto": "if err != nil",
+      "tipo": "m",
+      "ruta": "/capitulos/errores"
+    },
+    "tipos": {
+      "texto": "Interfaces y genéricos",
+      "tipo": "c",
+      "ruta": "/capitulos/interfaces"
+    },
+    "a-la-vez": {
+      "texto": "Goroutines; -race la ve al ejecutar",
+      "tipo": "e",
+      "ruta": "/capitulos/goroutines"
+    },
+    "probar": {
+      "texto": "go test",
+      "tipo": "e",
+      "ruta": "/capitulos/pruebas"
+    },
+    "otro-lenguaje": {
+      "texto": "cgo",
+      "tipo": "m",
+      "ruta": "/capitulos/medir#id-9-cruzar-a-c-cgo"
+    }
+  },
+  "ficha": null
+}

@@ -24,8 +24,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Comprobar coleccion.json
-        run: python3 -c "import json; json.load(open('sitio/coleccion.json'))"
+      - name: Comprobar coleccion.json y los datos de cada libro
+        run: |
+          python3 -c "import json; json.load(open('sitio/coleccion.json'))"
+          python3 herramientas/comprobar.py --red
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./sitio

@@ -1,0 +1,43 @@
+{
+  "nombre": "C",
+  "casillas": {
+    "ejecutar": {
+      "texto": "gcc lo traduce a código máquina",
+      "tipo": "c",
+      "ruta": "/capitulos/compilar"
+    },
+    "memoria": {
+      "texto": "Tú: malloc y free",
+      "tipo": "m",
+      "ruta": "/capitulos/malloc"
+    },
+    "falta": {
+      "texto": "NULL: compruébalo tú",
+      "tipo": "m",
+      "ruta": "/capitulos/malloc"
+    },
+    "falla": {
+      "texto": "Códigos de salida",
+      "tipo": "m",
+      "ruta": "/capitulos/funciones"
+    },
+    "tipos": {
+      "texto": "No hay",
+      "tipo": "n"
+    },
+    "a-la-vez": {
+      "texto": "Fuera del libro",
+      "tipo": "n"
+    },
+    "probar": {
+      "texto": "Pruebas y sanitizers",
+      "tipo": "e",
+      "ruta": "/capitulos/sanitizers"
+    },
+    "otro-lenguaje": {
+      "texto": "La puerta común de todos",
+      "tipo": "p"
+    }
+  },
+  "ficha": null
+}

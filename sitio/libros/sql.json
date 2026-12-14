@@ -1,0 +1,43 @@
+{
+  "nombre": "SQL",
+  "casillas": {
+    "ejecutar": {
+      "texto": "Dices qué; el motor decide cómo",
+      "tipo": "p"
+    },
+    "memoria": {
+      "texto": "El motor",
+      "tipo": "n"
+    },
+    "falta": {
+      "texto": "NULL y la lógica de tres valores",
+      "tipo": "e",
+      "ruta": "/capitulos/where"
+    },
+    "falla": {
+      "texto": "La restricción rechaza la fila",
+      "tipo": "e",
+      "ruta": "/capitulos/restricciones"
+    },
+    "tipos": {
+      "texto": "No aplica",
+      "tipo": "n"
+    },
+    "a-la-vez": {
+      "texto": "Transacciones y aislamiento",
+      "tipo": "e",
+      "ruta": "/capitulos/transacciones"
+    },
+    "probar": {
+      "texto": "Pruebas",
+      "tipo": "e",
+      "ruta": "/capitulos/pruebas"
+    },
+    "otro-lenguaje": {
+      "texto": "Desde Python y R",
+      "tipo": "e",
+      "ruta": "/capitulos/python-r"
+    }
+  },
+  "ficha": null
+}

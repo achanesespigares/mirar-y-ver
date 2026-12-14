@@ -1,0 +1,45 @@
+{
+  "nombre": "C++",
+  "casillas": {
+    "ejecutar": {
+      "texto": "Se compila a código máquina",
+      "tipo": "c",
+      "ruta": "/capitulos/compilar"
+    },
+    "memoria": {
+      "texto": "El destructor, al salir del ámbito",
+      "tipo": "c",
+      "ruta": "/capitulos/destructor"
+    },
+    "falta": {
+      "texto": "std::optional",
+      "tipo": "c",
+      "ruta": "/capitulos/opcional"
+    },
+    "falla": {
+      "texto": "Excepciones",
+      "tipo": "e",
+      "ruta": "/capitulos/excepciones"
+    },
+    "tipos": {
+      "texto": "Plantillas y virtual",
+      "tipo": "c",
+      "ruta": "/capitulos/plantillas"
+    },
+    "a-la-vez": {
+      "texto": "std::thread; la carrera es indefinida",
+      "tipo": "m",
+      "ruta": "/capitulos/hilos"
+    },
+    "probar": {
+      "texto": "Pruebas con Catch2",
+      "tipo": "e",
+      "ruta": "/capitulos/pruebas"
+    },
+    "otro-lenguaje": {
+      "texto": "extern \"C\" y pybind11",
+      "tipo": "p"
+    }
+  },
+  "ficha": null
+}

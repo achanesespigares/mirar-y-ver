@@ -1,0 +1,44 @@
+{
+  "nombre": "Julia",
+  "casillas": {
+    "ejecutar": {
+      "texto": "Compila al vuelo, con LLVM",
+      "tipo": "e",
+      "ruta": "/capitulos/rendimiento"
+    },
+    "memoria": {
+      "texto": "El recolector",
+      "tipo": "e",
+      "ruta": "/capitulos/memoria"
+    },
+    "falta": {
+      "texto": "missing",
+      "tipo": "p"
+    },
+    "falla": {
+      "texto": "Excepciones",
+      "tipo": "e",
+      "ruta": "/capitulos/errores-pruebas"
+    },
+    "tipos": {
+      "texto": "Despacho múltiple",
+      "tipo": "e",
+      "ruta": "/capitulos/despacho-multiple"
+    },
+    "a-la-vez": {
+      "texto": "Hilos y procesos",
+      "tipo": "e",
+      "ruta": "/capitulos/paralelismo"
+    },
+    "probar": {
+      "texto": "Pruebas",
+      "tipo": "e",
+      "ruta": "/capitulos/errores-pruebas"
+    },
+    "otro-lenguaje": {
+      "texto": "El problema de los dos lenguajes",
+      "tipo": "p"
+    }
+  },
+  "ficha": null
+}

@@ -1,0 +1,83 @@
+{
+  "nombre": "Rust",
+  "casillas": {
+    "ejecutar": {
+      "texto": "rustc da un ejecutable",
+      "tipo": "c",
+      "ruta": "/capitulos/compilar"
+    },
+    "memoria": {
+      "texto": "El dueño; lo vigila el compilador",
+      "tipo": "c",
+      "ruta": "/capitulos/propiedad"
+    },
+    "falta": {
+      "texto": "Option: hay que abrirlo",
+      "tipo": "c",
+      "ruta": "/capitulos/option"
+    },
+    "falla": {
+      "texto": "Result y el operador ?",
+      "tipo": "c",
+      "ruta": "/capitulos/option"
+    },
+    "tipos": {
+      "texto": "Traits",
+      "tipo": "c",
+      "ruta": "/capitulos/traits"
+    },
+    "a-la-vez": {
+      "texto": "Una carrera de datos no compila",
+      "tipo": "c",
+      "ruta": "/capitulos/hilos"
+    },
+    "probar": {
+      "texto": "cargo test",
+      "tipo": "e",
+      "ruta": "/capitulos/pruebas"
+    },
+    "otro-lenguaje": {
+      "texto": "PyO3: un módulo de Python",
+      "tipo": "c",
+      "ruta": "/capitulos/modulo"
+    }
+  },
+  "ficha": {
+    "si": [
+      {
+        "frase": "Necesitas la velocidad de C sin liberar la memoria a mano.",
+        "dato": "Contar el Quijote: 25,8 ms frente a 29,4 de C, en la misma máquina, con 28 reservas.",
+        "ruta": "/capitulos/palabras"
+      },
+      {
+        "frase": "Repartes el trabajo en hilos y no quieres carreras de datos.",
+        "dato": "Una carrera de datos no compila. En Go, el mismo error aparece al ejecutar.",
+        "ruta": "/capitulos/hilos"
+      },
+      {
+        "frase": "Quieres acelerar un trozo de un programa en Python.",
+        "dato": "Un módulo con PyO3 cuenta las palabras en 35 ms; Counter tarda 274.",
+        "ruta": "/capitulos/modulo"
+      },
+      {
+        "frase": "La entrada tiene que ser texto válido.",
+        "dato": "read_to_string comprueba el UTF-8: un archivo en Latin-1 da error al leerlo.",
+        "ruta": "/capitulos/palabras"
+      }
+    ],
+    "no": [
+      {
+        "frase": "Exploras datos o haces un prototipo.",
+        "dato": "Python lo cuenta en 7 líneas; Rust necesita 18. R, Julia y MATLAB traen tablas y gráficos.",
+        "ruta": "/capitulos/palabras"
+      },
+      {
+        "frase": "Quieres demostrar que un programa es correcto, no solo probarlo.",
+        "dato": "Para eso está Lean 4: si compila, el teorema es verdad.",
+        "ruta": "/capitulos/pruebas"
+      }
+    ],
+    "coste": "Antes del primer programa con referencias hay que entender propiedad, préstamos y vidas (capítulos 6, 7 y 10).",
+    "coste_ruta": "/capitulos/propiedad"
+  }
+}

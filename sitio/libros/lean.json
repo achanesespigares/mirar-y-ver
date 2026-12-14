@@ -1,0 +1,39 @@
+{
+  "nombre": "Lean 4",
+  "casillas": {
+    "ejecutar": {
+      "texto": "Comprueba al compilar",
+      "tipo": "p"
+    },
+    "memoria": {
+      "texto": "—",
+      "tipo": "p"
+    },
+    "falta": {
+      "texto": "Option",
+      "tipo": "p"
+    },
+    "falla": {
+      "texto": "—",
+      "tipo": "p"
+    },
+    "tipos": {
+      "texto": "Clases de tipos",
+      "tipo": "p"
+    },
+    "a-la-vez": {
+      "texto": "—",
+      "tipo": "n"
+    },
+    "probar": {
+      "texto": "Se demuestra: si compila, es verdad",
+      "tipo": "c",
+      "ruta": "/capitulos/proposiciones"
+    },
+    "otro-lenguaje": {
+      "texto": "No aplica",
+      "tipo": "n"
+    }
+  },
+  "ficha": null
+}

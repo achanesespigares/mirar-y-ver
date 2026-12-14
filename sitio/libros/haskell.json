@@ -1,0 +1,45 @@
+{
+  "nombre": "Haskell",
+  "casillas": {
+    "ejecutar": {
+      "texto": "GHC compila; ghci para probar",
+      "tipo": "c",
+      "ruta": "/capitulos/ghci"
+    },
+    "memoria": {
+      "texto": "El recolector; nada cambia",
+      "tipo": "e",
+      "ruta": "/capitulos/nombres"
+    },
+    "falta": {
+      "texto": "Maybe",
+      "tipo": "c",
+      "ruta": "/capitulos/maybe-either"
+    },
+    "falla": {
+      "texto": "Either, en el tipo",
+      "tipo": "c",
+      "ruta": "/capitulos/maybe-either"
+    },
+    "tipos": {
+      "texto": "Clases de tipos",
+      "tipo": "c",
+      "ruta": "/capitulos/clases"
+    },
+    "a-la-vez": {
+      "texto": "STM: transacciones en memoria",
+      "tipo": "c",
+      "ruta": "/capitulos/stm"
+    },
+    "probar": {
+      "texto": "Demostrar y QuickCheck",
+      "tipo": "c",
+      "ruta": "/capitulos/quickcheck"
+    },
+    "otro-lenguaje": {
+      "texto": "FFI",
+      "tipo": "p"
+    }
+  },
+  "ficha": null
+}

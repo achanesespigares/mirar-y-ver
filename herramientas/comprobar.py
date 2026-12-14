@@ -1,0 +1,85 @@
+"""Comprueba los archivos sitio/libros/<libro>.json antes de publicar.
+
+- Cada libro tiene sus ocho casillas, con texto y un tipo válido.
+- Una casilla que no está pendiente lleva la ruta del capítulo que la respalda.
+- La ficha, si está escrita, sigue el molde: 3 o 4 «Elige…», 2 «Mejor otro…»
+  y «Lo que cuesta», y cada frase lleva su dato y su ruta.
+- Con --red, cada ruta tiene que ser una página publicada del libro
+  (se mira en https://<libro>.antonychanes.com/myst.xref.json).
+
+Uso: python3 herramientas/comprobar.py [--red]
+"""
+import json
+import sys
+import urllib.request
+from pathlib import Path
+
+LIBROS = ["c", "cpp", "rust", "go", "haskell", "python", "r", "julia", "matlab", "sage", "lean", "sql"]
+CLAVES = ["ejecutar", "memoria", "falta", "falla", "tipos", "a-la-vez", "probar", "otro-lenguaje"]
+TIPOS = {"m", "c", "e", "n", "p"}
+
+raiz = Path(__file__).resolve().parent.parent / "sitio" / "libros"
+red = "--red" in sys.argv
+fallos = []
+paginas = {}
+
+
+def pagina_existe(libro, ruta):
+    if libro not in paginas:
+        url = f"https://{libro}.antonychanes.com/myst.xref.json"
+        with urllib.request.urlopen(url, timeout=30) as r:
+            datos = json.load(r)
+        paginas[libro] = {x["url"] for x in datos["references"] if x.get("kind") == "page"}
+    return ruta.split("#")[0] in paginas[libro]
+
+
+def mira_ruta(libro, donde, ruta):
+    if not isinstance(ruta, str) or not ruta.startswith("/capitulos/"):
+        fallos.append(f"{libro}: {donde}: la ruta tiene que empezar por /capitulos/ ({ruta!r})")
+    elif red and not pagina_existe(libro, ruta):
+        fallos.append(f"{libro}: {donde}: {ruta} no es una página publicada del libro")
+
+
+for libro in LIBROS:
+    archivo = raiz / f"{libro}.json"
+    if not archivo.exists():
+        fallos.append(f"falta {archivo.name}")
+        continue
+    d = json.loads(archivo.read_text(encoding="utf-8"))
+    casillas = d.get("casillas", {})
+    if sorted(casillas) != sorted(CLAVES):
+        fallos.append(f"{libro}: las casillas tienen que ser exactamente {CLAVES}")
+    for clave, c in casillas.items():
+        if not c.get("texto"):
+            fallos.append(f"{libro}: {clave}: sin texto")
+        if c.get("tipo") not in TIPOS:
+            fallos.append(f"{libro}: {clave}: tipo {c.get('tipo')!r}; vale m, c, e, n o p")
+        if c.get("tipo") in {"m", "c", "e"}:
+            if "ruta" not in c:
+                fallos.append(f"{libro}: {clave}: una casilla que no está pendiente necesita su ruta")
+            else:
+                mira_ruta(libro, clave, c["ruta"])
+    f = d.get("ficha")
+    if f is not None:
+        if not 3 <= len(f.get("si", [])) <= 4:
+            fallos.append(f"{libro}: la ficha lleva 3 o 4 frases «Elige… cuando»")
+        if len(f.get("no", [])) != 2:
+            fallos.append(f"{libro}: la ficha lleva 2 frases «Mejor otro cuando»")
+        if not f.get("coste"):
+            fallos.append(f"{libro}: falta «Lo que cuesta»")
+        for lado in ("si", "no"):
+            for n, x in enumerate(f.get(lado, []), 1):
+                if not x.get("frase") or not x.get("dato"):
+                    fallos.append(f"{libro}: ficha {lado} {n}: falta la frase o el dato")
+                mira_ruta(libro, f"ficha {lado} {n}", x.get("ruta"))
+        if "coste_ruta" in f:
+            mira_ruta(libro, "ficha coste", f["coste_ruta"])
+
+if fallos:
+    print("\n".join(fallos))
+    sys.exit(1)
+escritas = sum(1 for l in LIBROS if json.loads((raiz / f"{l}.json").read_text())["ficha"])
+pendientes = sum(
+    1 for l in LIBROS for c in json.loads((raiz / f"{l}.json").read_text())["casillas"].values() if c["tipo"] == "p"
+)
+print(f"Bien: 12 libros, {escritas} fichas escritas, {pendientes} casillas pendientes" + (" (rutas comprobadas en la web)" if red else ""))

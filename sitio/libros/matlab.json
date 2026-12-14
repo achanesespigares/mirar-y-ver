@@ -1,0 +1,41 @@
+{
+  "nombre": "MATLAB",
+  "casillas": {
+    "ejecutar": {
+      "texto": "Intérprete con JIT",
+      "tipo": "p"
+    },
+    "memoria": {
+      "texto": "Copia al escribir",
+      "tipo": "e",
+      "ruta": "/capitulos/copia-al-escribir"
+    },
+    "falta": {
+      "texto": "NaN o missing",
+      "tipo": "p"
+    },
+    "falla": {
+      "texto": "try y catch",
+      "tipo": "e",
+      "ruta": "/capitulos/errores-pruebas"
+    },
+    "tipos": {
+      "texto": "Clases",
+      "tipo": "p"
+    },
+    "a-la-vez": {
+      "texto": "—",
+      "tipo": "p"
+    },
+    "probar": {
+      "texto": "Pruebas",
+      "tipo": "e",
+      "ruta": "/capitulos/errores-pruebas"
+    },
+    "otro-lenguaje": {
+      "texto": "—",
+      "tipo": "p"
+    }
+  },
+  "ficha": null
+}

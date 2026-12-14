@@ -1,0 +1,43 @@
+{
+  "nombre": "Python",
+  "casillas": {
+    "ejecutar": {
+      "texto": "Un intérprete de bytecode",
+      "tipo": "e",
+      "ruta": "/capitulos/como-funciona-python"
+    },
+    "memoria": {
+      "texto": "El recolector; b = a son dos nombres",
+      "tipo": "e",
+      "ruta": "/capitulos/variables-asignacion"
+    },
+    "falta": {
+      "texto": "None",
+      "tipo": "p"
+    },
+    "falla": {
+      "texto": "Excepciones",
+      "tipo": "e",
+      "ruta": "/capitulos/excepciones"
+    },
+    "tipos": {
+      "texto": "Clases; si anda como un pato…",
+      "tipo": "p"
+    },
+    "a-la-vez": {
+      "texto": "—",
+      "tipo": "p"
+    },
+    "probar": {
+      "texto": "Probar y depurar",
+      "tipo": "e",
+      "ruta": "/capitulos/probar-y-depurar"
+    },
+    "otro-lenguaje": {
+      "texto": "Módulos e import",
+      "tipo": "e",
+      "ruta": "/capitulos/modulos"
+    }
+  },
+  "ficha": null
+}
