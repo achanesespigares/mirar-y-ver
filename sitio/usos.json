@@ -195,6 +195,37 @@
     ]
   },
   {
+    "id": "pagina",
+    "uso": "Una página que responde",
+    "ejemplo": "Botones, formularios, un cuestionario para clase.",
+    "opciones": [
+      {
+        "libro": "typescript",
+        "primera": true,
+        "favor": {
+          "frase": "Es el lenguaje del navegador con los errores marcados antes de abrir la página.",
+          "ruta": "/capitulos/pagina"
+        },
+        "contra": {
+          "frase": "El navegador no lo entiende tal cual: antes hay que traducirlo con tsc.",
+          "ruta": "/capitulos/pagina"
+        }
+      },
+      {
+        "libro": "r",
+        "primera": false,
+        "favor": {
+          "frase": "Con Shiny, si ya sabes R, sale una app sin escribir JavaScript.",
+          "ruta": "/capitulos/shiny"
+        },
+        "contra": {
+          "frase": "La app necesita un servidor con R, o cargar R en el navegador.",
+          "ruta": "/capitulos/shiny"
+        }
+      }
+    ]
+  },
+  {
     "id": "simular",
     "uso": "Simular y resolver ecuaciones diferenciales",
     "ejemplo": "Una epidemia, un café que se enfría, un péndulo.",
@@ -501,6 +532,18 @@
         "contra": {
           "frase": "No trae ejecutor: hay que elegir uno, como Tokio.",
           "ruta": "/capitulos/async"
+        }
+      },
+      {
+        "libro": "typescript",
+        "primera": false,
+        "favor": {
+          "frase": "Si lo que hace es esperar, un solo hilo da para mucho: mientras llega una respuesta, atiende a otro.",
+          "ruta": "/capitulos/esperar"
+        },
+        "contra": {
+          "frase": "Una cuenta larga para a todos a la vez.",
+          "ruta": "/capitulos/bucle"
         }
       }
     ]

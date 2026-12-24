@@ -16,7 +16,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
-LIBROS = ["c", "cpp", "rust", "go", "haskell", "python", "r", "julia", "mojo", "matlab", "sage", "lean", "rattle", "sql"]
+LIBROS = ["c", "cpp", "rust", "go", "haskell", "python", "r", "julia", "mojo", "typescript", "matlab", "sage", "lean", "rattle", "sql"]
 CLAVES = ["ejecutar", "memoria", "falta", "falla", "tipos", "a-la-vez", "probar", "otro-lenguaje"]
 TIPOS = {"m", "c", "e", "n", "p"}
 

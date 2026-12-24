@@ -68,5 +68,10 @@
     "nombre": "Mojo",
     "web": "https://mojo.antonychanes.com",
     "publicado": true
+  },
+  "typescript": {
+    "nombre": "TypeScript",
+    "web": "https://typescript.antonychanes.com",
+    "publicado": true
   }
 }

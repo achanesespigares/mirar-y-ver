@@ -1,0 +1,83 @@
+{
+  "nombre": "TypeScript",
+  "casillas": {
+    "ejecutar": {
+      "texto": "Se borran los tipos y corre JavaScript",
+      "tipo": "e",
+      "ruta": "/capitulos/borrar"
+    },
+    "memoria": {
+      "texto": "El recolector",
+      "tipo": "e",
+      "ruta": "/capitulos/objetos"
+    },
+    "falta": {
+      "texto": "null y undefined: el tipo te obliga a mirar",
+      "tipo": "c",
+      "ruta": "/capitulos/faltar"
+    },
+    "falla": {
+      "texto": "throw; lo que capturas es unknown",
+      "tipo": "e",
+      "ruta": "/capitulos/unknown"
+    },
+    "tipos": {
+      "texto": "Uniones que se estrechan, y genéricos",
+      "tipo": "c",
+      "ruta": "/capitulos/estrechar"
+    },
+    "a-la-vez": {
+      "texto": "Promesas: un hilo, y mucha espera",
+      "tipo": "e",
+      "ruta": "/capitulos/bucle"
+    },
+    "probar": {
+      "texto": "node --test, sin instalar nada",
+      "tipo": "e",
+      "ruta": "/capitulos/pruebas"
+    },
+    "otro-lenguaje": {
+      "texto": "JavaScript, en el mismo proyecto",
+      "tipo": "c",
+      "ruta": "/capitulos/opciones"
+    }
+  },
+  "ficha": {
+    "si": [
+      {
+        "frase": "Quieres hacer una página que responda.",
+        "dato": "El cuestionario del libro son seis archivos pequeños, y las preguntas se cambian sin tocar el programa.",
+        "ruta": "/capitulos/cuestionario"
+      },
+      {
+        "frase": "Un dato puede ser de varias maneras, y no quieres olvidar ninguna.",
+        "dato": "Con una unión con etiqueta, si añades un caso y no lo atiendes, no compila.",
+        "ruta": "/capitulos/etiqueta"
+      },
+      {
+        "frase": "Tu programa pasa el rato esperando a otros.",
+        "dato": "Tres peticiones de 300, 500 y 200 ms tardan 1000 una detrás de otra, y 500 con Promise.all.",
+        "ruta": "/capitulos/esperar"
+      },
+      {
+        "frase": "Ya tienes JavaScript y quieres menos sustos.",
+        "dato": "Se puede pasar archivo a archivo. Para empezar basta una línea: // @ts-check.",
+        "ruta": "/capitulos/opciones"
+      }
+    ],
+    "no": [
+      {
+        "frase": "Tienes muchas cuentas que hacer.",
+        "dato": "Hay un solo hilo: una cuenta de medio segundo deja la página congelada medio segundo.",
+        "ruta": "/capitulos/bucle"
+      },
+      {
+        "frase": "Necesitas que los datos de fuera se comprueben solos.",
+        "dato": "Los tipos se borran antes de ejecutar: lo que llega de un servidor lo tienes que mirar tú.",
+        "ruta": "/capitulos/frontera"
+      }
+    ],
+    "coste": "Los tipos son una promesa, no un guardián: con any o con as te fías, y si te equivocas nadie avisa (capítulos 9 y 15).",
+    "coste_ruta": "/capitulos/frontera"
+  }
+}

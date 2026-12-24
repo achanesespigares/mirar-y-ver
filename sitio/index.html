@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mirar y ver · la colección</title>
-<meta name="claude:search" content="Portada de la colección Mirar y ver: cuadro comparativo de catorce lenguajes de programación: una cuadrícula panorámica que responde, lenguaje por lenguaje, a ocho preguntas como quién libera la memoria o qué pasa cuando algo falla. Debajo, qué lenguaje elegir según para qué, con pros y contras, una ficha por lenguaje y las cifras medidas al contar las palabras del Quijote. Estilo sobrio en vino y gris.">
+<meta name="claude:search" content="Portada de la colección Mirar y ver: cuadro comparativo de quince lenguajes de programación: una cuadrícula panorámica que responde, lenguaje por lenguaje, a ocho preguntas como quién libera la memoria o qué pasa cuando algo falla. Debajo, qué lenguaje elegir según para qué, con pros y contras, una ficha por lenguaje y las cifras medidas al contar las palabras del Quijote. Estilo sobrio en vino y gris.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Arimo:wght@400;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
 <style>
@@ -32,8 +32,8 @@ header p{max-width:64ch;margin:14px 0 0;color:#eddde1}
 </style>
 <header><div class="w">
 <span class="sello">Mirar y ver · la colección · AC Institut</span>
-<h1>Catorce lenguajes, ocho preguntas</h1>
-<p>El mismo problema, visto en los catorce libros de la colección. Cada casilla resume lo que dice un capítulo y enlaza con él. El color dice quién se encarga: tú a mano, el compilador antes de ejecutar, o el programa mientras corre.</p>
+<h1>Quince lenguajes, ocho preguntas</h1>
+<p>El mismo problema, visto en los quince libros de la colección. Cada casilla resume lo que dice un capítulo y enlaza con él. El color dice quién se encarga: tú a mano, el compilador antes de ejecutar, o el programa mientras corre.</p>
 <nav class="ir" aria-label="Partes de la página"><a href="#mapa">El mapa</a><a href="#usos">Según para qué</a><a href="#fichas">Una ficha por lenguaje</a><a href="#medido">Lo medido</a></nav>
 </div></header>
 
@@ -43,9 +43,9 @@ header p{max-width:64ch;margin:14px 0 0;color:#eddde1}
 .leyenda i{width:18px;height:14px;border-radius:3px;display:inline-block}
 .m{background:var(--gris);color:#fff}.c{background:var(--vinof);color:#fff}.e{background:var(--rosa);color:var(--ink)}
 .n{background:transparent;color:var(--mute)}.p{background:transparent;color:var(--mute);outline:1.5px dashed var(--mute);outline-offset:-3px}
-table.mapa{border-collapse:separate;border-spacing:4px;min-width:1200px;width:100%;table-layout:fixed}
+table.mapa{border-collapse:separate;border-spacing:4px;min-width:1290px;width:100%;table-layout:fixed}
 .mapa tbody th{vertical-align:middle}.mapa th{font:700 13px/1.2 Montserrat,Arial,sans-serif;text-align:left;vertical-align:bottom;padding:4px 6px}
-.mapa thead th a{color:var(--ink);text-decoration:none;font-size:13px}.mapa thead small{display:block;font:400 11px Arimo,sans-serif;color:var(--mute);margin-bottom:3px}
+.mapa thead th{padding-right:0}.mapa thead th a{color:var(--ink);text-decoration:none;font-size:12px}.mapa thead small{display:block;font:400 11px Arimo,sans-serif;color:var(--mute);margin-bottom:3px}
 .mapa tbody th{position:sticky;left:0;background:var(--bg);width:122px;font-size:13px;z-index:1}
 .mapa td{border-radius:6px;padding:7px;font-size:13px;overflow-wrap:anywhere;hyphens:auto;line-height:1.3;vertical-align:top;height:66px}
 .mapa td a{color:inherit;text-decoration:none;display:block}.mapa td a:hover{text-decoration:underline}
@@ -161,7 +161,7 @@ footer{background:var(--suave);padding:30px 0;font-size:14px;color:var(--mute)}
 footer p{margin:0 0 8px;max-width:80ch}
 </style>
 <footer><div class="w">
-<p><strong>Fuentes:</strong> los catorce libros de la colección «Mirar y ver · cómo piensa tu código» (AC Institut), en <code>c</code>, <code>cpp</code>, <code>rust</code>, <code>go</code>, <code>haskell</code>, <code>python</code>, <code>r</code>, <code>julia</code>, <code>mojo</code>, <code>matlab</code>, <code>sage</code>, <code>lean</code>, <code>rattle</code> y <code>sql</code>.antonychanes.com. Las cifras de «contar palabras» salen de los capítulos <code>/capitulos/palabras</code> de C, C++, Rust, Go y Haskell, y del capítulo <code>/capitulos/quijote</code> de Mojo.</p>
+<p><strong>Fuentes:</strong> los quince libros de la colección «Mirar y ver · cómo piensa tu código» (AC Institut), en <code>c</code>, <code>cpp</code>, <code>rust</code>, <code>go</code>, <code>haskell</code>, <code>python</code>, <code>r</code>, <code>julia</code>, <code>mojo</code>, <code>typescript</code>, <code>matlab</code>, <code>sage</code>, <code>lean</code>, <code>rattle</code> y <code>sql</code>.antonychanes.com. Las cifras de «contar palabras» salen de los capítulos <code>/capitulos/palabras</code> de C, C++, Rust, Go y Haskell, y del capítulo <code>/capitulos/quijote</code> de Mojo.</p>
 <p>Diciembre de 2026. Los tiempos se han medido en el ordenador de cada libro: sirven para comparar dentro de una frase, no entre dos libros distintos.</p>
 </div></footer>
 
@@ -170,7 +170,7 @@ footer p{margin:0 0 8px;max-width:80ch}
 const L=[
  ['C','c','sistemas'],['C++','cpp','sistemas'],['Rust','rust','sistemas'],['Go','go','sistemas'],
  ['Haskell','haskell','funcional'],['Python','python','datos'],['R','r','datos'],['Julia','julia','datos'],
- ['Mojo','mojo','cálculo'],
+ ['Mojo','mojo','cálculo'],['TypeScript','typescript','la web'],
  ['MATLAB','matlab','datos'],['SageMath','sage','matemáticas'],['Lean 4','lean','matemáticas'],['Rattle','rattle','demostrado'],['SQL','sql','consultas']];
 const web=s=>'https://'+s+'.antonychanes.com';
 // [texto, tipo, ruta]  tipo: m a mano · c antes de ejecutar · e al ejecutar · n no aplica · p pendiente
