@@ -20,6 +20,11 @@
     { "n": 8, "titulo": "Atención: a quién mirar", "pregunta": "¿En qué se fija para decidir?", "ruta": "/capitulos/atencion" },
     { "n": 9, "titulo": "El transformer, pieza a pieza", "pregunta": "¿Qué le pasa a una letra por dentro?", "ruta": "/capitulos/transformer" },
     { "n": 10, "titulo": "Entrenarlo con el Quijote", "pregunta": "¿Cuánto hay que leer para escribir así?", "ruta": "/capitulos/entrenar" },
-    { "n": 11, "titulo": "Elegir la siguiente letra", "pregunta": "¿Y si gana siempre la favorita?", "ruta": "/capitulos/elegir" }
+    { "n": 11, "titulo": "Elegir la siguiente letra", "pregunta": "¿Y si gana siempre la favorita?", "ruta": "/capitulos/elegir" },
+    { "n": 12, "titulo": "Aprender a responder", "pregunta": "¿Por qué a ti sí te contesta?", "ruta": "/capitulos/responder" },
+    { "n": 13, "titulo": "Aprender lo que preferimos", "pregunta": "¿Quién decide qué respuesta es mejor?", "ruta": "/capitulos/preferir" },
+    { "n": 14, "titulo": "La ventana de contexto", "pregunta": "¿Qué recuerda de lo que le has dicho?", "ruta": "/capitulos/contexto" },
+    { "n": 15, "titulo": "Por qué se inventa cosas", "pregunta": "¿Por qué no dice «no lo sé»?", "ruta": "/capitulos/inventar" },
+    { "n": 16, "titulo": "Medir si es bueno", "pregunta": "¿Cómo se sabe cuál es mejor?", "ruta": "/capitulos/medir" }
   ]
 }
