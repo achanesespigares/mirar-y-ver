@@ -15,6 +15,11 @@
     { "n": 3, "titulo": "Una neurona", "pregunta": "¿Cómo se convierte una suma en un sí o un no?", "ruta": "/capitulos/neurona" },
     { "n": 4, "titulo": "Una red", "pregunta": "¿Para qué sirven las neuronas de en medio?", "ruta": "/capitulos/red" },
     { "n": 5, "titulo": "Aprender o memorizar", "pregunta": "¿Y si solo se sabe las respuestas?", "ruta": "/capitulos/memorizar" },
+    { "n": 6, "titulo": "De letras a fichas", "pregunta": "¿Cuánto vale una M?", "ruta": "/capitulos/fichas" },
+    { "n": 7, "titulo": "Palabras como vectores", "pregunta": "¿Cómo se pone cerca lo que se parece?", "ruta": "/capitulos/vectores" },
+    { "n": 8, "titulo": "Atención: a quién mirar", "pregunta": "¿En qué se fija para decidir?", "ruta": "/capitulos/atencion" },
+    { "n": 9, "titulo": "El transformer, pieza a pieza", "pregunta": "¿Qué le pasa a una letra por dentro?", "ruta": "/capitulos/transformer" },
+    { "n": 10, "titulo": "Entrenarlo con el Quijote", "pregunta": "¿Cuánto hay que leer para escribir así?", "ruta": "/capitulos/entrenar" },
     { "n": 11, "titulo": "Elegir la siguiente letra", "pregunta": "¿Y si gana siempre la favorita?", "ruta": "/capitulos/elegir" }
   ]
 }
