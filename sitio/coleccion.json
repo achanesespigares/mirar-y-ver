@@ -63,5 +63,10 @@
     "nombre": "Rattle",
     "web": "https://rattle.antonychanes.com",
     "publicado": true
+  },
+  "mojo": {
+    "nombre": "Mojo",
+    "web": "https://mojo.antonychanes.com",
+    "publicado": true
   }
 }

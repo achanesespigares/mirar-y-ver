@@ -406,6 +406,18 @@
         }
       },
       {
+        "libro": "mojo",
+        "primera": false,
+        "favor": {
+          "frase": "Mandelbrot baja de 66 a 5 ms con carriles y dos hilos, y se escribe casi como Python.",
+          "ruta": "/capitulos/mandelbrot"
+        },
+        "contra": {
+          "frase": "Una carrera entre hilos compila sin avisar.",
+          "ruta": "/capitulos/hilos"
+        }
+      },
+      {
         "libro": "julia",
         "primera": false,
         "favor": {
@@ -539,6 +551,18 @@
         "contra": {
           "frase": "Devolver los datos a Python también se paga: 7 ms en la aduana.",
           "ruta": "/capitulos/modulo"
+        }
+      },
+      {
+        "libro": "mojo",
+        "primera": false,
+        "favor": {
+          "frase": "Python importa el archivo de Mojo tal cual, y sumar un millón de cuadrados pasa de 20 a 0,35 ms.",
+          "ruta": "/capitulos/desde-python"
+        },
+        "contra": {
+          "frase": "Cada llamada paga aduana: con una función que casi no trabaja, va peor.",
+          "ruta": "/capitulos/desde-python"
         }
       },
       {

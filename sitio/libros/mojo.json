@@ -1,0 +1,83 @@
+{
+  "nombre": "Mojo",
+  "casillas": {
+    "ejecutar": {
+      "texto": "mojo build da un ejecutable",
+      "tipo": "c",
+      "ruta": "/capitulos/python"
+    },
+    "memoria": {
+      "texto": "La dueña; muere tras el último uso",
+      "tipo": "c",
+      "ruta": "/capitulos/muere"
+    },
+    "falta": {
+      "texto": "Optional: hay que abrirlo",
+      "tipo": "c",
+      "ruta": "/capitulos/listas"
+    },
+    "falla": {
+      "texto": "raises: la función avisa, y tú decides",
+      "tipo": "c",
+      "ruta": "/capitulos/funciones"
+    },
+    "tipos": {
+      "texto": "Traits, con una copia por tipo",
+      "tipo": "c",
+      "ruta": "/capitulos/traits"
+    },
+    "a-la-vez": {
+      "texto": "parallelize; las carreras las vigilas tú",
+      "tipo": "m",
+      "ruta": "/capitulos/hilos"
+    },
+    "probar": {
+      "texto": "Comparas con la versión lenta",
+      "tipo": "m",
+      "ruta": "/capitulos/quijote"
+    },
+    "otro-lenguaje": {
+      "texto": "import de Python, y Python importa Mojo",
+      "tipo": "e",
+      "ruta": "/capitulos/usar-python"
+    }
+  },
+  "ficha": {
+    "si": [
+      {
+        "frase": "Sabes Python y quieres que las cuentas vayan deprisa.",
+        "dato": "El conjunto de Mandelbrot: 1,9 segundos en Python, 5 milésimas en Mojo, con carriles y dos hilos.",
+        "ruta": "/capitulos/mandelbrot"
+      },
+      {
+        "frase": "Una función de tu programa en Python va lenta.",
+        "dato": "Sumar un millón de cuadrados: 20 ms con un bucle, 0,90 con NumPy y 0,35 llamando a Mojo.",
+        "ruta": "/capitulos/desde-python"
+      },
+      {
+        "frase": "Quieres hacer muchas cuentas a la vez con los carriles del procesador (SIMD).",
+        "dato": "Pasar el Quijote a minúsculas: de 34 ms a 0,25.",
+        "ruta": "/capitulos/quijote"
+      },
+      {
+        "frase": "Quieres ir deprisa sin liberar la memoria a mano.",
+        "dato": "Contar el Quijote: 28 ms, igual que Rust en la misma máquina. C, 24.",
+        "ruta": "/capitulos/quijote"
+      }
+    ],
+    "no": [
+      {
+        "frase": "Repartes el trabajo en hilos y no quieres carreras de datos.",
+        "dato": "En Mojo 1.3 una carrera compila, y 21 de cada 100 veces hasta da el número correcto. En Rust no compila.",
+        "ruta": "/capitulos/hilos"
+      },
+      {
+        "frase": "Lo vas a ejecutar una sola vez.",
+        "dato": "Contar el Quijote son 7 líneas en Python, y tarda 0,1 segundos. En Mojo, 43 líneas.",
+        "ruta": "/capitulos/quijote"
+      }
+    ],
+    "coste": "Hay que decir de quién es cada dato (capítulos 5 a 8). Y es un lenguaje joven: lo que hoy compila puede cambiar de nombre o de sitio.",
+    "coste_ruta": "/capitulos/dar"
+  }
+}
