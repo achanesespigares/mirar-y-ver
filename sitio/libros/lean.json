@@ -2,24 +2,29 @@
   "nombre": "Lean 4",
   "casillas": {
     "ejecutar": {
-      "texto": "Comprueba al compilar",
-      "tipo": "p"
+      "texto": "Comprueba lo que escribes; #eval calcula",
+      "tipo": "c",
+      "ruta": "/capitulos/calculadora"
     },
     "memoria": {
-      "texto": "—",
-      "tipo": "p"
+      "texto": "Fuera del libro",
+      "tipo": "n"
     },
     "falta": {
-      "texto": "Option",
-      "tipo": "p"
+      "texto": "Option: olvidar un caso no compila",
+      "tipo": "c",
+      "ruta": "/capitulos/maybe-either",
+      "libro": "haskell"
     },
     "falla": {
-      "texto": "—",
-      "tipo": "p"
+      "texto": "Una recursión sin final no compila",
+      "tipo": "c",
+      "ruta": "/capitulos/funciones"
     },
     "tipos": {
-      "texto": "Clases de tipos",
-      "tipo": "p"
+      "texto": "Clases: un anillo cualquiera",
+      "tipo": "c",
+      "ruta": "/capitulos/ring"
     },
     "a-la-vez": {
       "texto": "—",
@@ -35,5 +40,39 @@
       "tipo": "n"
     }
   },
-  "ficha": null
+  "ficha": {
+    "si": [
+      {
+        "frase": "Quieres demostrar algo, y que no quede ninguna duda.",
+        "dato": "Descifrar RSA devuelve el mensaje: demostrado para cualquier mensaje y cualquier par de primos distintos.",
+        "ruta": "/capitulos/rsa"
+      },
+      {
+        "frase": "Quieres apoyarte en matemáticas ya demostradas.",
+        "dato": "Mathlib trae unos 180 000 teoremas, y exact? busca el que te sirve.",
+        "ruta": "/capitulos/buscar"
+      },
+      {
+        "frase": "Quieres saber en qué se apoya cada prueba.",
+        "dato": "#print axioms te dice qué axiomas ha usado un teorema, hasta el fondo.",
+        "ruta": "/capitulos/nucleo"
+      }
+    ],
+    "no": [
+      {
+        "frase": "Tienes que procesar datos.",
+        "dato": "Contar el Quijote, interpretado, tardó unos 30 segundos. Y su isAlpha no conoce la «á».",
+        "ruta": "/capitulos/palabras",
+        "libro": "haskell"
+      },
+      {
+        "frase": "Te basta con probar unos cuantos casos.",
+        "dato": "QuickCheck, en Haskell, prueba cien casos al azar sin que demuestres nada.",
+        "ruta": "/capitulos/quickcheck",
+        "libro": "haskell"
+      }
+    ],
+    "coste": "Hay que aprender a demostrar paso a paso, sin saltos: leer el panel de metas y saber qué táctica toca (capítulos 4 y 5).",
+    "coste_ruta": "/capitulos/panel"
+  }
 }

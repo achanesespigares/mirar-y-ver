@@ -1,0 +1,78 @@
+{
+  "nombre": "Rattle",
+  "casillas": {
+    "ejecutar": {
+      "texto": "Primero se demuestra; después, el ejecutable",
+      "tipo": "c",
+      "ruta": "/capitulos/que-es"
+    },
+    "memoria": {
+      "texto": "Cada valor se consume una vez",
+      "tipo": "c",
+      "ruta": "/capitulos/lineales"
+    },
+    "falta": {
+      "texto": "Option, y el contrato lo cubre",
+      "tipo": "c",
+      "ruta": "/capitulos/confianza"
+    },
+    "falla": {
+      "texto": "El pánico aborta; puedes demostrar que no pasa",
+      "tipo": "c",
+      "ruta": "/capitulos/que-es"
+    },
+    "tipos": {
+      "texto": "Un modelo: qué es, visto desde fuera",
+      "tipo": "c",
+      "ruta": "/capitulos/invariantes"
+    },
+    "a-la-vez": {
+      "texto": "Candados que nadie espera para siempre",
+      "tipo": "c",
+      "ruta": "/capitulos/hilos-es"
+    },
+    "probar": {
+      "texto": "Se demuestra el contrato, para todos los casos",
+      "tipo": "c",
+      "ruta": "/capitulos/contratos"
+    },
+    "otro-lenguaje": {
+      "texto": "C, con un contrato que hay que creerse",
+      "tipo": "m",
+      "ruta": "/capitulos/confianza"
+    }
+  },
+  "ficha": {
+    "si": [
+      {
+        "frase": "Un fallo sería muy caro y puedes dedicarle tiempo.",
+        "dato": "La búsqueda binaria tuvo el mismo fallo durante años, incluso demostrada. Aquí la demostración usa los números del ordenador.",
+        "ruta": "/capitulos/proyecto"
+      },
+      {
+        "frase": "Quieres ver qué significa que un programa esté demostrado.",
+        "dato": "Un contrato dice qué pide y qué promete una función, y tiene que cumplirse para todas las entradas.",
+        "ruta": "/capitulos/contratos"
+      },
+      {
+        "frase": "Tienes un programa en Rust y quieres probar el primer peldaño.",
+        "dato": "Con una línea al principio, el compilador demuestra que es seguro. No que sea correcto.",
+        "ruta": "/capitulos/dialecto"
+      }
+    ],
+    "no": [
+      {
+        "frase": "Tienes que entregar el programa a alguien.",
+        "dato": "Es un avance de investigación, sin mantenimiento ni auditoría de seguridad.",
+        "ruta": "/capitulos/que-es"
+      },
+      {
+        "frase": "Trabajas en un Mac o en un portátil.",
+        "dato": "Solo funciona en Linux x86-64, y construir el compilador pide 32 GiB y entre cuatro y seis horas.",
+        "ruta": "/capitulos/instalar"
+      }
+    ],
+    "coste": "Hay que escribir la demostración además del programa, y leer con mucho cuidado el contrato. Los programas propios del libro no se han compilado todavía con Rattle (capítulo 17).",
+    "coste_ruta": "/capitulos/comprobaciones"
+  }
+}

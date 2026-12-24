@@ -12,8 +12,9 @@
       "ruta": "/capitulos/variables-asignacion"
     },
     "falta": {
-      "texto": "None",
-      "tipo": "p"
+      "texto": "None: lo da una función sin return",
+      "tipo": "e",
+      "ruta": "/capitulos/funciones"
     },
     "falla": {
       "texto": "Excepciones",
@@ -21,12 +22,15 @@
       "ruta": "/capitulos/excepciones"
     },
     "tipos": {
-      "texto": "Clases; si anda como un pato…",
-      "tipo": "p"
+      "texto": "Clases: vale quien tenga el método",
+      "tipo": "e",
+      "ruta": "/capitulos/clases-a-fondo"
     },
     "a-la-vez": {
-      "texto": "—",
-      "tipo": "p"
+      "texto": "Con el GIL, calcula un hilo cada vez",
+      "tipo": "e",
+      "ruta": "/capitulos/paralelismo",
+      "libro": "julia"
     },
     "probar": {
       "texto": "Probar y depurar",
@@ -39,5 +43,45 @@
       "ruta": "/capitulos/modulos"
     }
   },
-  "ficha": null
+  "ficha": {
+    "si": [
+      {
+        "frase": "Quieres resolver algo pronto, con poco código.",
+        "dato": "Contar las palabras del Quijote son 7 líneas. En C, 173.",
+        "ruta": "/capitulos/palabras",
+        "libro": "rust"
+      },
+      {
+        "frase": "Estás aprendiendo a programar.",
+        "dato": "El libro trae un curso de 30 sesiones, de cero al nivel del PCAP.",
+        "ruta": "/capitulos/curso-mapa"
+      },
+      {
+        "frase": "Alguien ya habrá escrito lo que necesitas.",
+        "dato": "pip instala paquetes de PyPI, el repositorio público de Python.",
+        "ruta": "/capitulos/modulos"
+      },
+      {
+        "frase": "Buscas muchas veces entre muchos datos.",
+        "dato": "Entre 100 000 elementos, un conjunto encuentra uno en 18 ns. Una lista, en 510 µs.",
+        "ruta": "/capitulos/tuplas-y-conjuntos"
+      }
+    ],
+    "no": [
+      {
+        "frase": "Tu programa es un bucle largo de cuentas.",
+        "dato": "Diez millones de sumas: 0,28 segundos en Python, 0,007 en Julia.",
+        "ruta": "/capitulos/rendimiento",
+        "libro": "julia"
+      },
+      {
+        "frase": "Quieres que los errores de tipo salgan antes de ejecutar.",
+        "dato": "None + \"!\" falla cuando el programa llega ahí. En Haskell, lo mismo no compila.",
+        "ruta": "/capitulos/maybe-either",
+        "libro": "haskell"
+      }
+    ],
+    "coste": "Muchos errores no aparecen hasta que se ejecuta la línea que los tiene. Por eso probar no es opcional (capítulo 20).",
+    "coste_ruta": "/capitulos/probar-y-depurar"
+  }
 }

@@ -35,9 +35,45 @@
       "ruta": "/capitulos/sanitizers"
     },
     "otro-lenguaje": {
-      "texto": "La puerta común de todos",
-      "tipo": "p"
+      "texto": "Los demás lo llaman a él",
+      "tipo": "m",
+      "ruta": "/capitulos/rendimiento",
+      "libro": "julia"
     }
   },
-  "ficha": null
+  "ficha": {
+    "si": [
+      {
+        "frase": "Quieres entender qué hace el ordenador por debajo.",
+        "dato": "El último proyecto es escribir tu propio malloc, con sus cabeceras y su lista de huecos.",
+        "ruta": "/capitulos/tu-malloc"
+      },
+      {
+        "frase": "Necesitas decidir dónde va cada dato en la memoria.",
+        "dato": "Leer 100 000 enteros seguidos falla 6250 veces en la caché. En una lista enlazada, 99 507.",
+        "ruta": "/capitulos/rendimiento"
+      },
+      {
+        "frase": "Escribes algo que otros lenguajes van a llamar.",
+        "dato": "Julia llama a una función de C en una sola línea, sin nada en medio.",
+        "ruta": "/capitulos/rendimiento",
+        "libro": "julia"
+      }
+    ],
+    "no": [
+      {
+        "frase": "No quieres vigilar la memoria a mano.",
+        "dato": "Contar el Quijote son 173 líneas, y cada malloc necesita su free. En C++ son 106, sin un solo free.",
+        "ruta": "/capitulos/palabras",
+        "libro": "cpp"
+      },
+      {
+        "frase": "Te llega texto de fuera y no sabes cuánto mide.",
+        "dato": "strcpy mete «Barcelona» en un sitio de 4 letras. GCC avisa, pero compila, y el programa pisa lo que hay detrás.",
+        "ruta": "/capitulos/cadenas"
+      }
+    ],
+    "coste": "Un programa puede tener un fallo de memoria y parecer que funciona. Hay que acostumbrarse a pasarlo por los sanitizers y Valgrind (capítulo 23).",
+    "coste_ruta": "/capitulos/sanitizers"
+  }
 }

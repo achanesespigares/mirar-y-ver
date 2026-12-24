@@ -37,9 +37,41 @@
       "ruta": "/capitulos/quickcheck"
     },
     "otro-lenguaje": {
-      "texto": "FFI",
-      "tipo": "p"
+      "texto": "Fuera del libro",
+      "tipo": "n"
     }
   },
-  "ficha": null
+  "ficha": {
+    "si": [
+      {
+        "frase": "Tu problema es transformar datos con reglas.",
+        "dato": "En la máquina de derivar, si te dejas una regla, GHC te dice cuál (con -W).",
+        "ruta": "/capitulos/derivar"
+      },
+      {
+        "frase": "Varios hilos tocan los mismos datos y no quieres candados.",
+        "dato": "Dos hilos pasan dinero entre dos cuentas con STM, y no pueden quedarse bloqueados esperándose.",
+        "ruta": "/capitulos/stm"
+      },
+      {
+        "frase": "Quieres que el ordenador busque el caso que falla.",
+        "dato": "QuickCheck prueba cien casos al azar y, si uno falla, te da el más simple que encuentra.",
+        "ruta": "/capitulos/quickcheck"
+      }
+    ],
+    "no": [
+      {
+        "frase": "Necesitas saber de antemano cuánta memoria gastas.",
+        "dato": "Sumar diez millones de números ocupó 604 MB. Con un signo ! en su sitio, 44 KB.",
+        "ruta": "/capitulos/cara"
+      },
+      {
+        "frase": "El tiempo es lo primero.",
+        "dato": "Cuenta el Quijote en 0,19 segundos, unas seis veces más que C y Rust.",
+        "ruta": "/capitulos/palabras"
+      }
+    ],
+    "coste": "Hay que volver a aprender a repetir, sin bucles ni variables que cambien (capítulo 5), y entender IO y las mónadas para hablar con el mundo (19 y 21).",
+    "coste_ruta": "/capitulos/recursion"
+  }
 }

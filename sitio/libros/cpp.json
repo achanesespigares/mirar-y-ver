@@ -37,9 +37,41 @@
       "ruta": "/capitulos/pruebas"
     },
     "otro-lenguaje": {
-      "texto": "extern \"C\" y pybind11",
-      "tipo": "p"
+      "texto": "Fuera del libro",
+      "tipo": "n"
     }
   },
-  "ficha": null
+  "ficha": {
+    "si": [
+      {
+        "frase": "Quieres código cómodo que no cueste tiempo.",
+        "dato": "Ordenar diez millones de enteros: 1310 ms con qsort de C, 700 con std::sort.",
+        "ruta": "/capitulos/rendimiento"
+      },
+      {
+        "frase": "Quieres que la memoria se libere sola, sin recolector.",
+        "dato": "El contador del Quijote pide 22 982 bloques y los devuelve todos. Nadie ha escrito un free.",
+        "ruta": "/capitulos/palabras"
+      },
+      {
+        "frase": "Haces gráficos o cálculo y quieres usar todos los núcleos.",
+        "dato": "El trazador de rayos calcula dos millones de píxeles en 82 ms, y en 41 con dos hilos.",
+        "ruta": "/capitulos/rayos"
+      }
+    ],
+    "no": [
+      {
+        "frase": "Quieres que el compilador te impida las carreras de datos.",
+        "dato": "Dos hilos que escriben lo mismo compilan, y puede pasar cualquier cosa. En Rust no compila.",
+        "ruta": "/capitulos/hilos"
+      },
+      {
+        "frase": "Quieres empezar un proyecto sin montar herramientas.",
+        "dato": "Para construirlo hace falta CMake, y Ninja o Make debajo. En Rust, Cargo viene con el lenguaje.",
+        "ruta": "/capitulos/cabeceras"
+      }
+    ],
+    "coste": "Es un lenguaje grande. Copiar, mover, dueños y plantillas se llevan medio libro, y el error de una plantilla puede ocupar cientos de líneas (capítulo 17).",
+    "coste_ruta": "/capitulos/plantillas"
+  }
 }

@@ -1,0 +1,558 @@
+[
+  {
+    "id": "aprender",
+    "uso": "Aprender a programar",
+    "ejemplo": "Todavía no sabes, o quieres enseñar a alguien.",
+    "opciones": [
+      {
+        "libro": "python",
+        "primera": true,
+        "favor": {
+          "frase": "Hay un curso entero de 30 sesiones, de cero al nivel del PCAP.",
+          "ruta": "/capitulos/curso-mapa"
+        },
+        "contra": {
+          "frase": "Muchos errores no salen hasta que ejecutas la línea que los tiene.",
+          "ruta": "/capitulos/excepciones"
+        }
+      },
+      {
+        "libro": "go",
+        "primera": false,
+        "favor": {
+          "frase": "El compilador te corrige pronto: importar algo y no usarlo ya es un error.",
+          "ruta": "/capitulos/compilar"
+        },
+        "contra": {
+          "frase": "En el capítulo 9 ya hay punteros, y con ellos el nil.",
+          "ruta": "/capitulos/punteros"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ordenador",
+    "uso": "Entender el ordenador por dentro",
+    "ejemplo": "Quieres ver la memoria, la pila y el procesador.",
+    "opciones": [
+      {
+        "libro": "c",
+        "primera": true,
+        "favor": {
+          "frase": "Ves cada byte, y acabas escribiendo tu propio malloc.",
+          "ruta": "/capitulos/tu-malloc"
+        },
+        "contra": {
+          "frase": "Un fallo puede pasar desapercibido: C no promete nada si te sales.",
+          "ruta": "/capitulos/indefinido"
+        }
+      },
+      {
+        "libro": "rust",
+        "primera": false,
+        "favor": {
+          "frase": "Ves dónde está cada dato y quién es su dueño, y el compilador te frena si te equivocas.",
+          "ruta": "/capitulos/propiedad"
+        },
+        "contra": {
+          "frase": "Hay que entender propiedad y préstamos antes de escribir con soltura.",
+          "ruta": "/capitulos/prestar"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tabla",
+    "uso": "Analizar una tabla de datos",
+    "ejemplo": "Notas, encuestas, medidas: filas y columnas.",
+    "opciones": [
+      {
+        "libro": "r",
+        "primera": true,
+        "favor": {
+          "frase": "Filtrar, agrupar y resumir son verbos, y se encadenan.",
+          "ruta": "/capitulos/dplyr"
+        },
+        "contra": {
+          "frase": "Un bucle a mano va lento: hay que pensar en vectores.",
+          "ruta": "/capitulos/rendimiento"
+        }
+      },
+      {
+        "libro": "python",
+        "nombre": "Python con pandas",
+        "primera": true,
+        "favor": {
+          "frase": "De 20 000 notas saca 4000 medias en unos 3 milisegundos, con groupby.",
+          "ruta": "/capitulos/rendimiento",
+          "libro": "sql"
+        },
+        "contra": {
+          "frase": "Al leer un archivo adivina los tipos, y puede fallar: un código de alumno acabó con decimales.",
+          "ruta": "/capitulos/proyecto-datos",
+          "libro": "sql"
+        }
+      },
+      {
+        "libro": "sql",
+        "primera": true,
+        "favor": {
+          "frase": "Casi un millón de filas, de principio a fin, en unos 6 segundos.",
+          "ruta": "/capitulos/proyecto-datos"
+        },
+        "contra": {
+          "frase": "No dibuja ni ajusta modelos: para eso, la tabla se lee desde Python o R.",
+          "ruta": "/capitulos/python-r"
+        }
+      },
+      {
+        "libro": "julia",
+        "primera": false,
+        "favor": {
+          "frase": "Agrupa y resume con groupby y combine, y el resto del cálculo va deprisa.",
+          "ruta": "/capitulos/tablas"
+        },
+        "contra": {
+          "frase": "El primer gráfico se hace esperar.",
+          "ruta": "/capitulos/graficos"
+        }
+      },
+      {
+        "libro": "matlab",
+        "primera": false,
+        "favor": {
+          "frase": "readtable lee un CSV o un Excel, y groupsummary resume por grupos.",
+          "ruta": "/capitulos/tablas"
+        },
+        "contra": {
+          "frase": "Es de pago. Mira si tu centro tiene licencia.",
+          "url": "https://www.mathworks.com/pricing-licensing.html"
+        }
+      }
+    ],
+    "nota": "pandas no viene con Python: es una librería que se instala aparte, y el libro de Python todavía no la trata. Por eso sus enlaces llevan al libro de SQL, donde está comprobada."
+  },
+  {
+    "id": "compartidos",
+    "uso": "Guardar datos que usa mucha gente",
+    "ejemplo": "Una academia, una tienda, una secretaría.",
+    "opciones": [
+      {
+        "libro": "sql",
+        "primera": true,
+        "favor": {
+          "frase": "Dos personas pueden cambiar lo mismo a la vez sin pisarse.",
+          "ruta": "/capitulos/transacciones"
+        },
+        "contra": {
+          "frase": "Hay que diseñar las tablas antes: cada dato, en un solo sitio.",
+          "ruta": "/capitulos/normalizacion"
+        }
+      }
+    ]
+  },
+  {
+    "id": "informe",
+    "uso": "Contar resultados: informes y apps",
+    "ejemplo": "Que otra persona los lea, o los toque.",
+    "opciones": [
+      {
+        "libro": "r",
+        "primera": true,
+        "favor": {
+          "frase": "Quarto rehace el informe cuando cambian los datos, y Shiny lo convierte en una app.",
+          "ruta": "/capitulos/shiny"
+        },
+        "contra": {
+          "frase": "La app necesita un servidor con R, o cargar R en el navegador.",
+          "ruta": "/capitulos/shiny"
+        }
+      },
+      {
+        "libro": "julia",
+        "primera": false,
+        "favor": {
+          "frase": "En Pluto, mueves un deslizador y se recalcula solo lo que depende de él.",
+          "ruta": "/capitulos/cuadernos-pluto"
+        },
+        "contra": {
+          "frase": "Cada variable solo se puede definir en una celda.",
+          "ruta": "/capitulos/cuadernos-pluto"
+        }
+      },
+      {
+        "libro": "matlab",
+        "primera": false,
+        "favor": {
+          "frase": "Un Live Script sale en PDF, Word o HTML con una orden.",
+          "ruta": "/capitulos/live-scripts"
+        },
+        "contra": {
+          "frase": "Es de pago. Mira si tu centro tiene licencia.",
+          "url": "https://www.mathworks.com/pricing-licensing.html"
+        }
+      }
+    ]
+  },
+  {
+    "id": "simular",
+    "uso": "Simular y resolver ecuaciones diferenciales",
+    "ejemplo": "Una epidemia, un café que se enfría, un péndulo.",
+    "opciones": [
+      {
+        "libro": "julia",
+        "primera": true,
+        "favor": {
+          "frase": "El método elige lo largo que es cada paso, y tu función va a toda velocidad.",
+          "ruta": "/capitulos/ecuaciones-diferenciales"
+        },
+        "contra": {
+          "frase": "Preparar el paquete la primera vez tardó 12 minutos.",
+          "ruta": "/capitulos/ecuaciones-diferenciales"
+        }
+      },
+      {
+        "libro": "matlab",
+        "primera": false,
+        "favor": {
+          "frase": "ode45 viene de serie, y con él se simula el péndulo entero.",
+          "ruta": "/capitulos/proyecto-pendulo"
+        },
+        "contra": {
+          "frase": "Es de pago. Mira si tu centro tiene licencia.",
+          "url": "https://www.mathworks.com/pricing-licensing.html"
+        }
+      }
+    ]
+  },
+  {
+    "id": "senales",
+    "uso": "Señales y control",
+    "ejemplo": "Audio, sensores, motores.",
+    "opciones": [
+      {
+        "libro": "matlab",
+        "primera": true,
+        "favor": {
+          "frase": "Del espectro al filtro, y del sensor al motor: los dos proyectos del libro son de esto.",
+          "ruta": "/capitulos/proyecto-audio"
+        },
+        "contra": {
+          "frase": "Un filtro de ranura ya hecho no viene en MATLAB base: hay que escribirlo.",
+          "ruta": "/capitulos/proyecto-audio"
+        }
+      },
+      {
+        "libro": "julia",
+        "primera": false,
+        "favor": {
+          "frase": "El paquete DSP.jl trae la ranura ya hecha.",
+          "ruta": "/capitulos/proyecto-audio",
+          "libro": "matlab"
+        },
+        "contra": {
+          "frase": "Son varios paquetes sueltos: uno lee el audio, otro hace la transformada y otro filtra.",
+          "ruta": "/capitulos/proyecto-audio",
+          "libro": "matlab"
+        }
+      }
+    ]
+  },
+  {
+    "id": "exacto",
+    "uso": "Cuentas exactas y álgebra",
+    "ejemplo": "Fracciones, raíces, polinomios, primos.",
+    "opciones": [
+      {
+        "libro": "sage",
+        "primera": true,
+        "favor": {
+          "frase": "Una suma infinita da 1/6*pi^2, no 1,6449…",
+          "ruta": "/capitulos/series"
+        },
+        "contra": {
+          "frase": "Un bucle largo va lento: unos 90 ms donde Julia tarda 4.",
+          "ruta": "/capitulos/doctests-cython"
+        }
+      },
+      {
+        "libro": "julia",
+        "primera": false,
+        "favor": {
+          "frase": "Con fracciones, A \\ b da la solución exacta, sin redondeo.",
+          "ruta": "/capitulos/algebra-lineal"
+        },
+        "contra": {
+          "frase": "No tiene sumas infinitas exactas.",
+          "ruta": "/capitulos/series",
+          "libro": "sage"
+        }
+      }
+    ]
+  },
+  {
+    "id": "demostrar",
+    "uso": "Demostrar un teorema",
+    "ejemplo": "No basta con que salga en los ejemplos.",
+    "opciones": [
+      {
+        "libro": "lean",
+        "primera": true,
+        "favor": {
+          "frase": "Si compila, está demostrado. Y puedes apoyarte en unos 180 000 teoremas.",
+          "ruta": "/capitulos/buscar"
+        },
+        "contra": {
+          "frase": "No admite saltos: hay que justificar cada paso.",
+          "ruta": "/capitulos/panel"
+        }
+      },
+      {
+        "libro": "haskell",
+        "primera": false,
+        "favor": {
+          "frase": "El programa son igualdades, y con ellas se razona como en la pizarra.",
+          "ruta": "/capitulos/demostrar"
+        },
+        "contra": {
+          "frase": "La demostración la compruebas tú, en papel.",
+          "ruta": "/capitulos/demostrar"
+        }
+      }
+    ]
+  },
+  {
+    "id": "seguro",
+    "uso": "Un programa que no puede fallar",
+    "ejemplo": "Dinero, salud, máquinas.",
+    "opciones": [
+      {
+        "libro": "rust",
+        "primera": true,
+        "favor": {
+          "frase": "Dos hilos que se pisan un dato no compilan.",
+          "ruta": "/capitulos/hilos"
+        },
+        "contra": {
+          "frase": "No sabe si el resultado es el que querías: hay que escribir pruebas.",
+          "ruta": "/capitulos/pruebas"
+        }
+      },
+      {
+        "libro": "haskell",
+        "primera": false,
+        "favor": {
+          "frase": "QuickCheck busca por ti el caso que falla.",
+          "ruta": "/capitulos/quickcheck"
+        },
+        "contra": {
+          "frase": "Que pasen cien casos no quiere decir que pasen todos.",
+          "ruta": "/capitulos/quickcheck"
+        }
+      },
+      {
+        "libro": "rattle",
+        "primera": false,
+        "favor": {
+          "frase": "El contrato se demuestra para todas las entradas.",
+          "ruta": "/capitulos/contratos"
+        },
+        "contra": {
+          "frase": "Es investigación: todavía no sirve para entregar nada.",
+          "ruta": "/capitulos/que-es"
+        }
+      }
+    ]
+  },
+  {
+    "id": "velocidad",
+    "uso": "Que vaya lo más rápido posible",
+    "ejemplo": "Muchas cuentas, y cada milisegundo importa.",
+    "opciones": [
+      {
+        "libro": "rust",
+        "primera": true,
+        "favor": {
+          "frase": "El contador del Quijote tarda menos de 30 ms, sin liberar nada a mano.",
+          "ruta": "/capitulos/palabras"
+        },
+        "contra": {
+          "frase": "Antes hay que entender al verificador de préstamos.",
+          "ruta": "/capitulos/verificador"
+        }
+      },
+      {
+        "libro": "cpp",
+        "primera": true,
+        "favor": {
+          "frase": "std::sort ordena diez millones de enteros en la mitad de tiempo que qsort de C.",
+          "ruta": "/capitulos/rendimiento"
+        },
+        "contra": {
+          "frase": "Una copia puede esconderse en un paso por valor: 7 ms en cada llamada.",
+          "ruta": "/capitulos/rendimiento"
+        }
+      },
+      {
+        "libro": "c",
+        "primera": false,
+        "favor": {
+          "frase": "Decides tú cómo se colocan los datos, y la caché lo nota.",
+          "ruta": "/capitulos/rendimiento"
+        },
+        "contra": {
+          "frase": "La memoria la vigilas tú.",
+          "ruta": "/capitulos/sanitizers"
+        }
+      },
+      {
+        "libro": "julia",
+        "primera": false,
+        "favor": {
+          "frase": "El bucle que escribes ya va rápido, sin cambiar de lenguaje.",
+          "ruta": "/capitulos/rendimiento"
+        },
+        "contra": {
+          "frase": "Fuera de una función, el mismo bucle tardó 360 veces más.",
+          "ruta": "/capitulos/rendimiento"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nucleos",
+    "uso": "Usar varios núcleos sin sustos",
+    "ejemplo": "Que dos hilos no se pisen los datos.",
+    "opciones": [
+      {
+        "libro": "rust",
+        "primera": true,
+        "favor": {
+          "frase": "Una carrera de datos no compila.",
+          "ruta": "/capitulos/hilos"
+        },
+        "contra": {
+          "frase": "Un interbloqueo sí compila.",
+          "ruta": "/capitulos/hilos"
+        }
+      },
+      {
+        "libro": "haskell",
+        "primera": false,
+        "favor": {
+          "frase": "Con STM no hay candados que coger en orden.",
+          "ruta": "/capitulos/stm"
+        },
+        "contra": {
+          "frase": "Con dos hilos ganó una vez y media, no dos.",
+          "ruta": "/capitulos/palabras"
+        }
+      },
+      {
+        "libro": "go",
+        "primera": false,
+        "favor": {
+          "frase": "Lanzar una goroutine es una palabra: go.",
+          "ruta": "/capitulos/goroutines"
+        },
+        "contra": {
+          "frase": "La carrera compila: la encuentra go run -race, al ejecutar.",
+          "ruta": "/capitulos/carreras"
+        }
+      }
+    ]
+  },
+  {
+    "id": "servicio",
+    "uso": "Un servicio que atiende a mucha gente",
+    "ejemplo": "Un chat, una web, una API.",
+    "opciones": [
+      {
+        "libro": "go",
+        "primera": true,
+        "favor": {
+          "frase": "Un chat entero, con dos goroutines por persona.",
+          "ruta": "/capitulos/chat"
+        },
+        "contra": {
+          "frase": "Si dos escriben en el mismo mapa sin candado, el programa se para.",
+          "ruta": "/capitulos/palabras"
+        }
+      },
+      {
+        "libro": "rust",
+        "primera": false,
+        "favor": {
+          "frase": "Diez mil tareas esperando ocuparon 6 MB. Con hilos, 98.",
+          "ruta": "/capitulos/async"
+        },
+        "contra": {
+          "frase": "No trae ejecutor: hay que elegir uno, como Tokio.",
+          "ruta": "/capitulos/async"
+        }
+      }
+    ]
+  },
+  {
+    "id": "entregar",
+    "uso": "Un programa para dar a cualquiera",
+    "ejemplo": "Que funcione sin instalar nada.",
+    "opciones": [
+      {
+        "libro": "go",
+        "primera": true,
+        "favor": {
+          "frase": "Un solo archivo, y puedes sacar el de Windows desde Linux.",
+          "ruta": "/capitulos/compilar"
+        },
+        "contra": {
+          "frase": "Un simple saludo ya pesa 2,3 MB.",
+          "ruta": "/capitulos/compilar"
+        }
+      },
+      {
+        "libro": "rust",
+        "primera": false,
+        "favor": {
+          "frase": "rustc junta tu código con la biblioteca de Rust en un ejecutable.",
+          "ruta": "/capitulos/compilar"
+        },
+        "contra": {
+          "frase": "Antes hay que entender propiedad, préstamos y vidas.",
+          "ruta": "/capitulos/vidas"
+        }
+      }
+    ]
+  },
+  {
+    "id": "acelerar",
+    "uso": "Acelerar un trozo de Python",
+    "ejemplo": "Todo va bien, menos una función.",
+    "opciones": [
+      {
+        "libro": "rust",
+        "primera": true,
+        "favor": {
+          "frase": "Con PyO3, contar el Quijote pasa de 275 a 35 ms, con un import normal.",
+          "ruta": "/capitulos/modulo"
+        },
+        "contra": {
+          "frase": "Devolver los datos a Python también se paga: 7 ms en la aduana.",
+          "ruta": "/capitulos/modulo"
+        }
+      },
+      {
+        "libro": "sage",
+        "primera": false,
+        "favor": {
+          "frase": "Con Cython, la misma suma pasa de unos 90 ms a menos de 1.",
+          "ruta": "/capitulos/doctests-cython"
+        },
+        "contra": {
+          "frase": "Los enteros de Cython tienen límite: el cuadrado de 2³² da 0.",
+          "ruta": "/capitulos/doctests-cython"
+        }
+      }
+    ]
+  }
+]

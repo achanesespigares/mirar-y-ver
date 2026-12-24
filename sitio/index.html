@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mirar y ver · la colección</title>
-<meta name="claude:search" content="Portada de la colección Mirar y ver: cuadro comparativo de doce lenguajes de programación: una cuadrícula panorámica que responde, lenguaje por lenguaje, a ocho preguntas como quién libera la memoria o qué pasa cuando algo falla, con cada casilla coloreada según quién se encarga. Debajo, las cifras medidas al contar las palabras del Quijote y una ficha por lenguaje con cuándo elegirlo. Estilo sobrio en vino y gris.">
+<meta name="claude:search" content="Portada de la colección Mirar y ver: cuadro comparativo de trece lenguajes de programación: una cuadrícula panorámica que responde, lenguaje por lenguaje, a ocho preguntas como quién libera la memoria o qué pasa cuando algo falla. Debajo, qué lenguaje elegir según para qué, con pros y contras, una ficha por lenguaje y las cifras medidas al contar las palabras del Quijote. Estilo sobrio en vino y gris.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Arimo:wght@400;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#171214);--ink:light-dark(#111,#eee6e8);--mute:light-dark(#6B6B6B,#a89da0);--vino:light-dark(#7A1F36,#c9576f);--oscuro:light-dark(#5A1628,#2a1419);--suave:light-dark(#F6F0EE,#241b1d);--rosa:light-dark(#ecd6dc,#4a2a32);--gris:light-dark(#6B6B6B,#5d5759);--linea:light-dark(#e4dadc,#3a2f32)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171214);--ink:light-dark(#111,#eee6e8);--mute:light-dark(#6B6B6B,#a89da0);--vino:light-dark(#7A1F36,#e08a9c);--vinof:light-dark(#7A1F36,#a33b54);--oscuro:light-dark(#5A1628,#2a1419);--suave:light-dark(#F6F0EE,#241b1d);--rosa:light-dark(#ecd6dc,#4a2a32);--gris:light-dark(#6B6B6B,#5d5759);--linea:light-dark(#e4dadc,#3a2f32)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Arimo,"Liberation Sans",Arial,sans-serif;overflow-x:clip}
@@ -27,26 +27,29 @@ header{background:#5A1628;color:#fff;padding:38px 0 34px}
 header h1{font-size:clamp(32px,5vw,52px);font-weight:800;max-width:18ch}
 header p{max-width:64ch;margin:14px 0 0;color:#eddde1}
 .sello{display:inline-block;margin-bottom:14px;padding:3px 10px;border:1px solid #c99aa6;border-radius:20px;font-size:13px;color:#f3e4e8}
+.ir{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.ir a{color:#fff;text-decoration:none;font:600 14px Montserrat,sans-serif;border:1.5px solid #c99aa6;border-radius:22px;padding:10px 16px}.ir a:hover{background:#fff;color:#5A1628}
+.ir a:focus-visible{outline:3px solid #fff;outline-offset:2px}
 </style>
 <header><div class="w">
 <span class="sello">Mirar y ver · la colección · AC Institut</span>
-<h1>Doce lenguajes, ocho preguntas</h1>
-<p>El mismo problema, resuelto en los doce libros de la colección. Cada casilla resume lo que dice un capítulo y enlaza con él. El color dice quién se encarga: tú a mano, el compilador antes de ejecutar, o el programa mientras corre.</p>
+<h1>Trece lenguajes, ocho preguntas</h1>
+<p>El mismo problema, visto en los trece libros de la colección. Cada casilla resume lo que dice un capítulo y enlaza con él. El color dice quién se encarga: tú a mano, el compilador antes de ejecutar, o el programa mientras corre.</p>
+<nav class="ir" aria-label="Partes de la página"><a href="#mapa">El mapa</a><a href="#usos">Según para qué</a><a href="#fichas">Una ficha por lenguaje</a><a href="#medido">Lo medido</a></nav>
 </div></header>
 
 <style>
 .leyenda{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 18px;font-size:14px}
 .leyenda span{display:inline-flex;align-items:center;gap:7px}
 .leyenda i{width:18px;height:14px;border-radius:3px;display:inline-block}
-.m{background:var(--gris);color:#fff}.c{background:var(--vino);color:#fff}.e{background:var(--rosa);color:var(--ink)}
+.m{background:var(--gris);color:#fff}.c{background:var(--vinof);color:#fff}.e{background:var(--rosa);color:var(--ink)}
 .n{background:transparent;color:var(--mute)}.p{background:transparent;color:var(--mute);outline:1.5px dashed var(--mute);outline-offset:-3px}
-table.mapa{border-collapse:separate;border-spacing:4px;min-width:1180px;width:100%;table-layout:fixed}
+table.mapa{border-collapse:separate;border-spacing:4px;min-width:1190px;width:100%;table-layout:fixed}
 .mapa tbody th{vertical-align:middle}.mapa th{font:700 13px/1.2 Montserrat,Arial,sans-serif;text-align:left;vertical-align:bottom;padding:4px 6px}
 .mapa thead th a{color:var(--ink);text-decoration:none;font-size:14px}.mapa thead small{display:block;font:400 11px Arimo,sans-serif;color:var(--mute);margin-bottom:3px}
-.mapa tbody th{position:sticky;left:0;background:var(--bg);width:170px;font-size:14px;z-index:1}
+.mapa tbody th{position:sticky;left:0;background:var(--bg);width:140px;font-size:14px;z-index:1}
 .mapa td{border-radius:6px;padding:7px 8px;font-size:13px;overflow-wrap:anywhere;hyphens:auto;line-height:1.3;vertical-align:top;height:66px}
 .mapa td a{color:inherit;text-decoration:none;display:block}.mapa td a:hover{text-decoration:underline}
-.mapa col.prim{width:170px}
+.mapa col.prim{width:140px}
 @media(max-width:600px){.mapa tbody th,.mapa col.prim{width:112px;font-size:12.5px}}
 .nota{font-size:14px;color:var(--mute);margin-top:14px;max-width:80ch}
 </style>
@@ -58,10 +61,61 @@ table.mapa{border-collapse:separate;border-spacing:4px;min-width:1180px;width:10
 <span><i class="c"></i>Antes de ejecutar: lo vigila el compilador</span>
 <span><i class="e"></i>Al ejecutar: lo resuelve el programa en marcha</span>
 <span><i class="n" style="outline:1px solid var(--linea)"></i>No aplica o el libro no lo trata</span>
-<span><i class="p"></i>Pendiente de comprobar en el repaso</span>
 </div>
 <div class="scroll"><table class="mapa" id="tabla"></table></div>
-<p class="nota">Las casillas de borde discontinuo son lo que hoy no puedo respaldar con un capítulo concreto. El repaso de puentes las rellena o las deja en blanco. Ese hueco es justo la lista de trabajo.</p>
+<p class="nota">Toca una casilla para ir al capítulo que lo cuenta. Unas pocas llevan al libro de otro lenguaje, que es donde está la comparación.</p>
+</div></section>
+
+<style>
+.usos{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:26px;align-items:start}
+.lusos{display:grid;gap:6px}
+.lusos button{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 14px;text-align:left;width:100%;min-height:48px;padding:9px 14px;border:1.5px solid var(--linea);border-radius:10px;background:var(--bg);color:var(--ink);font:600 15px/1.3 Montserrat,sans-serif;cursor:pointer}
+.lusos button:hover{border-color:var(--vino)}
+.lusos button[aria-expanded=true]{border-color:var(--vino);background:var(--suave)}
+.lusos button:focus-visible{outline:3px solid var(--vino);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;justify-content:flex-end}
+.chip{font:600 12.5px/1 Arimo,sans-serif;border:1.5px solid var(--vino);border-radius:14px;padding:5px 9px;color:var(--vino);white-space:nowrap}
+.chip.uno{background:var(--vinof);border-color:var(--vinof);color:#fff}
+.duso{border-radius:12px;background:var(--suave);padding:20px 22px;position:sticky;top:16px}
+.duso>h3{font-size:22px;margin:0 0 4px}.duso>p{margin:0 0 16px;color:var(--mute)}
+.op{background:var(--bg);border-radius:10px;padding:14px 16px;margin-top:10px}
+.op h4{display:flex;align-items:center;gap:10px;margin:0 0 8px;font:700 17px Montserrat,sans-serif}
+.op p{margin:6px 0 0;padding-left:26px;position:relative;font-size:15px}
+.op p::before{position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font:700 14px/1 Arimo,sans-serif}
+.op .fa::before{content:"+";background:var(--vinof);color:#fff}
+.op .co::before{content:"−";border:1.5px solid var(--mute);color:var(--ink)}
+.op p a{font-size:13px;white-space:nowrap}
+.duso>.avi{margin:14px 0 0;font-size:14px;color:var(--ink)}
+@media(max-width:860px){.usos{grid-template-columns:minmax(0,1fr)}.duso{position:static;padding:16px}}
+@media(max-width:560px){.lusos button{grid-template-columns:minmax(0,1fr)}.chips{justify-content:flex-start}}
+</style>
+<section id="usos"><div class="w">
+<h2>Según para qué</h2>
+<p class="lead">Busca lo que quieres hacer. En vino, por dónde empezaría yo; con borde, otras buenas opciones. Al tocar una línea salen los pros y los contras, cada uno con su capítulo.</p>
+<div class="usos"><div class="lusos" id="lusos"></div><div class="duso" id="duso" role="region" aria-live="polite"></div></div>
+<p class="nota">El orden es mi elección, y otro profesor podría cambiarlo. Los datos no: están en los libros. Solo salen los lenguajes de la colección.</p>
+</div></section>
+
+<style>
+.pestanas{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.pestanas button{font:600 14px Montserrat,sans-serif;min-height:44px;padding:8px 14px;border-radius:22px;border:1.5px solid var(--linea);background:var(--bg);color:var(--ink);cursor:pointer}
+.pestanas button[aria-selected=true]{background:var(--vinof);border-color:var(--vinof);color:#fff}
+.pestanas button.vacia{border-style:dashed;color:var(--mute)}
+.pestanas button:focus-visible{outline:3px solid var(--vino);outline-offset:2px}
+.ficha{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media(max-width:760px){.ficha{grid-template-columns:minmax(0,1fr)}}
+.ficha>div{border-radius:10px;padding:18px 20px}
+.si{background:var(--suave)}.no{border:1px solid var(--linea)}
+.ficha h3{font-size:20px}.ficha ul{margin:0;padding-left:18px}.ficha li{margin-bottom:10px}
+.ficha li small{display:block;color:var(--mute);font-size:13px}
+.coste{grid-column:1/-1;border:1px solid var(--linea)}
+.porhacer{border:1.5px dashed var(--mute);border-radius:10px;padding:22px;color:var(--mute);max-width:70ch}
+</style>
+<section id="fichas"><div class="w">
+<h2>Una ficha por lenguaje</h2>
+<p class="lead">Después del mapa, la lente gran angular: para cada lenguaje, cuándo elegirlo y cuándo no, siempre con el dato que lo respalda.</p>
+<div class="pestanas" role="tablist" id="pestanas"></div>
+<div id="ficha" role="tabpanel"></div>
 </div></section>
 
 <style>
@@ -103,34 +157,12 @@ h3{font-size:18px;margin:0 0 12px}
 </div></section>
 
 <style>
-.pestanas{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
-.pestanas button{font:600 14px Montserrat,sans-serif;min-height:44px;padding:8px 14px;border-radius:22px;border:1.5px solid var(--linea);background:var(--bg);color:var(--ink);cursor:pointer}
-.pestanas button[aria-selected=true]{background:var(--vino);border-color:var(--vino);color:#fff}
-.pestanas button.vacia{border-style:dashed;color:var(--mute)}
-.pestanas button:focus-visible{outline:3px solid var(--vino);outline-offset:2px}
-.ficha{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
-@media(max-width:760px){.ficha{grid-template-columns:minmax(0,1fr)}}
-.ficha>div{border-radius:10px;padding:18px 20px}
-.si{background:var(--suave)}.no{border:1px solid var(--linea)}
-.ficha h3{font-size:20px}.ficha ul{margin:0;padding-left:18px}.ficha li{margin-bottom:10px}
-.ficha li small{display:block;color:var(--mute);font-size:13px}
-.coste{grid-column:1/-1;border:1px solid var(--linea)}
-.porhacer{border:1.5px dashed var(--mute);border-radius:10px;padding:22px;color:var(--mute);max-width:70ch}
-</style>
-<section id="fichas"><div class="w">
-<h2>Una ficha por lenguaje</h2>
-<p class="lead">Después del mapa, la lente gran angular: para cada lenguaje, cuándo elegirlo y cuándo no, siempre con el dato que lo respalda. La de Rust ya está escrita; las otras once están en preparación.</p>
-<div class="pestanas" role="tablist" id="pestanas"></div>
-<div id="ficha" role="tabpanel"></div>
-</div></section>
-
-<style>
 footer{background:var(--suave);padding:30px 0;font-size:14px;color:var(--mute)}
 footer p{margin:0 0 8px;max-width:80ch}
 </style>
 <footer><div class="w">
-<p><strong>Fuentes:</strong> los doce libros de la colección «Mirar y ver · cómo piensa tu código» (AC Institut), en <code>c</code>, <code>cpp</code>, <code>rust</code>, <code>go</code>, <code>haskell</code>, <code>python</code>, <code>r</code>, <code>julia</code>, <code>matlab</code>, <code>sage</code>, <code>lean</code> y <code>sql</code>.antonychanes.com. Las cifras de «contar palabras» salen de los capítulos <code>/capitulos/palabras</code> de C, C++, Rust, Go y Haskell.</p>
-<p>Primera versión, diciembre de 2026. Las casillas pendientes y las fichas que faltan se completan en el repaso de puentes de cada libro.</p>
+<p><strong>Fuentes:</strong> los trece libros de la colección «Mirar y ver · cómo piensa tu código» (AC Institut), en <code>c</code>, <code>cpp</code>, <code>rust</code>, <code>go</code>, <code>haskell</code>, <code>python</code>, <code>r</code>, <code>julia</code>, <code>matlab</code>, <code>sage</code>, <code>lean</code>, <code>rattle</code> y <code>sql</code>.antonychanes.com. Las cifras de «contar palabras» salen de los capítulos <code>/capitulos/palabras</code> de C, C++, Rust, Go y Haskell.</p>
+<p>Diciembre de 2026. Los tiempos se han medido en el ordenador de cada libro: sirven para comparar dentro de una frase, no entre dos libros distintos.</p>
 </div></footer>
 
 <script>
@@ -138,7 +170,7 @@ footer p{margin:0 0 8px;max-width:80ch}
 const L=[
  ['C','c','sistemas'],['C++','cpp','sistemas'],['Rust','rust','sistemas'],['Go','go','sistemas'],
  ['Haskell','haskell','funcional'],['Python','python','datos'],['R','r','datos'],['Julia','julia','datos'],
- ['MATLAB','matlab','datos'],['SageMath','sage','matemáticas'],['Lean 4','lean','matemáticas'],['SQL','sql','consultas']];
+ ['MATLAB','matlab','datos'],['SageMath','sage','matemáticas'],['Lean 4','lean','matemáticas'],['Rattle','rattle','demostrado'],['SQL','sql','consultas']];
 const web=s=>'https://'+s+'.antonychanes.com';
 // [texto, tipo, ruta]  tipo: m a mano · c antes de ejecutar · e al ejecutar · n no aplica · p pendiente
 // Cada libro tiene su archivo, libros/<libro>.json: sus ocho casillas y su ficha.
@@ -148,13 +180,16 @@ const Q=[['ejecutar','¿Cómo llega a ejecutarse?'],['memoria','¿Quién libera 
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const t=document.getElementById('tabla');
 const enlace=(s,r,txt)=>r?`<a href="${web(s)}${esc(r)}">${txt}</a>`:txt;
+// Un dato puede venir del libro de otro lenguaje: entonces lleva "libro"
+const NOMBRE=Object.fromEntries(L.map(([n,s])=>[s,n]));
+const cap=(s,x)=>x.url?` <a href="${esc(x.url)}">MathWorks</a>`:` <a href="${web(x.libro||s)}${esc(x.ruta)}">${x.libro&&x.libro!==s?'Libro de '+esc(NOMBRE[x.libro]):'Ver capítulo'}</a>`;
 function tabla(D){
  t.innerHTML='<colgroup><col class="prim">'+L.map(()=>'<col>').join('')+'</colgroup><thead><tr><th></th>'+
  L.map(([n,s,f])=>`<th scope="col"><small>${f}</small><a href="${web(s)}">${esc(n)}</a></th>`).join('')+'</tr></thead><tbody>'+
  Q.map(([k,q])=>'<tr><th scope="row">'+esc(q)+'</th>'+L.map(([n,s])=>{
   const c=(D[s]&&D[s].casillas[k])||{texto:'—',tipo:'p'};
   const k2=['m','c','e','n'].includes(c.tipo)?c.tipo:'p';
-  return `<td class="${k2}"${k2==='p'?' title="Pendiente de comprobar"':''}>${enlace(s,c.ruta,esc(c.texto))}</td>`}).join('')+'</tr>').join('')+'</tbody>';
+  return `<td class="${k2}"${k2==='p'?' title="Pendiente de comprobar"':''}>${enlace(c.libro||s,c.ruta,esc(c.texto))}</td>`}).join('')+'</tr>').join('')+'</tbody>';
 }
 
 // contar palabras · ms medidos en cada libro
@@ -173,7 +208,7 @@ document.getElementById('atrapa').innerHTML=A.map(([n,x,s,r])=>`<li><b>${n}:</b>
 // fichas
 const P=document.getElementById('pestanas'),Fi=document.getElementById('ficha');
 let D={};
-const li=s=>x=>`<li>${esc(x.frase)}<small>${esc(x.dato)} <a href="${web(s)}${esc(x.ruta)}">Ver capítulo</a></small></li>`;
+const li=s=>x=>`<li>${esc(x.frase)}<small>${esc(x.dato)}${cap(s,x)}</small></li>`;
 function pestanas(){
  P.innerHTML=L.map(([n,s],i)=>`<button role="tab" id="t-${s}" aria-selected="false" class="${D[s]&&D[s].ficha?'':'vacia'}" data-i="${i}">${esc(n)}</button>`).join('');
 }
@@ -186,6 +221,24 @@ function ver(i){
 }
 P.addEventListener('click',e=>{const b=e.target.closest('button');if(b)ver(+b.dataset.i)});
 P.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(!k)return;const i=(+document.activeElement.dataset.i+k+L.length)%L.length;P.children[i].focus();ver(i)});
+// según para qué
+const LU=document.getElementById('lusos'),DU=document.getElementById('duso'),estrecho=matchMedia('(max-width:860px)');
+let U=[],uso=-1;
+function abre(i,toca){
+ if(toca&&estrecho.matches&&i===uso){uso=-1;}else uso=i;
+ [...LU.querySelectorAll('button')].forEach((b,k)=>b.setAttribute('aria-expanded',k===uso));
+ const x=U[uso];DU.hidden=!x;
+ if(x)DU.innerHTML=`<h3>${esc(x.uso)}</h3><p>${esc(x.ejemplo)}</p>`+x.opciones.map(o=>`<div class="op"><h4>${esc(o.nombre||NOMBRE[o.libro])}<span class="chip${o.primera?' uno':''}">${o.primera?'Empezaría por aquí':'También'}</span></h4><p class="fa">${esc(o.favor.frase)}${cap(o.libro,o.favor)}</p><p class="co">${esc(o.contra.frase)}${cap(o.libro,o.contra)}</p></div>`).join('')+(x.nota?`<p class="avi">${esc(x.nota)}</p>`:'');
+ // en el móvil, los pros y los contras se abren justo debajo de la línea tocada
+ if(estrecho.matches&&x)LU.querySelectorAll('button')[uso].after(DU);
+ else if(!estrecho.matches)LU.after(DU);
+}
+fetch('usos.json').then(r=>r.json()).then(d=>{
+ U=d;LU.innerHTML=U.map((x,i)=>`<button type="button" aria-expanded="false" data-i="${i}"><span>${esc(x.uso)}</span><span class="chips">${x.opciones.map(o=>`<span class="chip${o.primera?' uno':''}">${esc(o.nombre||NOMBRE[o.libro])}</span>`).join('')}</span></button>`).join('');
+ LU.addEventListener('click',e=>{const b=e.target.closest('button');if(b)abre(+b.dataset.i,true)});
+ abre(estrecho.matches?-1:0);
+ estrecho.addEventListener('change',()=>abre(uso<0&&!estrecho.matches?0:uso));
+}).catch(()=>{DU.textContent='No se ha podido cargar la lista de usos.'});
 tabla(D);pestanas();ver(2);
 Promise.all(L.map(([n,s])=>fetch('libros/'+s+'.json').then(r=>r.json()).then(d=>[s,d]).catch(()=>[s,null])))
  .then(xs=>{for(const [s,d] of xs)if(d)D[s]=d;const sel=[...P.children].findIndex(b=>b.getAttribute('aria-selected')==='true');tabla(D);pestanas();ver(sel<0?2:sel)});

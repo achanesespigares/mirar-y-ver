@@ -7,16 +7,17 @@
       "ruta": "/capitulos/preparador"
     },
     "memoria": {
-      "texto": "El de Python",
-      "tipo": "p"
+      "texto": "Fuera del libro",
+      "tipo": "n"
     },
     "falta": {
-      "texto": "—",
-      "tipo": "p"
+      "texto": "Fuera del libro",
+      "tipo": "n"
     },
     "falla": {
-      "texto": "Las de Python",
-      "tipo": "p"
+      "texto": "Las excepciones de Python",
+      "tipo": "e",
+      "ruta": "/capitulos/limites"
     },
     "tipos": {
       "texto": "Padres y coerción",
@@ -38,5 +39,38 @@
       "ruta": "/capitulos/doctests-cython"
     }
   },
-  "ficha": null
+  "ficha": {
+    "si": [
+      {
+        "frase": "Quieres el resultado exacto, no un decimal.",
+        "dato": "La suma de todos los 1/k² da 1/6*pi^2.",
+        "ruta": "/capitulos/series"
+      },
+      {
+        "frase": "Mezclas álgebra, números, grupos y grafos.",
+        "dato": "Sage reparte el trabajo entre PARI, GAP, Singular, Maxima y otros, con un solo lenguaje.",
+        "ruta": "/capitulos/debajo"
+      },
+      {
+        "frase": "Preparas ejercicios con soluciones redondas.",
+        "dato": "El fabricante de hojas inventa la ecuación desde la solución, y Sage la resuelve para comprobarla: doce de doce.",
+        "ruta": "/capitulos/fabricante"
+      }
+    ],
+    "no": [
+      {
+        "frase": "Tienes un bucle largo con números corrientes.",
+        "dato": "Sumar hasta un millón: unos 90 ms en Sage, 23 en Python y 4 en Julia.",
+        "ruta": "/capitulos/doctests-cython"
+      },
+      {
+        "frase": "Quieres una demostración, no una comprobación.",
+        "dato": "Sage comprobó doce casos. Lean lo demostró para todos.",
+        "ruta": "/capitulos/fabricante",
+        "libro": "lean"
+      }
+    ],
+    "coste": "Cada número pertenece a un conjunto, su padre, y de eso depende la cuenta. Hay que saber siempre en cuál estás (capítulo 21).",
+    "coste_ruta": "/capitulos/padres"
+  }
 }

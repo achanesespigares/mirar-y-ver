@@ -2,8 +2,9 @@
   "nombre": "MATLAB",
   "casillas": {
     "ejecutar": {
-      "texto": "Intérprete con JIT",
-      "tipo": "p"
+      "texto": "Lo compila mientras lo ejecuta (JIT)",
+      "tipo": "e",
+      "ruta": "/capitulos/vectorizar"
     },
     "memoria": {
       "texto": "Copia al escribir",
@@ -11,8 +12,9 @@
       "ruta": "/capitulos/copia-al-escribir"
     },
     "falta": {
-      "texto": "NaN o missing",
-      "tipo": "p"
+      "texto": "NaN, que se contagia",
+      "tipo": "e",
+      "ruta": "/capitulos/calculadora"
     },
     "falla": {
       "texto": "try y catch",
@@ -20,12 +22,14 @@
       "ruta": "/capitulos/errores-pruebas"
     },
     "tipos": {
-      "texto": "Clases",
-      "tipo": "p"
+      "texto": "Clases, con sus propios operadores",
+      "tipo": "e",
+      "ruta": "/capitulos/clases"
     },
     "a-la-vez": {
-      "texto": "—",
-      "tipo": "p"
+      "texto": "parfor, con un añadido aparte",
+      "tipo": "e",
+      "ruta": "/capitulos/rendimiento"
     },
     "probar": {
       "texto": "Pruebas",
@@ -33,9 +37,46 @@
       "ruta": "/capitulos/errores-pruebas"
     },
     "otro-lenguaje": {
-      "texto": "—",
-      "tipo": "p"
+      "texto": "Fuera del libro",
+      "tipo": "n"
     }
   },
-  "ficha": null
+  "ficha": {
+    "si": [
+      {
+        "frase": "Trabajas con señales.",
+        "dato": "Limpiar una grabación, de 2,6 a 14,1 decibelios, solo con MATLAB base.",
+        "ruta": "/capitulos/proyecto-audio"
+      },
+      {
+        "frase": "Diseñas sistemas de control.",
+        "dato": "El péndulo mide y corrige cien veces por segundo. Con viento, vuelve a la vertical en unos 5 segundos.",
+        "ruta": "/capitulos/proyecto-pendulo"
+      },
+      {
+        "frase": "Tu problema son matrices.",
+        "dato": "Un sistema de ecuaciones se resuelve con un signo: A \\ b.",
+        "ruta": "/capitulos/algebra-lineal"
+      },
+      {
+        "frase": "Quieres el informe y el código en el mismo archivo.",
+        "dato": "Un Live Script se exporta a PDF, HTML, Word, LaTeX, Markdown o Jupyter.",
+        "ruta": "/capitulos/live-scripts"
+      }
+    ],
+    "no": [
+      {
+        "frase": "Quieres repartir el trabajo entre núcleos sin comprar nada más.",
+        "dato": "parfor necesita la Parallel Computing Toolbox. Sin ella, el bucle va en serie.",
+        "ruta": "/capitulos/rendimiento"
+      },
+      {
+        "frase": "Necesitas resultados exactos.",
+        "dato": "0.1 + 0.2 == 0.3 da 0. Para fracciones y raíces exactas está SageMath.",
+        "ruta": "/capitulos/calculadora"
+      }
+    ],
+    "coste": "Es un programa de pago. Y hay que coger dos costumbres: vectorizar y reservar antes el sitio. Hacer crecer un vector fue unas 40 veces más lento (capítulo 17).",
+    "coste_ruta": "/capitulos/vectorizar"
+  }
 }

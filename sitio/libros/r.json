@@ -2,16 +2,19 @@
   "nombre": "R",
   "casillas": {
     "ejecutar": {
-      "texto": "Intérprete",
-      "tipo": "p"
+      "texto": "Intérprete; debajo, funciones en C",
+      "tipo": "e",
+      "ruta": "/capitulos/rendimiento"
     },
     "memoria": {
       "texto": "Copia al modificar",
-      "tipo": "p"
+      "tipo": "e",
+      "ruta": "/capitulos/vectores"
     },
     "falta": {
       "texto": "NA, que se contagia",
-      "tipo": "p"
+      "tipo": "e",
+      "ruta": "/capitulos/calculadora"
     },
     "falla": {
       "texto": "stop y tryCatch",
@@ -24,8 +27,9 @@
       "ruta": "/capitulos/objetos"
     },
     "a-la-vez": {
-      "texto": "—",
-      "tipo": "n"
+      "texto": "mclapply: varios procesos",
+      "tipo": "e",
+      "ruta": "/capitulos/rendimiento"
     },
     "probar": {
       "texto": "Pruebas",
@@ -33,9 +37,47 @@
       "ruta": "/capitulos/errores-pruebas"
     },
     "otro-lenguaje": {
-      "texto": "—",
-      "tipo": "p"
+      "texto": "Rcpp: funciones en C++",
+      "tipo": "c",
+      "ruta": "/capitulos/rendimiento"
     }
   },
-  "ficha": null
+  "ficha": {
+    "si": [
+      {
+        "frase": "Tu pregunta es de estadística.",
+        "dato": "Con la aleta, la especie y el sexo, un modelo explica el 87 % de la variación del peso de los pingüinos.",
+        "ruta": "/capitulos/modelos"
+      },
+      {
+        "frase": "Quieres gráficos que se construyan pieza a pieza.",
+        "dato": "Con ggplot2, una capa más es un + más, y facet_wrap saca un panel por isla.",
+        "ruta": "/capitulos/ggplot2"
+      },
+      {
+        "frase": "Tienes que rehacer el mismo informe con otros datos.",
+        "dato": "Con Quarto, el mismo documento sirve para otra isla cambiando un parámetro.",
+        "ruta": "/capitulos/informes-quarto"
+      },
+      {
+        "frase": "Quieres una aplicación web sin aprender HTML.",
+        "dato": "Una app de Shiny tiene dos piezas de R: lo que se ve y lo que se calcula.",
+        "ruta": "/capitulos/shiny"
+      }
+    ],
+    "no": [
+      {
+        "frase": "Tu cálculo es un bucle que no se puede vectorizar.",
+        "dato": "Sumar un millón de números con un bucle: 12,5 ms en R, 2,5 en C++.",
+        "ruta": "/capitulos/rendimiento"
+      },
+      {
+        "frase": "Quien la use no puede tener R detrás.",
+        "dato": "Una app de Shiny necesita un servidor con R, o cargar R en el navegador, donde no van todos los paquetes.",
+        "ruta": "/capitulos/shiny"
+      }
+    ],
+    "coste": "Hay que cambiar de costumbre: en R todo es un vector, y se trabaja con el vector entero. Hacer crecer uno casilla a casilla tardó unas 2000 veces más (capítulo 23).",
+    "coste_ruta": "/capitulos/rendimiento"
+  }
 }

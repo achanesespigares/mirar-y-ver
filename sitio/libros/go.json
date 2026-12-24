@@ -12,8 +12,9 @@
       "ruta": "/capitulos/recolector"
     },
     "falta": {
-      "texto": "nil",
-      "tipo": "p"
+      "texto": "nil: si vas a donde apunta, pánico",
+      "tipo": "e",
+      "ruta": "/capitulos/punteros"
     },
     "falla": {
       "texto": "if err != nil",
@@ -41,5 +42,37 @@
       "ruta": "/capitulos/medir#id-9-cruzar-a-c-cgo"
     }
   },
-  "ficha": null
+  "ficha": {
+    "si": [
+      {
+        "frase": "Haces un servicio que atiende a mucha gente a la vez.",
+        "dato": "El chat en directo lleva dos goroutines por persona: una lee y otra escribe.",
+        "ruta": "/capitulos/chat"
+      },
+      {
+        "frase": "Tienes miles de tareas que sobre todo esperan.",
+        "dato": "Con 100 000 goroutines esperando, cada pila ocupa entre 2 y 3 KB.",
+        "ruta": "/capitulos/planificador"
+      },
+      {
+        "frase": "Quieres dar tu programa a alguien que no tiene nada instalado.",
+        "dato": "Sale un solo archivo, de 2,3 MB para un saludo. Desde Linux puedes sacar el de Windows.",
+        "ruta": "/capitulos/compilar"
+      }
+    ],
+    "no": [
+      {
+        "frase": "No puedes permitirte una carrera de datos.",
+        "dato": "Dos goroutines que escriben en el mismo mapa compilan, y el programa se para al ejecutarlo. En Rust no compila.",
+        "ruta": "/capitulos/palabras"
+      },
+      {
+        "frase": "Vas a llamar a C continuamente.",
+        "dato": "Cruzar a C cuesta unas 25 veces lo que una llamada normal de Go.",
+        "ruta": "/capitulos/medir"
+      }
+    ],
+    "coste": "Se escribe mucho if err != nil: cada función que puede fallar devuelve su error, y hay que mirarlo una a una (capítulo 12).",
+    "coste_ruta": "/capitulos/errores"
+  }
 }

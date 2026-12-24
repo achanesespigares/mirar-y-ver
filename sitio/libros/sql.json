@@ -3,7 +3,8 @@
   "casillas": {
     "ejecutar": {
       "texto": "Dices qué; el motor decide cómo",
-      "tipo": "p"
+      "tipo": "e",
+      "ruta": "/capitulos/orden"
     },
     "memoria": {
       "texto": "El motor",
@@ -39,5 +40,42 @@
       "ruta": "/capitulos/python-r"
     }
   },
-  "ficha": null
+  "ficha": {
+    "si": [
+      {
+        "frase": "Tienes muchos datos, y están en tablas.",
+        "dato": "De un archivo de 929 604 filas a las respuestas, en unos 6 segundos.",
+        "ruta": "/capitulos/proyecto-datos"
+      },
+      {
+        "frase": "Varias personas cambian los mismos datos a la vez.",
+        "dato": "Dos mesas piden la última plaza. La segunda espera, y lee que ya no queda.",
+        "ruta": "/capitulos/transacciones"
+      },
+      {
+        "frase": "Quieres que los datos se defiendan solos.",
+        "dato": "Con una regla en la tabla, las plazas no pueden bajar de cero, escriba quien escriba.",
+        "ruta": "/capitulos/restricciones"
+      },
+      {
+        "frase": "Prefieres decir qué quieres, y no cómo se calcula.",
+        "dato": "4000 medias: más de 2 segundos con un bucle, 6 milisegundos con GROUP BY.",
+        "ruta": "/capitulos/rendimiento"
+      }
+    ],
+    "no": [
+      {
+        "frase": "Necesitas un modelo o un gráfico.",
+        "dato": "SQL te da la tabla. Desde Python o R la lees, y allí sigues.",
+        "ruta": "/capitulos/python-r"
+      },
+      {
+        "frase": "Tu cálculo va fila a fila, y cada paso depende del anterior.",
+        "dato": "Un bucle dentro de PostgreSQL acabó leyendo la tabla 4000 veces.",
+        "ruta": "/capitulos/rendimiento"
+      }
+    ],
+    "coste": "Hay que pensar en conjuntos de filas, y acostumbrarse a que NULL no es ni verdadero ni falso (capítulo 2).",
+    "coste_ruta": "/capitulos/where"
+  }
 }

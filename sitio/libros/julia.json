@@ -12,8 +12,9 @@
       "ruta": "/capitulos/memoria"
     },
     "falta": {
-      "texto": "missing",
-      "tipo": "p"
+      "texto": "missing, que se contagia",
+      "tipo": "e",
+      "ruta": "/capitulos/calculadora"
     },
     "falla": {
       "texto": "Excepciones",
@@ -36,9 +37,47 @@
       "ruta": "/capitulos/errores-pruebas"
     },
     "otro-lenguaje": {
-      "texto": "El problema de los dos lenguajes",
-      "tipo": "p"
+      "texto": "@ccall: llama a C en una línea",
+      "tipo": "m",
+      "ruta": "/capitulos/rendimiento"
     }
   },
-  "ficha": null
+  "ficha": {
+    "si": [
+      {
+        "frase": "Escribes tú el bucle y quieres que vaya deprisa.",
+        "dato": "Diez millones de sumas: 0,007 segundos. En Python, 0,28; en R, 0,27.",
+        "ruta": "/capitulos/rendimiento"
+      },
+      {
+        "frase": "Simulas algo que cambia con el tiempo.",
+        "dato": "El café que se enfría se resuelve en 9 pasos, y el programa elige lo largo que es cada uno.",
+        "ruta": "/capitulos/ecuaciones-diferenciales"
+      },
+      {
+        "frase": "Tienes tus propios tipos y quieres operar con ellos.",
+        "dato": "Julia elige qué hacer mirando los tipos de todos los argumentos. Una regla nueva es un método nuevo.",
+        "ruta": "/capitulos/despacho-multiple"
+      },
+      {
+        "frase": "Quieres repartir el cálculo entre los núcleos.",
+        "dato": "La misma suma: 3,18 segundos con un hilo, 1,63 con dos.",
+        "ruta": "/capitulos/paralelismo"
+      }
+    ],
+    "no": [
+      {
+        "frase": "Lanzas programas cortos y no quieres esperar.",
+        "dato": "Cargar Plots tardó 1,7 segundos y el primer gráfico, 0,3. El segundo, 0,03.",
+        "ruta": "/capitulos/graficos"
+      },
+      {
+        "frase": "Trabajas con enteros enormes sin pensar en ello.",
+        "dato": "Si un entero se pasa del límite, da la vuelta sin avisar. Hay que pedir big().",
+        "ruta": "/capitulos/calculadora"
+      }
+    ],
+    "coste": "Hay que escribir pensando en lo que Julia puede prever. El mismo bucle, fuera de una función, tardó unas 360 veces más (capítulo 19).",
+    "coste_ruta": "/capitulos/rendimiento"
+  }
 }

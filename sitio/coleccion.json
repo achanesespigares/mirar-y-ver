@@ -58,5 +58,10 @@
     "nombre": "Go",
     "web": "https://go.antonychanes.com",
     "publicado": true
+  },
+  "rattle": {
+    "nombre": "Rattle",
+    "web": "https://rattle.antonychanes.com",
+    "publicado": true
   }
 }
