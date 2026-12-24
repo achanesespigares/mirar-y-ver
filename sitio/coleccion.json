@@ -73,5 +73,15 @@
     "nombre": "TypeScript",
     "web": "https://typescript.antonychanes.com",
     "publicado": true
+  },
+  "git": {
+    "nombre": "Git y GitHub",
+    "web": "https://git.antonychanes.com",
+    "publicado": true
+  },
+  "ia": {
+    "nombre": "IA",
+    "web": "https://ia.antonychanes.com",
+    "publicado": true
   }
 }

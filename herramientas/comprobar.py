@@ -6,6 +6,9 @@
   y «Lo que cuesta», y cada frase lleva su dato y su ruta.
 - sitio/usos.json, la entrada «según para qué»: cada opción lleva un pro y un contra, con su ruta.
 - Una ruta es del propio libro, salvo que al lado diga «libro»: entonces es de ese otro.
+- Los libros que no son de un lenguaje (Git, IA) llevan otro molde: partes con su número de capítulos
+  y los capítulos ya escritos, cada uno con su ruta.
+- Todos los libros están en sitio/coleccion.json.
 - Con --red, cada ruta tiene que ser una página publicada del libro
   (se mira en https://<libro>.antonychanes.com/myst.xref.json).
 
@@ -17,6 +20,7 @@ import urllib.request
 from pathlib import Path
 
 LIBROS = ["c", "cpp", "rust", "go", "haskell", "python", "r", "julia", "mojo", "typescript", "matlab", "sage", "lean", "rattle", "sql"]
+APARTE = ["git", "ia"]  # no son de un lenguaje: salen en «Alrededor del código»
 CLAVES = ["ejecutar", "memoria", "falta", "falla", "tipos", "a-la-vez", "probar", "otro-lenguaje"]
 TIPOS = {"m", "c", "e", "n", "p"}
 
@@ -77,6 +81,28 @@ for libro in LIBROS:
         if "coste_ruta" in f:
             mira_ruta(libro, "ficha coste", f["coste_ruta"])
 
+for libro in APARTE:
+    archivo = raiz / f"{libro}.json"
+    if not archivo.exists():
+        fallos.append(f"falta {archivo.name}")
+        continue
+    d = json.loads(archivo.read_text(encoding="utf-8"))
+    for clave in ("nombre", "lema", "resumen", "partes", "capitulos"):
+        if not d.get(clave):
+            fallos.append(f"{libro}: falta «{clave}»")
+    total = sum(p["capitulos"] for p in d.get("partes", []))
+    numeros = [c["n"] for c in d.get("capitulos", [])]
+    if numeros != sorted(set(numeros)) or any(not 1 <= n <= total for n in numeros):
+        fallos.append(f"{libro}: los capítulos van en orden, sin repetir y entre 1 y {total}")
+    for c in d.get("capitulos", []):
+        if not c.get("titulo") or not c.get("pregunta"):
+            fallos.append(f"{libro}: capítulo {c['n']}: falta el título o la pregunta")
+        mira_ruta(libro, f"capítulo {c['n']}", c.get("ruta"))
+
+coleccion = json.loads((raiz.parent / "coleccion.json").read_text(encoding="utf-8"))
+if set(coleccion) != set(LIBROS + APARTE):
+    fallos.append(f"coleccion.json no tiene los mismos libros: {sorted(set(coleccion) ^ set(LIBROS + APARTE))}")
+
 usos = json.loads((raiz.parent / "usos.json").read_text(encoding="utf-8"))
 for u in usos:
     if not any(o["primera"] for o in u["opciones"]):
@@ -98,4 +124,4 @@ escritas = sum(1 for l in LIBROS if json.loads((raiz / f"{l}.json").read_text())
 pendientes = sum(
     1 for l in LIBROS for c in json.loads((raiz / f"{l}.json").read_text())["casillas"].values() if c["tipo"] == "p"
 )
-print(f"Bien: {len(LIBROS)} libros, {escritas} fichas escritas, {pendientes} casillas pendientes, {len(usos)} usos" + (" (rutas comprobadas en la web)" if red else ""))
+print(f"Bien: {len(LIBROS)} libros de lenguajes y {len(APARTE)} aparte, {escritas} fichas escritas, {pendientes} casillas pendientes, {len(usos)} usos" + (" (rutas comprobadas en la web)" if red else ""))

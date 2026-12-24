@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mirar y ver · la colección</title>
-<meta name="claude:search" content="Portada de la colección Mirar y ver: cuadro comparativo de quince lenguajes de programación: una cuadrícula panorámica que responde, lenguaje por lenguaje, a ocho preguntas como quién libera la memoria o qué pasa cuando algo falla. Debajo, qué lenguaje elegir según para qué, con pros y contras, una ficha por lenguaje y las cifras medidas al contar las palabras del Quijote. Estilo sobrio en vino y gris.">
+<meta name="claude:search" content="Portada de la colección Mirar y ver: cuadro comparativo de quince lenguajes de programación: una cuadrícula panorámica que responde, lenguaje por lenguaje, a ocho preguntas como quién libera la memoria o qué pasa cuando algo falla. Debajo, qué lenguaje elegir según para qué, con pros y contras, una ficha por lenguaje y las cifras medidas al contar las palabras del Quijote. Al final, los dos libros que no son de un lenguaje, Git y GitHub e IA, con sus capítulos. Estilo sobrio en vino y gris.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Arimo:wght@400;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
 <style>
@@ -33,8 +33,8 @@ header p{max-width:64ch;margin:14px 0 0;color:#eddde1}
 <header><div class="w">
 <span class="sello">Mirar y ver · la colección · AC Institut</span>
 <h1>Quince lenguajes, ocho preguntas</h1>
-<p>El mismo problema, visto en los quince libros de la colección. Cada casilla resume lo que dice un capítulo y enlaza con él. El color dice quién se encarga: tú a mano, el compilador antes de ejecutar, o el programa mientras corre.</p>
-<nav class="ir" aria-label="Partes de la página"><a href="#mapa">El mapa</a><a href="#usos">Según para qué</a><a href="#fichas">Una ficha por lenguaje</a><a href="#medido">Lo medido</a></nav>
+<p>El mismo problema, visto en los quince libros de lenguajes. Cada casilla resume lo que dice un capítulo y enlaza con él. El color dice quién se encarga: tú a mano, el compilador antes de ejecutar, o el programa mientras corre.</p>
+<nav class="ir" aria-label="Partes de la página"><a href="#mapa">El mapa</a><a href="#usos">Según para qué</a><a href="#fichas">Una ficha por lenguaje</a><a href="#medido">Lo medido</a><a href="#alrededor">Git e IA</a></nav>
 </div></header>
 
 <style>
@@ -157,11 +157,37 @@ h3{font-size:18px;margin:0 0 12px}
 </div></section>
 
 <style>
+.alr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
+@media(max-width:860px){.alr{grid-template-columns:minmax(0,1fr)}}
+.alr article{border:1px solid var(--linea);border-radius:12px;padding:24px 24px 20px}
+.alr h3{font-size:26px;margin:0}.alr h3 a{color:var(--ink);text-decoration:none}.alr h3 a:hover{text-decoration:underline}
+.alr .lema{margin:4px 0 14px;color:var(--vino);font:600 15px/1.3 Montserrat,sans-serif}
+.alr .res{margin:0 0 20px}
+.partes{list-style:none;margin:0;padding:16px 18px;border-radius:10px;background:var(--suave);display:grid;gap:11px}
+.partes li{display:grid;grid-template-columns:minmax(0,1fr) 122px;gap:12px;align-items:center;font-size:14px;line-height:1.3}
+.partes li>span:last-child{display:flex;gap:4px}
+.partes i{width:16px;height:16px;border-radius:4px;border:1.5px solid var(--mute)}
+.partes i.ya{background:var(--vinof);border-color:var(--vinof)}
+.van{margin:10px 0 18px;font-size:14px;color:var(--mute)}
+.caps{list-style:none;margin:0;padding:0}
+.caps li{border-top:1px solid var(--linea)}
+.caps a{display:grid;grid-template-columns:26px minmax(0,1fr);gap:4px 8px;padding:11px 4px;color:var(--ink);text-decoration:none}
+.caps a:hover{background:var(--suave)}.caps a:focus-visible{outline:3px solid var(--vino);outline-offset:-1px}
+.caps b{font:700 15px/1.35 Montserrat,sans-serif}.caps em{font:700 15px/1.35 Montserrat,sans-serif;color:var(--vino)}
+.caps small{grid-column:2;font-size:14px;color:var(--mute)}
+</style>
+<section id="alrededor"><div class="w">
+<h2>Alrededor del código</h2>
+<p class="lead">Dos libros de la colección no son de un lenguaje, y por eso no salen en el cuadro. Sirven con cualquiera de los quince. Se están escribiendo: cada cuadradito es un capítulo, y los rellenos ya se pueden leer.</p>
+<div class="alr" id="alr"></div>
+</div></section>
+
+<style>
 footer{background:var(--suave);padding:30px 0;font-size:14px;color:var(--mute)}
 footer p{margin:0 0 8px;max-width:80ch}
 </style>
 <footer><div class="w">
-<p><strong>Fuentes:</strong> los quince libros de la colección «Mirar y ver · cómo piensa tu código» (AC Institut), en <code>c</code>, <code>cpp</code>, <code>rust</code>, <code>go</code>, <code>haskell</code>, <code>python</code>, <code>r</code>, <code>julia</code>, <code>mojo</code>, <code>typescript</code>, <code>matlab</code>, <code>sage</code>, <code>lean</code>, <code>rattle</code> y <code>sql</code>.antonychanes.com. Las cifras de «contar palabras» salen de los capítulos <code>/capitulos/palabras</code> de C, C++, Rust, Go y Haskell, y del capítulo <code>/capitulos/quijote</code> de Mojo.</p>
+<p><strong>Fuentes:</strong> los quince libros de lenguajes de la colección «Mirar y ver · cómo piensa tu código» (AC Institut), en <code>c</code>, <code>cpp</code>, <code>rust</code>, <code>go</code>, <code>haskell</code>, <code>python</code>, <code>r</code>, <code>julia</code>, <code>mojo</code>, <code>typescript</code>, <code>matlab</code>, <code>sage</code>, <code>lean</code>, <code>rattle</code> y <code>sql</code>.antonychanes.com. Las cifras de «contar palabras» salen de los capítulos <code>/capitulos/palabras</code> de C, C++, Rust, Go y Haskell, y del capítulo <code>/capitulos/quijote</code> de Mojo.</p>
 <p>Diciembre de 2026. Los tiempos se han medido en el ordenador de cada libro: sirven para comparar dentro de una frase, no entre dos libros distintos.</p>
 </div></footer>
 
@@ -240,6 +266,18 @@ fetch('usos.json').then(r=>r.json()).then(d=>{
  abre(estrecho.matches?-1:0);
  estrecho.addEventListener('change',()=>abre(uso<0&&!estrecho.matches?0:uso));
 }).catch(()=>{DU.textContent='No se ha podido cargar la lista de usos.'});
+// alrededor del código: los libros que no son de un lenguaje, cada uno en su libros/<libro>.json
+const ALR=['git','ia'],AL=document.getElementById('alr');
+function alrededor(s,d){
+ const ya=new Set(d.capitulos.map(c=>c.n)),total=d.partes.reduce((a,p)=>a+p.capitulos,0);let n=0;
+ return `<article><h3><a href="${web(s)}">${esc(d.nombre)}</a></h3><p class="lema">${esc(d.lema)}</p><p class="res">${esc(d.resumen)}</p><ol class="partes">`+
+ d.partes.map(p=>{const h=Array.from({length:p.capitulos},()=>ya.has(++n)),k=h.filter(Boolean).length;
+  return `<li><span>${esc(p.titulo)}</span><span role="img" aria-label="${k} de ${p.capitulos} capítulos escritos">${h.map(x=>`<i${x?' class="ya"':''}></i>`).join('')}</span></li>`}).join('')+
+ `</ol><p class="van">Van ${ya.size} capítulos de ${total}. <a href="${web(s)}">Abrir el libro</a></p><ul class="caps">`+
+ d.capitulos.map(c=>`<li><a href="${web(s)}${esc(c.ruta)}"><em>${c.n}</em><b>${esc(c.titulo)}</b><small>${esc(c.pregunta)}</small></a></li>`).join('')+'</ul></article>';
+}
+Promise.all(ALR.map(s=>fetch('libros/'+s+'.json').then(r=>r.json()).then(d=>alrededor(s,d)).catch(()=>`<article><h3><a href="${web(s)}">${s}.antonychanes.com</a></h3></article>`)))
+ .then(xs=>{AL.innerHTML=xs.join('');if(location.hash==='#alrededor')document.getElementById('alrededor').scrollIntoView()});
 tabla(D);pestanas();ver(2);
 Promise.all(L.map(([n,s])=>fetch('libros/'+s+'.json').then(r=>r.json()).then(d=>[s,d]).catch(()=>[s,null])))
  .then(xs=>{for(const [s,d] of xs)if(d)D[s]=d;const sel=[...P.children].findIndex(b=>b.getAttribute('aria-selected')==='true');tabla(D);pestanas();ver(sel<0?2:sel)});

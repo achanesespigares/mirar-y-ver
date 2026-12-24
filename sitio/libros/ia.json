@@ -1,0 +1,20 @@
+{
+  "nombre": "IA",
+  "lema": "cómo piensa un modelo",
+  "resumen": "Un modelo de lenguaje hace una sola cosa: decir qué cree que viene después. Aquí se construye desde cero, de una recta a un modelo que aprendió a escribir con el Quijote.",
+  "partes": [
+    { "titulo": "Aprender de los datos", "capitulos": 5 },
+    { "titulo": "Un modelo de lenguaje", "capitulos": 6 },
+    { "titulo": "De modelo a asistente", "capitulos": 5 },
+    { "titulo": "Usarla bien", "capitulos": 5 },
+    { "titulo": "Cuaderno vivo", "capitulos": 4 }
+  ],
+  "capitulos": [
+    { "n": 1, "titulo": "Qué es un modelo", "pregunta": "¿Qué hay dentro de una predicción?", "ruta": "/capitulos/modelo" },
+    { "n": 2, "titulo": "Una recta que aprende", "pregunta": "¿Cómo encuentra sola el sitio de los mandos?", "ruta": "/capitulos/recta" },
+    { "n": 3, "titulo": "Una neurona", "pregunta": "¿Cómo se convierte una suma en un sí o un no?", "ruta": "/capitulos/neurona" },
+    { "n": 4, "titulo": "Una red", "pregunta": "¿Para qué sirven las neuronas de en medio?", "ruta": "/capitulos/red" },
+    { "n": 5, "titulo": "Aprender o memorizar", "pregunta": "¿Y si solo se sabe las respuestas?", "ruta": "/capitulos/memorizar" },
+    { "n": 11, "titulo": "Elegir la siguiente letra", "pregunta": "¿Y si gana siempre la favorita?", "ruta": "/capitulos/elegir" }
+  ]
+}
