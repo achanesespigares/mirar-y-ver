@@ -83,5 +83,10 @@
     "nombre": "IA",
     "web": "https://ia.antonychanes.com",
     "publicado": true
+  },
+  "ciberseguridad": {
+    "nombre": "Ciberseguridad",
+    "web": "https://ciberseguridad.antonychanes.com",
+    "publicado": true
   }
 }

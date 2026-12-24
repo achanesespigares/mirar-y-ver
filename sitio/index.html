@@ -161,6 +161,7 @@ h3{font-size:18px;margin:0 0 12px}
 @media(max-width:860px){.alr{grid-template-columns:minmax(0,1fr)}}
 .alr article{border:1px solid var(--linea);border-radius:12px;padding:24px 24px 20px}
 .alr h3{font-size:26px;margin:0}.alr h3 a{color:var(--ink);text-decoration:none}.alr h3 a:hover{text-decoration:underline}
+.alr .ancho{grid-column:1/-1}@media(min-width:861px){.alr .ancho .caps{columns:2;column-gap:32px}.alr .ancho .caps li{break-inside:avoid}.alr .ancho .partes{max-width:520px}}
 .alr .lema{margin:4px 0 14px;color:var(--vino);font:600 15px/1.3 Montserrat,sans-serif}
 .alr .res{margin:0 0 20px}
 .partes{list-style:none;margin:0;padding:16px 18px;border-radius:10px;background:var(--suave);display:grid;gap:11px}
@@ -178,7 +179,7 @@ h3{font-size:18px;margin:0 0 12px}
 </style>
 <section id="alrededor"><div class="w">
 <h2>Alrededor del código</h2>
-<p class="lead">Dos libros de la colección no son de un lenguaje, y por eso no salen en el cuadro. Sirven con cualquiera de los quince. Se están escribiendo: cada cuadradito es un capítulo, y los rellenos ya se pueden leer.</p>
+<p class="lead">Tres libros de la colección no son de un lenguaje, y por eso no salen en el cuadro. Sirven con cualquiera de los quince. Cada cuadradito es un capítulo, y los rellenos ya se pueden leer.</p>
 <div class="alr" id="alr"></div>
 </div></section>
 
@@ -267,13 +268,13 @@ fetch('usos.json').then(r=>r.json()).then(d=>{
  estrecho.addEventListener('change',()=>abre(uso<0&&!estrecho.matches?0:uso));
 }).catch(()=>{DU.textContent='No se ha podido cargar la lista de usos.'});
 // alrededor del código: los libros que no son de un lenguaje, cada uno en su libros/<libro>.json
-const ALR=['git','ia'],AL=document.getElementById('alr');
+const ALR=['git','ia','ciberseguridad'],AL=document.getElementById('alr');
 function alrededor(s,d){
  const ya=new Set(d.capitulos.map(c=>c.n)),total=d.partes.reduce((a,p)=>a+p.capitulos,0);let n=0;
- return `<article><h3><a href="${web(s)}">${esc(d.nombre)}</a></h3><p class="lema">${esc(d.lema)}</p><p class="res">${esc(d.resumen)}</p><ol class="partes">`+
+ return `<article${d.capitulos.length>15?' class="ancho"':''}><h3><a href="${web(s)}">${esc(d.nombre)}</a></h3><p class="lema">${esc(d.lema)}</p><p class="res">${esc(d.resumen)}</p><ol class="partes">`+
  d.partes.map(p=>{const h=Array.from({length:p.capitulos},()=>ya.has(++n)),k=h.filter(Boolean).length;
   return `<li><span>${esc(p.titulo)}</span><span role="img" aria-label="${k} de ${p.capitulos} capítulos escritos">${h.map(x=>`<i${x?' class="ya"':''}></i>`).join('')}</span></li>`}).join('')+
- `</ol><p class="van">Van ${ya.size} capítulos de ${total}. <a href="${web(s)}">Abrir el libro</a></p><ul class="caps">`+
+ `</ol><p class="van">${ya.size===total?`Completo: ${total} capítulos.`:`Van ${ya.size} capítulos de ${total}.`} <a href="${web(s)}">Abrir el libro</a></p><ul class="caps">`+
  d.capitulos.map(c=>`<li><a href="${web(s)}${esc(c.ruta)}"><em>${c.n}</em><b>${esc(c.titulo)}</b><small>${esc(c.pregunta)}</small></a></li>`).join('')+'</ul></article>';
 }
 Promise.all(ALR.map(s=>fetch('libros/'+s+'.json').then(r=>r.json()).then(d=>alrededor(s,d)).catch(()=>`<article><h3><a href="${web(s)}">${s}.antonychanes.com</a></h3></article>`)))

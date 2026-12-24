@@ -10,7 +10,7 @@ Portada de la colección «Mirar y ver · cómo piensa tu código» (AC Institut
   toque solo el suyo: sus ocho casillas del cuadro (`texto`, `tipo` m/c/e/n/p y
   `ruta` del capítulo) y su ficha (`si`, `no`, `coste`), o `null` si no está escrita.
   `herramientas/comprobar.py --red` lo comprueba antes de publicar, también las rutas.
-- `sitio/libros/git.json` e `ia.json`: los dos libros que no son de un lenguaje llevan otro molde y salen
+- `sitio/libros/git.json`, `ia.json` y `ciberseguridad.json`: los tres libros que no son de un lenguaje llevan otro molde y salen
   en «Alrededor del código»: `partes` (título y número de capítulos) y `capitulos`, solo los ya escritos
   (`n`, `titulo`, `pregunta` y `ruta`). Al publicar un capítulo nuevo, se añade ahí.
 - `sitio/usos.json`: la entrada «Según para qué»: qué lenguaje para cada uso, con un pro
@@ -23,4 +23,4 @@ Portada de la colección «Mirar y ver · cómo piensa tu código» (AC Institut
 
 Cada libro vive en su propio subdominio: `python.`, `r.`, `julia.`, `sage.`,
 `mojo.`, `typescript.`, `lean.`, `rattle.`, `matlab.`, `sql.`, `c.`, `cpp.`, `rust.`, `haskell.`, `go.`,
-`git.` e `ia.antonychanes.com`.
+`git.`, `ia.` y `ciberseguridad.antonychanes.com`.

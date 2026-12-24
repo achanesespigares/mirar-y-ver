@@ -1,0 +1,189 @@
+{
+  "nombre": "Ciberseguridad",
+  "lema": "cómo piensa un candado",
+  "resumen": "Por dónde pasa un dato, y quién puede leerlo o cambiarlo en cada punto. Desde tu móvil y tu correo hasta programar sin agujeros, y cómo pedirle a una IA que busque fallos en lo tuyo.",
+  "partes": [
+    {
+      "titulo": "Protege lo tuyo",
+      "capitulos": 5
+    },
+    {
+      "titulo": "Guardar un secreto",
+      "capitulos": 5
+    },
+    {
+      "titulo": "El viaje por la red",
+      "capitulos": 4
+    },
+    {
+      "titulo": "Programar sin agujeros",
+      "capitulos": 5
+    },
+    {
+      "titulo": "Proyectos",
+      "capitulos": 2
+    },
+    {
+      "titulo": "Buscar fallos con IA",
+      "capitulos": 5
+    }
+  ],
+  "capitulos": [
+    {
+      "n": 1,
+      "titulo": "Qué proteges, y de quién",
+      "pregunta": "¿Por dónde empiezo?",
+      "ruta": "/capitulos/proteger"
+    },
+    {
+      "n": 2,
+      "titulo": "Lo que aguanta una contraseña",
+      "pregunta": "¿Cuánto tardarían en adivinarla?",
+      "ruta": "/capitulos/contrasena"
+    },
+    {
+      "n": 3,
+      "titulo": "El segundo cerrojo y las passkeys",
+      "pregunta": "¿Y si ya saben mi contraseña?",
+      "ruta": "/capitulos/cerrojo"
+    },
+    {
+      "n": 4,
+      "titulo": "Leer un mensaje falso",
+      "pregunta": "¿De verdad me escribe mi banco?",
+      "ruta": "/capitulos/mensaje"
+    },
+    {
+      "n": 5,
+      "titulo": "Copias que sobreviven",
+      "pregunta": "¿Y si mañana no puedo abrir nada?",
+      "ruta": "/capitulos/copias"
+    },
+    {
+      "n": 6,
+      "titulo": "La huella de un archivo",
+      "pregunta": "¿Cómo sé que nadie lo ha tocado?",
+      "ruta": "/capitulos/huella"
+    },
+    {
+      "n": 7,
+      "titulo": "Guardar claves sin saberlas",
+      "pregunta": "¿Qué roban cuando roban una web?",
+      "ruta": "/capitulos/claves"
+    },
+    {
+      "n": 8,
+      "titulo": "Una llave para dos",
+      "pregunta": "¿Cómo escribo algo que solo tú leas?",
+      "ruta": "/capitulos/llave"
+    },
+    {
+      "n": 9,
+      "titulo": "Un candado público",
+      "pregunta": "¿Y si nunca hemos podido vernos?",
+      "ruta": "/capitulos/candado"
+    },
+    {
+      "n": 10,
+      "titulo": "Firmar",
+      "pregunta": "¿Cómo pruebo que lo he escrito yo?",
+      "ruta": "/capitulos/firmar"
+    },
+    {
+      "n": 11,
+      "titulo": "Qué pasa al abrir una web",
+      "pregunta": "¿Por cuántas manos pasa?",
+      "ruta": "/capitulos/abrir"
+    },
+    {
+      "n": 12,
+      "titulo": "El candado del navegador",
+      "pregunta": "¿Qué promete, y qué no?",
+      "ruta": "/capitulos/https"
+    },
+    {
+      "n": 13,
+      "titulo": "Wifi, router y VPN",
+      "pregunta": "¿Es peligrosa la wifi del bar?",
+      "ruta": "/capitulos/wifi"
+    },
+    {
+      "n": 14,
+      "titulo": "Las puertas de tu ordenador",
+      "pregunta": "¿Quién está escuchando?",
+      "ruta": "/capitulos/puertas"
+    },
+    {
+      "n": 15,
+      "titulo": "Un texto que se vuelve orden",
+      "pregunta": "¿Qué pasa si escriben código en mi formulario?",
+      "ruta": "/capitulos/inyeccion"
+    },
+    {
+      "n": 16,
+      "titulo": "Quién puede pedir esto",
+      "pregunta": "¿Puede Luis leer la nota de Ana?",
+      "ruta": "/capitulos/permisos"
+    },
+    {
+      "n": 17,
+      "titulo": "Las piezas de otros",
+      "pregunta": "¿De quién me fío al instalar algo?",
+      "ruta": "/capitulos/piezas"
+    },
+    {
+      "n": 18,
+      "titulo": "Cuando algo falla",
+      "pregunta": "¿Qué cuenta mi programa al romperse?",
+      "ruta": "/capitulos/fallar"
+    },
+    {
+      "n": 19,
+      "titulo": "Un byte de más",
+      "pregunta": "¿Por qué importa el tamaño de una caja?",
+      "ruta": "/capitulos/byte"
+    },
+    {
+      "n": 20,
+      "titulo": "Revisa tu propia web",
+      "pregunta": "¿Qué enseña mi página sin querer?",
+      "ruta": "/capitulos/revisa"
+    },
+    {
+      "n": 21,
+      "titulo": "Un plan para tu centro",
+      "pregunta": "¿Qué hacemos si un día pasa?",
+      "ruta": "/capitulos/plan"
+    },
+    {
+      "n": 22,
+      "titulo": "Pedir una revisión",
+      "pregunta": "¿Qué le enseño, y qué le pregunto?",
+      "ruta": "/capitulos/pedir"
+    },
+    {
+      "n": 23,
+      "titulo": "¿Fallo o falsa alarma?",
+      "pregunta": "¿Le creo?",
+      "ruta": "/capitulos/alarma"
+    },
+    {
+      "n": 24,
+      "titulo": "Arreglar y demostrarlo",
+      "pregunta": "¿Cómo sé que ya no pasa?",
+      "ruta": "/capitulos/demostrar"
+    },
+    {
+      "n": 25,
+      "titulo": "Cuando el blanco es la IA",
+      "pregunta": "¿Y si le dan órdenes en un documento?",
+      "ruta": "/capitulos/ordenes"
+    },
+    {
+      "n": 26,
+      "titulo": "Avisar bien, y la ley",
+      "pregunta": "¿A quién se lo digo, y cómo?",
+      "ruta": "/capitulos/avisar"
+    }
+  ]
+}
