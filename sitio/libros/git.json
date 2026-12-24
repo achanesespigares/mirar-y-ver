@@ -15,6 +15,10 @@
     { "n": 3, "titulo": "Una rama es un nombre", "pregunta": "¿Cuánto cuesta probar otra versión?", "ruta": "/capitulos/rama" },
     { "n": 4, "titulo": "Unir dos ramas", "pregunta": "¿Cómo se juntan dos versiones sin pisar ninguna?", "ruta": "/capitulos/unir" },
     { "n": 5, "titulo": "Resolver un conflicto", "pregunta": "¿Quién decide cuando dos cambian lo mismo?", "ruta": "/capitulos/conflicto" },
-    { "n": 6, "titulo": "Deshacer sin miedo", "pregunta": "¿Qué se puede recuperar, y qué no?", "ruta": "/capitulos/deshacer" }
+    { "n": 6, "titulo": "Deshacer sin miedo", "pregunta": "¿Qué se puede recuperar, y qué no?", "ruta": "/capitulos/deshacer" },
+    { "n": 7, "titulo": "El repositorio y su README", "pregunta": "¿Qué ve quien llega por primera vez?", "ruta": "/capitulos/readme" },
+    { "n": 8, "titulo": "Enviar y traer", "pregunta": "¿Qué viaja, y cuándo?", "ruta": "/capitulos/viajar" },
+    { "n": 9, "titulo": "Pull request: proponer y revisar", "pregunta": "¿Cómo cambias algo sin imponerlo?", "ruta": "/capitulos/pull-request" },
+    { "n": 10, "titulo": "Issues y proyectos", "pregunta": "¿Dónde se apunta lo que falta?", "ruta": "/capitulos/issues" }
   ]
 }
