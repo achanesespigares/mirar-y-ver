@@ -26,6 +26,9 @@
     { "n": 14, "titulo": "Secretos y seguridad", "pregunta": "¿Qué haces cuando una clave se escapa?", "ruta": "/capitulos/secretos" },
     { "n": 15, "titulo": "Encargar una tarea", "pregunta": "¿Cómo se le pide algo a quien no conoce tu cocina?", "ruta": "/capitulos/encargar" },
     { "n": 16, "titulo": "Revisar lo que hace", "pregunta": "¿Cómo sabes que lo ha hecho bien?", "ruta": "/capitulos/revisar" },
-    { "n": 17, "titulo": "Permisos y límites", "pregunta": "¿Qué puede hacer antes de que lo mires?", "ruta": "/capitulos/permisos" }
+    { "n": 17, "titulo": "Permisos y límites", "pregunta": "¿Qué puede hacer antes de que lo mires?", "ruta": "/capitulos/permisos" },
+    { "n": 18, "titulo": "Publica tu primer libro", "pregunta": "¿Cuándo unas notas empiezan a ser un libro?", "ruta": "/capitulos/primer-libro" },
+    { "n": 19, "titulo": "GitHub en clase", "pregunta": "¿Quién ha hecho qué, y cómo lo corriges?", "ruta": "/capitulos/clase" },
+    { "n": 20, "titulo": "Tu perfil como escaparate", "pregunta": "¿Qué ve quien entra dos minutos?", "ruta": "/capitulos/perfil" }
   ]
 }
