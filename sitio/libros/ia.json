@@ -25,6 +25,11 @@
     { "n": 13, "titulo": "Aprender lo que preferimos", "pregunta": "¿Quién decide qué respuesta es mejor?", "ruta": "/capitulos/preferir" },
     { "n": 14, "titulo": "La ventana de contexto", "pregunta": "¿Qué recuerda de lo que le has dicho?", "ruta": "/capitulos/contexto" },
     { "n": 15, "titulo": "Por qué se inventa cosas", "pregunta": "¿Por qué no dice «no lo sé»?", "ruta": "/capitulos/inventar" },
-    { "n": 16, "titulo": "Medir si es bueno", "pregunta": "¿Cómo se sabe cuál es mejor?", "ruta": "/capitulos/medir" }
+    { "n": 16, "titulo": "Medir si es bueno", "pregunta": "¿Cómo se sabe cuál es mejor?", "ruta": "/capitulos/medir" },
+    { "n": 17, "titulo": "Pedir bien", "pregunta": "¿Por qué al otro le sale a la primera?", "ruta": "/capitulos/pedir" },
+    { "n": 18, "titulo": "Responder con tus documentos", "pregunta": "¿Y si le doy yo el texto?", "ruta": "/capitulos/documentos" },
+    { "n": 19, "titulo": "Herramientas y agentes", "pregunta": "¿Cómo hace cosas, si solo escribe?", "ruta": "/capitulos/agentes" },
+    { "n": 20, "titulo": "Privacidad, coste y ley", "pregunta": "¿Qué puedo pegar, cuánto cuesta y qué está permitido?", "ruta": "/capitulos/ley" },
+    { "n": 21, "titulo": "IA en el aula", "pregunta": "¿Ayuda a aprender, o a no aprender?", "ruta": "/capitulos/aula" }
   ]
 }
