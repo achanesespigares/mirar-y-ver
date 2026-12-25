@@ -1,0 +1,199 @@
+{
+  "nombre": "FrontEnd",
+  "lema": "cómo piensa una página",
+  "resumen": "Qué recibe el navegador, quién decide lo que mide cada caja y qué la hace cambiar. Desde un texto sin adornos hasta una página que se usa con el teclado, se lee al sol y se imprime bien. Y al final, React, Vue, Svelte y Astro, y cómo revisar la que te haga una IA.",
+  "partes": [
+    {
+      "titulo": "Lo que dice",
+      "capitulos": 4
+    },
+    {
+      "titulo": "Cómo se ve",
+      "capitulos": 6
+    },
+    {
+      "titulo": "En cualquier pantalla",
+      "capitulos": 3
+    },
+    {
+      "titulo": "Que responda",
+      "capitulos": 5
+    },
+    {
+      "titulo": "Que le sirva a todo el mundo",
+      "capitulos": 3
+    },
+    {
+      "titulo": "Proyectos",
+      "capitulos": 2
+    },
+    {
+      "titulo": "Con herramientas",
+      "capitulos": 4
+    }
+  ],
+  "capitulos": [
+    {
+      "n": 1,
+      "titulo": "Qué recibe el navegador",
+      "pregunta": "¿Qué hay dentro de una página?",
+      "ruta": "/capitulos/navegador"
+    },
+    {
+      "n": 2,
+      "titulo": "Qué es cada cosa",
+      "pregunta": "¿Es un título, o solo letra grande?",
+      "ruta": "/capitulos/cosa"
+    },
+    {
+      "n": 3,
+      "titulo": "Enlaces e imágenes",
+      "pregunta": "¿Y si la foto no llega?",
+      "ruta": "/capitulos/enlaces"
+    },
+    {
+      "n": 4,
+      "titulo": "Un formulario",
+      "pregunta": "¿Cómo sabe qué falta por rellenar?",
+      "ruta": "/capitulos/formulario"
+    },
+    {
+      "n": 5,
+      "titulo": "Quién gana",
+      "pregunta": "¿Por qué no me hace caso?",
+      "ruta": "/capitulos/gana"
+    },
+    {
+      "n": 6,
+      "titulo": "La caja",
+      "pregunta": "¿Cuánto mide de verdad?",
+      "ruta": "/capitulos/caja"
+    },
+    {
+      "n": 7,
+      "titulo": "Letra y color",
+      "pregunta": "¿Se puede leer?",
+      "ruta": "/capitulos/letra"
+    },
+    {
+      "n": 8,
+      "titulo": "En fila",
+      "pregunta": "¿Quién crece y quién se encoge?",
+      "ruta": "/capitulos/fila"
+    },
+    {
+      "n": 9,
+      "titulo": "En cuadrícula",
+      "pregunta": "¿Cómo coloco varias cosas a la vez?",
+      "ruta": "/capitulos/cuadricula"
+    },
+    {
+      "n": 10,
+      "titulo": "Encima y debajo",
+      "pregunta": "¿Por qué se esconde detrás?",
+      "ruta": "/capitulos/encima"
+    },
+    {
+      "n": 11,
+      "titulo": "Sin medidas fijas",
+      "pregunta": "¿Qué pasa cuando no cabe?",
+      "ruta": "/capitulos/medidas"
+    },
+    {
+      "n": 12,
+      "titulo": "Cuándo cambiar de forma",
+      "pregunta": "¿Quién decide, la pantalla o el hueco?",
+      "ruta": "/capitulos/forma"
+    },
+    {
+      "n": 13,
+      "titulo": "Lo que prefiere quien mira",
+      "pregunta": "¿Y si lo quiere oscuro, o sin movimiento?",
+      "ruta": "/capitulos/prefiere"
+    },
+    {
+      "n": 14,
+      "titulo": "Evento, estado, pintar",
+      "pregunta": "¿Quién manda, lo que se ve o lo que se sabe?",
+      "ruta": "/capitulos/estado"
+    },
+    {
+      "n": 15,
+      "titulo": "Lo que ya sabe hacer solo",
+      "pregunta": "¿De verdad hace falta un programa?",
+      "ruta": "/capitulos/solo"
+    },
+    {
+      "n": 16,
+      "titulo": "Traer datos",
+      "pregunta": "¿Qué enseño mientras llegan?",
+      "ruta": "/capitulos/datos"
+    },
+    {
+      "n": 17,
+      "titulo": "Que se mueva",
+      "pregunta": "¿Cuándo ayuda una animación?",
+      "ruta": "/capitulos/mover"
+    },
+    {
+      "n": 18,
+      "titulo": "De un cambio a un píxel",
+      "pregunta": "¿Cuánto trabajo le doy al navegador?",
+      "ruta": "/capitulos/pixel"
+    },
+    {
+      "n": 19,
+      "titulo": "Solo con el teclado",
+      "pregunta": "¿Se puede usar sin ratón?",
+      "ruta": "/capitulos/teclado"
+    },
+    {
+      "n": 20,
+      "titulo": "Lo que oye quien no ve",
+      "pregunta": "¿Cómo suena mi página?",
+      "ruta": "/capitulos/oido"
+    },
+    {
+      "n": 21,
+      "titulo": "Rápida de verdad",
+      "pregunta": "¿Qué está esperando quien la abre?",
+      "ruta": "/capitulos/rapida"
+    },
+    {
+      "n": 22,
+      "titulo": "Una hoja para pantalla y papel",
+      "pregunta": "¿Puede ser la misma?",
+      "ruta": "/capitulos/papel"
+    },
+    {
+      "n": 23,
+      "titulo": "Un tablero con datos",
+      "pregunta": "¿Cómo enseño muchos números sin marear?",
+      "ruta": "/capitulos/tablero"
+    },
+    {
+      "n": 24,
+      "titulo": "Por qué existen los componentes",
+      "pregunta": "¿Cuándo se queda corto hacerlo a mano?",
+      "ruta": "/capitulos/componentes"
+    },
+    {
+      "n": 25,
+      "titulo": "React, con lo que ya sabes",
+      "pregunta": "¿Quién pinta ahora?",
+      "ruta": "/capitulos/react"
+    },
+    {
+      "n": 26,
+      "titulo": "Vue, Svelte, Astro…",
+      "pregunta": "¿Cuál me conviene?",
+      "ruta": "/capitulos/cual"
+    },
+    {
+      "n": 27,
+      "titulo": "Pedírsela a una IA",
+      "pregunta": "¿Cómo sé si está bien hecha?",
+      "ruta": "/capitulos/pedirsela"
+    }
+  ]
+}

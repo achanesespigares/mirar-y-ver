@@ -34,7 +34,7 @@ header p{max-width:64ch;margin:14px 0 0;color:#eddde1}
 <span class="sello">Mirar y ver · la colección · AC Institut</span>
 <h1>Quince lenguajes, ocho preguntas</h1>
 <p>El mismo problema, visto en los quince libros de lenguajes. Cada casilla resume lo que dice un capítulo y enlaza con él. El color dice quién se encarga: tú a mano, el compilador antes de ejecutar, o el programa mientras corre.</p>
-<nav class="ir" aria-label="Partes de la página"><a href="#mapa">El mapa</a><a href="#usos">Según para qué</a><a href="#fichas">Una ficha por lenguaje</a><a href="#medido">Lo medido</a><a href="#alrededor">Git e IA</a></nav>
+<nav class="ir" aria-label="Partes de la página"><a href="#mapa">El mapa</a><a href="#usos">Según para qué</a><a href="#fichas">Una ficha por lenguaje</a><a href="#medido">Lo medido</a><a href="#alrededor">Alrededor del código</a></nav>
 </div></header>
 
 <style>
@@ -179,7 +179,7 @@ h3{font-size:18px;margin:0 0 12px}
 </style>
 <section id="alrededor"><div class="w">
 <h2>Alrededor del código</h2>
-<p class="lead">Tres libros de la colección no son de un lenguaje, y por eso no salen en el cuadro. Sirven con cualquiera de los quince. Cada cuadradito es un capítulo, y los rellenos ya se pueden leer.</p>
+<p class="lead">Cuatro libros de la colección no son de un lenguaje, y por eso no salen en el cuadro. Sirven con cualquiera de los quince. Cada cuadradito es un capítulo, y los rellenos ya se pueden leer.</p>
 <div class="alr" id="alr"></div>
 </div></section>
 
@@ -268,7 +268,7 @@ fetch('usos.json').then(r=>r.json()).then(d=>{
  estrecho.addEventListener('change',()=>abre(uso<0&&!estrecho.matches?0:uso));
 }).catch(()=>{DU.textContent='No se ha podido cargar la lista de usos.'});
 // alrededor del código: los libros que no son de un lenguaje, cada uno en su libros/<libro>.json
-const ALR=['git','ia','ciberseguridad'],AL=document.getElementById('alr');
+const ALR=['git','ia','ciberseguridad','frontend'],AL=document.getElementById('alr');
 function alrededor(s,d){
  const ya=new Set(d.capitulos.map(c=>c.n)),total=d.partes.reduce((a,p)=>a+p.capitulos,0);let n=0;
  return `<article${d.capitulos.length>15?' class="ancho"':''}><h3><a href="${web(s)}">${esc(d.nombre)}</a></h3><p class="lema">${esc(d.lema)}</p><p class="res">${esc(d.resumen)}</p><ol class="partes">`+

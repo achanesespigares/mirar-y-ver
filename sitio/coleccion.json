@@ -88,5 +88,10 @@
     "nombre": "Ciberseguridad",
     "web": "https://ciberseguridad.antonychanes.com",
     "publicado": true
+  },
+  "frontend": {
+    "nombre": "FrontEnd",
+    "web": "https://frontend.antonychanes.com",
+    "publicado": true
   }
 }
