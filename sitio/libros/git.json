@@ -19,6 +19,10 @@
     { "n": 7, "titulo": "El repositorio y su README", "pregunta": "¿Qué ve quien llega por primera vez?", "ruta": "/capitulos/readme" },
     { "n": 8, "titulo": "Enviar y traer", "pregunta": "¿Qué viaja, y cuándo?", "ruta": "/capitulos/viajar" },
     { "n": 9, "titulo": "Pull request: proponer y revisar", "pregunta": "¿Cómo cambias algo sin imponerlo?", "ruta": "/capitulos/pull-request" },
-    { "n": 10, "titulo": "Issues y proyectos", "pregunta": "¿Dónde se apunta lo que falta?", "ruta": "/capitulos/issues" }
+    { "n": 10, "titulo": "Issues y proyectos", "pregunta": "¿Dónde se apunta lo que falta?", "ruta": "/capitulos/issues" },
+    { "n": 11, "titulo": "Actions: que lo haga GitHub", "pregunta": "¿Quién comprueba cuando nadie se acuerda?", "ruta": "/capitulos/actions" },
+    { "n": 12, "titulo": "Pages: de archivos a una web", "pregunta": "¿Cómo lo lee alguien que no sabe qué es un repositorio?", "ruta": "/capitulos/pages" },
+    { "n": 13, "titulo": "Versiones y DOI: esta, y no otra", "pregunta": "¿Cómo se señala algo que no para de cambiar?", "ruta": "/capitulos/versiones" },
+    { "n": 14, "titulo": "Secretos y seguridad", "pregunta": "¿Qué haces cuando una clave se escapa?", "ruta": "/capitulos/secretos" }
   ]
 }
