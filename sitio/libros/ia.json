@@ -30,6 +30,10 @@
     { "n": 18, "titulo": "Responder con tus documentos", "pregunta": "¿Y si le doy yo el texto?", "ruta": "/capitulos/documentos" },
     { "n": 19, "titulo": "Herramientas y agentes", "pregunta": "¿Cómo hace cosas, si solo escribe?", "ruta": "/capitulos/agentes" },
     { "n": 20, "titulo": "Privacidad, coste y ley", "pregunta": "¿Qué puedo pegar, cuánto cuesta y qué está permitido?", "ruta": "/capitulos/ley" },
-    { "n": 21, "titulo": "IA en el aula", "pregunta": "¿Ayuda a aprender, o a no aprender?", "ruta": "/capitulos/aula" }
+    { "n": 21, "titulo": "IA en el aula", "pregunta": "¿Ayuda a aprender, o a no aprender?", "ruta": "/capitulos/aula" },
+    { "n": 22, "titulo": "Modelos", "pregunta": "¿Cuál es el mejor?", "ruta": "/capitulos/modelos" },
+    { "n": 23, "titulo": "Herramientas", "pregunta": "¿Dónde lo uso, y para qué?", "ruta": "/capitulos/herramientas" },
+    { "n": 24, "titulo": "Normas", "pregunta": "¿Qué puedo hacer hoy?", "ruta": "/capitulos/normas" },
+    { "n": 25, "titulo": "Qué ha cambiado", "pregunta": "¿Cómo se lee una noticia de IA?", "ruta": "/capitulos/cambios" }
   ]
 }
