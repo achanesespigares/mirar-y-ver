@@ -6,7 +6,7 @@
   y «Lo que cuesta», y cada frase lleva su dato y su ruta.
 - sitio/usos.json, la entrada «según para qué»: cada opción lleva un pro y un contra, con su ruta.
 - Una ruta es del propio libro, salvo que al lado diga «libro»: entonces es de ese otro.
-- Los libros que no son de un lenguaje (Git, IA) llevan otro molde: partes con su número de capítulos
+- Los libros sin columna en el cuadro (Git, IA, el volumen 2 de Python…) llevan otro molde: partes con su número de capítulos
   y los capítulos ya escritos, cada uno con su ruta.
 - Todos los libros están en sitio/coleccion.json.
 - Con --red, cada ruta tiene que ser una página publicada del libro
@@ -20,7 +20,7 @@ import urllib.request
 from pathlib import Path
 
 LIBROS = ["c", "cpp", "rust", "go", "haskell", "python", "r", "julia", "mojo", "typescript", "matlab", "sage", "lean", "rattle", "sql"]
-APARTE = ["git", "ia", "ciberseguridad", "frontend"]  # no son de un lenguaje: salen en «Alrededor del código»
+APARTE = ["git", "ia", "ciberseguridad", "frontend", "librerias"]  # sin columna en el cuadro: salen en «Alrededor del código»
 CLAVES = ["ejecutar", "memoria", "falta", "falla", "tipos", "a-la-vez", "probar", "otro-lenguaje"]
 TIPOS = {"m", "c", "e", "n", "p"}
 

@@ -93,5 +93,10 @@
     "nombre": "FrontEnd",
     "web": "https://frontend.antonychanes.com",
     "publicado": true
+  },
+  "librerias": {
+    "nombre": "Python · Las librerías",
+    "web": "https://librerias.antonychanes.com",
+    "publicado": true
   }
 }

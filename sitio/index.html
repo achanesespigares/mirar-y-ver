@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mirar y ver · la colección</title>
-<meta name="claude:search" content="Portada de la colección Mirar y ver: cuadro comparativo de quince lenguajes de programación: una cuadrícula panorámica que responde, lenguaje por lenguaje, a ocho preguntas como quién libera la memoria o qué pasa cuando algo falla. Debajo, qué lenguaje elegir según para qué, con pros y contras, una ficha por lenguaje y las cifras medidas al contar las palabras del Quijote. Al final, los dos libros que no son de un lenguaje, Git y GitHub e IA, con sus capítulos. Estilo sobrio en vino y gris.">
+<meta name="claude:search" content="Portada de la colección Mirar y ver: cuadro comparativo de quince lenguajes de programación: una cuadrícula panorámica que responde, lenguaje por lenguaje, a ocho preguntas como quién libera la memoria o qué pasa cuando algo falla. Debajo, qué lenguaje elegir según para qué, con pros y contras, una ficha por lenguaje y las cifras medidas al contar las palabras del Quijote. Al final, los cinco libros sin columna en el cuadro, con sus capítulos: Git y GitHub, IA, Ciberseguridad, FrontEnd y las librerías de Python. Estilo sobrio en vino y gris.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Arimo:wght@400;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
 <style>
@@ -179,7 +179,7 @@ h3{font-size:18px;margin:0 0 12px}
 </style>
 <section id="alrededor"><div class="w">
 <h2>Alrededor del código</h2>
-<p class="lead">Cuatro libros de la colección no son de un lenguaje, y por eso no salen en el cuadro. Sirven con cualquiera de los quince. Cada cuadradito es un capítulo, y los rellenos ya se pueden leer.</p>
+<p class="lead">Cinco libros de la colección no tienen columna en el cuadro. Cuatro sirven con cualquiera de los quince lenguajes. El quinto es el volumen 2 de Python: sus librerías. Cada cuadradito es un capítulo, y los rellenos ya se pueden leer.</p>
 <div class="alr" id="alr"></div>
 </div></section>
 
@@ -209,7 +209,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const t=document.getElementById('tabla');
 const enlace=(s,r,txt)=>r?`<a href="${web(s)}${esc(r)}">${txt}</a>`:txt;
 // Un dato puede venir del libro de otro lenguaje: entonces lleva "libro"
-const NOMBRE=Object.fromEntries(L.map(([n,s])=>[s,n]));
+const NOMBRE=Object.fromEntries(L.map(([n,s])=>[s,n]).concat([['librerias','librerías de Python']]));
 const cap=(s,x)=>x.url?` <a href="${esc(x.url)}">MathWorks</a>`:` <a href="${web(x.libro||s)}${esc(x.ruta)}">${x.libro&&x.libro!==s?'Libro de '+esc(NOMBRE[x.libro]):'Ver capítulo'}</a>`;
 function tabla(D){
  t.innerHTML='<colgroup><col class="prim">'+L.map(()=>'<col>').join('')+'</colgroup><thead><tr><th></th>'+
@@ -267,8 +267,8 @@ fetch('usos.json').then(r=>r.json()).then(d=>{
  abre(estrecho.matches?-1:0);
  estrecho.addEventListener('change',()=>abre(uso<0&&!estrecho.matches?0:uso));
 }).catch(()=>{DU.textContent='No se ha podido cargar la lista de usos.'});
-// alrededor del código: los libros que no son de un lenguaje, cada uno en su libros/<libro>.json
-const ALR=['git','ia','ciberseguridad','frontend'],AL=document.getElementById('alr');
+// alrededor del código: los libros sin columna en el cuadro, cada uno en su libros/<libro>.json
+const ALR=['git','ia','ciberseguridad','frontend','librerias'],AL=document.getElementById('alr');
 function alrededor(s,d){
  const ya=new Set(d.capitulos.map(c=>c.n)),total=d.partes.reduce((a,p)=>a+p.capitulos,0);let n=0;
  return `<article${d.capitulos.length>15?' class="ancho"':''}><h3><a href="${web(s)}">${esc(d.nombre)}</a></h3><p class="lema">${esc(d.lema)}</p><p class="res">${esc(d.resumen)}</p><ol class="partes">`+

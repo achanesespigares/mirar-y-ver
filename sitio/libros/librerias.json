@@ -1,0 +1,193 @@
+{
+  "nombre": "Python · Las librerías",
+  "lema": "cómo piensa una tabla · volumen 2 de Python",
+  "resumen": "Empieza donde acaba el libro de Python. Una librería mira todos los datos a la vez, y aquí se ve qué hace por dentro: tablas con pandas, cálculo con NumPy, gráficos, datos de internet y archivos de Excel. Al final, dos trabajos completos: el informe de un trimestre y unas medidas de laboratorio.",
+  "partes": [
+    {
+      "titulo": "Antes de empezar",
+      "capitulos": 2
+    },
+    {
+      "titulo": "NumPy",
+      "capitulos": 4
+    },
+    {
+      "titulo": "pandas",
+      "capitulos": 9
+    },
+    {
+      "titulo": "Dibujar",
+      "capitulos": 3
+    },
+    {
+      "titulo": "Matemáticas y ciencias",
+      "capitulos": 3
+    },
+    {
+      "titulo": "Con el mundo de fuera",
+      "capitulos": 3
+    },
+    {
+      "titulo": "Proyectos",
+      "capitulos": 2
+    }
+  ],
+  "capitulos": [
+    {
+      "n": 1,
+      "titulo": "Instalar sin romper nada",
+      "pregunta": "¿Dónde acaba lo que instalo?",
+      "ruta": "/capitulos/instalar"
+    },
+    {
+      "n": 2,
+      "titulo": "Elegir una librería",
+      "pregunta": "¿Cómo sé si me puedo fiar?",
+      "ruta": "/capitulos/elegir"
+    },
+    {
+      "n": 3,
+      "titulo": "Una operación para todos",
+      "pregunta": "¿Dónde está el bucle?",
+      "ruta": "/capitulos/una-operacion"
+    },
+    {
+      "n": 4,
+      "titulo": "Filas, columnas y ejes",
+      "pregunta": "¿Sumo hacia abajo o hacia el lado?",
+      "ruta": "/capitulos/ejes"
+    },
+    {
+      "n": 5,
+      "titulo": "Preguntar a todos a la vez",
+      "pregunta": "¿Cuáles cumplen la condición?",
+      "ruta": "/capitulos/mascaras"
+    },
+    {
+      "n": 6,
+      "titulo": "Formas que encajan",
+      "pregunta": "¿Por qué puedo restar una fila a una tabla?",
+      "ruta": "/capitulos/formas"
+    },
+    {
+      "n": 7,
+      "titulo": "La tabla",
+      "pregunta": "¿Qué gana frente a una lista de diccionarios?",
+      "ruta": "/capitulos/la-tabla"
+    },
+    {
+      "n": 8,
+      "titulo": "Leer un archivo",
+      "pregunta": "¿Por qué mis notas son texto?",
+      "ruta": "/capitulos/leer"
+    },
+    {
+      "n": 9,
+      "titulo": "Elegir filas y columnas",
+      "pregunta": "¿Por qué hay dos formas, loc e iloc?",
+      "ruta": "/capitulos/filas-y-columnas"
+    },
+    {
+      "n": 10,
+      "titulo": "Cambiar una tabla",
+      "pregunta": "¿Por qué no ha cambiado?",
+      "ruta": "/capitulos/cambiar"
+    },
+    {
+      "n": 11,
+      "titulo": "Lo que falta",
+      "pregunta": "¿Cuánto vale un hueco?",
+      "ruta": "/capitulos/lo-que-falta"
+    },
+    {
+      "n": 12,
+      "titulo": "Agrupar",
+      "pregunta": "¿Qué grupo va mejor?",
+      "ruta": "/capitulos/agrupar"
+    },
+    {
+      "n": 13,
+      "titulo": "Juntar dos tablas",
+      "pregunta": "¿De dónde salen filas de más?",
+      "ruta": "/capitulos/juntar"
+    },
+    {
+      "n": 14,
+      "titulo": "Ancha o larga",
+      "pregunta": "¿Qué forma necesita cada cosa?",
+      "ruta": "/capitulos/ancha-larga"
+    },
+    {
+      "n": 15,
+      "titulo": "Fechas",
+      "pregunta": "¿Cuántas clases hubo en marzo?",
+      "ruta": "/capitulos/fechas"
+    },
+    {
+      "n": 16,
+      "titulo": "El primer gráfico",
+      "pregunta": "¿Qué es la figura y qué son los ejes?",
+      "ruta": "/capitulos/primer-grafico"
+    },
+    {
+      "n": 17,
+      "titulo": "Qué gráfico toca",
+      "pregunta": "¿Qué esconde la media?",
+      "ruta": "/capitulos/que-grafico"
+    },
+    {
+      "n": 18,
+      "titulo": "Gráficos con seaborn",
+      "pregunta": "¿Cuánto me ahorra?",
+      "ruta": "/capitulos/seaborn"
+    },
+    {
+      "n": 19,
+      "titulo": "Con letras: SymPy",
+      "pregunta": "¿Puede despejar por mí?",
+      "ruta": "/capitulos/sympy"
+    },
+    {
+      "n": 20,
+      "titulo": "Con números: SciPy",
+      "pregunta": "¿Y si no se puede despejar?",
+      "ruta": "/capitulos/scipy"
+    },
+    {
+      "n": 21,
+      "titulo": "Aprender de datos: scikit-learn",
+      "pregunta": "¿Acierta, o se lo sabe de memoria?",
+      "ruta": "/capitulos/scikit-learn"
+    },
+    {
+      "n": 22,
+      "titulo": "Pedir datos a internet",
+      "pregunta": "¿Qué me contesta un servidor?",
+      "ruta": "/capitulos/internet"
+    },
+    {
+      "n": 23,
+      "titulo": "Devolverlo en Excel",
+      "pregunta": "¿Lo puede abrir quien no programa?",
+      "ruta": "/capitulos/excel"
+    },
+    {
+      "n": 24,
+      "titulo": "Polars y DuckDB",
+      "pregunta": "¿Y si la tabla es enorme?",
+      "ruta": "/capitulos/polars-duckdb"
+    },
+    {
+      "n": 25,
+      "titulo": "El informe del trimestre",
+      "pregunta": "¿Puede hacerse solo la próxima vez?",
+      "ruta": "/capitulos/informe"
+    },
+    {
+      "n": 26,
+      "titulo": "Medidas de laboratorio",
+      "pregunta": "¿Cuánto me puedo fiar de un número?",
+      "ruta": "/capitulos/laboratorio"
+    }
+  ]
+}

@@ -83,14 +83,14 @@
         "nombre": "Python con pandas",
         "primera": true,
         "favor": {
-          "frase": "De 20 000 notas saca 4000 medias en unos 3 milisegundos, con groupby.",
-          "ruta": "/capitulos/rendimiento",
-          "libro": "sql"
+          "frase": "Suma cinco millones de ventas por tienda en menos de un segundo, con groupby.",
+          "ruta": "/capitulos/polars-duckdb",
+          "libro": "librerias"
         },
         "contra": {
-          "frase": "Al leer un archivo adivina los tipos, y puede fallar: un código de alumno acabó con decimales.",
-          "ruta": "/capitulos/proyecto-datos",
-          "libro": "sql"
+          "frase": "Al leer un archivo adivina los tipos, y puede fallar: al código postal 08001 le quita el cero.",
+          "ruta": "/capitulos/excel",
+          "libro": "librerias"
         }
       },
       {
@@ -130,7 +130,7 @@
         }
       }
     ],
-    "nota": "pandas no viene con Python: es una librería que se instala aparte, y el libro de Python todavía no la trata. Por eso sus enlaces llevan al libro de SQL, donde está comprobada."
+    "nota": "pandas no viene con Python: es una librería que se instala aparte. La explica el volumen 2 del libro de Python, y ahí llevan sus enlaces."
   },
   {
     "id": "compartidos",
