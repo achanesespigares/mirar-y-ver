@@ -1,7 +1,7 @@
 {
   "nombre": "Docker y Kubernetes",
   "lema": "cómo piensa un contenedor",
-  "resumen": "Docker mete un programa en una caja con todo lo que necesita, y Kubernetes la mantiene en marcha. Aquí se ve lo que pasa por dentro, con construcciones y arranques grabados de verdad. El libro está empezando.",
+  "resumen": "Docker mete un programa en una caja con todo lo que necesita, y Kubernetes la mantiene en marcha. Aquí se ve lo que pasa por dentro, con construcciones y arranques grabados de verdad. El libro se está escribiendo.",
   "partes": [
     { "titulo": "Qué es un contenedor", "capitulos": 4 },
     { "titulo": "Imágenes", "capitulos": 4 },
@@ -18,6 +18,10 @@
     { "n": 5, "titulo": "Escribir la receta", "pregunta": "¿Cómo meto mi programa?", "ruta": "/capitulos/receta" },
     { "n": 6, "titulo": "Las capas", "pregunta": "¿Por qué tarda, si solo cambié una palabra?", "ruta": "/capitulos/capas" },
     { "n": 7, "titulo": "Nombres, versiones y registros", "pregunta": "¿Qué versión es «latest»?", "ruta": "/capitulos/nombres" },
-    { "n": 8, "titulo": "Imágenes pequeñas", "pregunta": "¿Qué sobra dentro?", "ruta": "/capitulos/pequenas" }
+    { "n": 8, "titulo": "Imágenes pequeñas", "pregunta": "¿Qué sobra dentro?", "ruta": "/capitulos/pequenas" },
+    { "n": 9, "titulo": "Lo que se pierde", "pregunta": "¿Dónde están mis datos?", "ruta": "/capitulos/datos" },
+    { "n": 10, "titulo": "Puertos", "pregunta": "¿Por qué no se abre la página?", "ruta": "/capitulos/puertos" },
+    { "n": 11, "titulo": "Hablar entre contenedores", "pregunta": "¿Cómo encuentra la web a la base de datos?", "ruta": "/capitulos/redes" },
+    { "n": 12, "titulo": "Ajustes y contraseñas", "pregunta": "¿Dónde escribo la clave?", "ruta": "/capitulos/claves" }
   ]
 }
