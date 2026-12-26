@@ -22,6 +22,12 @@
     { "n": 9, "titulo": "Lo que se pierde", "pregunta": "¿Dónde están mis datos?", "ruta": "/capitulos/datos" },
     { "n": 10, "titulo": "Puertos", "pregunta": "¿Por qué no se abre la página?", "ruta": "/capitulos/puertos" },
     { "n": 11, "titulo": "Hablar entre contenedores", "pregunta": "¿Cómo encuentra la web a la base de datos?", "ruta": "/capitulos/redes" },
-    { "n": 12, "titulo": "Ajustes y contraseñas", "pregunta": "¿Dónde escribo la clave?", "ruta": "/capitulos/claves" }
+    { "n": 12, "titulo": "Ajustes y contraseñas", "pregunta": "¿Dónde escribo la clave?", "ruta": "/capitulos/claves" },
+    { "n": 13, "titulo": "Todo de una vez", "pregunta": "¿Puedo arrancarlo con una sola orden?", "ruta": "/capitulos/compose" },
+    { "n": 14, "titulo": "El orden de arranque", "pregunta": "¿Por qué falla solo la primera vez?", "ruta": "/capitulos/orden" },
+    { "n": 15, "titulo": "Cuando algo falla", "pregunta": "¿Dónde miro?", "ruta": "/capitulos/fallos" },
+    { "n": 16, "titulo": "Límites y permisos", "pregunta": "¿Qué puede hacer en mi ordenador?", "ruta": "/capitulos/limites" },
+    { "n": 17, "titulo": "Que se construya sola", "pregunta": "¿Quién la construye cuando guardo un cambio?", "ruta": "/capitulos/sola" },
+    { "n": 18, "titulo": "Un agente de IA, encerrado", "pregunta": "¿Le dejo trabajar sin mirar?", "ruta": "/capitulos/agente" }
   ]
 }
