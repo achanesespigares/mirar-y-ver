@@ -179,7 +179,7 @@ h3{font-size:18px;margin:0 0 12px}
 </style>
 <section id="alrededor"><div class="w">
 <h2>Alrededor del código</h2>
-<p class="lead">Cinco libros de la colección no tienen columna en el cuadro. Cuatro sirven con cualquiera de los quince lenguajes. El quinto es el volumen 2 de Python: sus librerías. Cada cuadradito es un capítulo, y los rellenos ya se pueden leer.</p>
+<p class="lead">Seis libros de la colección no tienen columna en el cuadro. Cinco sirven con cualquiera de los quince lenguajes. El sexto es el volumen 2 de Python: sus librerías. Cada cuadradito es un capítulo, y los rellenos ya se pueden leer.</p>
 <div class="alr" id="alr"></div>
 </div></section>
 
@@ -268,10 +268,10 @@ fetch('usos.json').then(r=>r.json()).then(d=>{
  estrecho.addEventListener('change',()=>abre(uso<0&&!estrecho.matches?0:uso));
 }).catch(()=>{DU.textContent='No se ha podido cargar la lista de usos.'});
 // alrededor del código: los libros sin columna en el cuadro, cada uno en su libros/<libro>.json
-const ALR=['git','ia','ciberseguridad','frontend','librerias'],AL=document.getElementById('alr');
+const ALR=['git','ia','ciberseguridad','frontend','docker','librerias'],AL=document.getElementById('alr');
 function alrededor(s,d){
  const ya=new Set(d.capitulos.map(c=>c.n)),total=d.partes.reduce((a,p)=>a+p.capitulos,0);let n=0;
- return `<article${d.capitulos.length>15?' class="ancho"':''}><h3><a href="${web(s)}">${esc(d.nombre)}</a></h3><p class="lema">${esc(d.lema)}</p><p class="res">${esc(d.resumen)}</p><ol class="partes">`+
+ return `<article${total>15?' class="ancho"':''}><h3><a href="${web(s)}">${esc(d.nombre)}</a></h3><p class="lema">${esc(d.lema)}</p><p class="res">${esc(d.resumen)}</p><ol class="partes">`+
  d.partes.map(p=>{const h=Array.from({length:p.capitulos},()=>ya.has(++n)),k=h.filter(Boolean).length;
   return `<li><span>${esc(p.titulo)}</span><span role="img" aria-label="${k} de ${p.capitulos} capítulos escritos">${h.map(x=>`<i${x?' class="ya"':''}></i>`).join('')}</span></li>`}).join('')+
  `</ol><p class="van">${ya.size===total?`Completo: ${total} capítulos.`:`Van ${ya.size} capítulos de ${total}.`} <a href="${web(s)}">Abrir el libro</a></p><ul class="caps">`+

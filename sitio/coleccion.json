@@ -94,6 +94,11 @@
     "web": "https://frontend.antonychanes.com",
     "publicado": true
   },
+  "docker": {
+    "nombre": "Docker y Kubernetes",
+    "web": "https://docker.antonychanes.com",
+    "publicado": true
+  },
   "librerias": {
     "nombre": "Python · Las librerías",
     "web": "https://librerias.antonychanes.com",

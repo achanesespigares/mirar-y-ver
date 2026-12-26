@@ -1,0 +1,23 @@
+{
+  "nombre": "Docker y Kubernetes",
+  "lema": "cómo piensa un contenedor",
+  "resumen": "Docker mete un programa en una caja con todo lo que necesita, y Kubernetes la mantiene en marcha. Aquí se ve lo que pasa por dentro, con construcciones y arranques grabados de verdad. El libro está empezando.",
+  "partes": [
+    { "titulo": "Qué es un contenedor", "capitulos": 4 },
+    { "titulo": "Imágenes", "capitulos": 4 },
+    { "titulo": "Datos, redes y ajustes", "capitulos": 4 },
+    { "titulo": "Varios a la vez", "capitulos": 6 },
+    { "titulo": "Kubernetes", "capitulos": 7 },
+    { "titulo": "Proyectos", "capitulos": 2 }
+  ],
+  "capitulos": [
+    { "n": 1, "titulo": "En mi ordenador funciona", "pregunta": "¿Y por qué en el tuyo no?", "ruta": "/capitulos/funciona" },
+    { "n": 2, "titulo": "Instalar Docker", "pregunta": "¿Qué instalo, y cuánto cuesta?", "ruta": "/capitulos/instalar" },
+    { "n": 3, "titulo": "El primer contenedor", "pregunta": "¿Qué pasa al escribir docker run?", "ruta": "/capitulos/primero" },
+    { "n": 4, "titulo": "Por dentro y por fuera", "pregunta": "¿Es un ordenador dentro de otro?", "ruta": "/capitulos/dentro" },
+    { "n": 5, "titulo": "Escribir la receta", "pregunta": "¿Cómo meto mi programa?", "ruta": "/capitulos/receta" },
+    { "n": 6, "titulo": "Las capas", "pregunta": "¿Por qué tarda, si solo cambié una palabra?", "ruta": "/capitulos/capas" },
+    { "n": 7, "titulo": "Nombres, versiones y registros", "pregunta": "¿Qué versión es «latest»?", "ruta": "/capitulos/nombres" },
+    { "n": 8, "titulo": "Imágenes pequeñas", "pregunta": "¿Qué sobra dentro?", "ruta": "/capitulos/pequenas" }
+  ]
+}
