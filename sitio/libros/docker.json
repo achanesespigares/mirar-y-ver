@@ -1,7 +1,7 @@
 {
   "nombre": "Docker y Kubernetes",
   "lema": "cómo piensa un contenedor",
-  "resumen": "Docker mete un programa en una caja con todo lo que necesita, y Kubernetes la mantiene en marcha. Aquí se ve lo que pasa por dentro, con construcciones y arranques grabados de verdad. El libro se está escribiendo.",
+  "resumen": "Docker mete un programa en una caja con todo lo que necesita, y Kubernetes la mantiene en marcha. Aquí se ve lo que pasa por dentro, con construcciones y arranques grabados de verdad.",
   "partes": [
     { "titulo": "Qué es un contenedor", "capitulos": 4 },
     { "titulo": "Imágenes", "capitulos": 4 },
@@ -35,6 +35,8 @@
     { "n": 22, "titulo": "Una dirección que no cambia", "pregunta": "¿Con cuál de las tres hablo?", "ruta": "/capitulos/servicio" },
     { "n": 23, "titulo": "Actualizar sin parar", "pregunta": "¿Y si la versión nueva está rota?", "ruta": "/capitulos/actualizar" },
     { "n": 24, "titulo": "Ajustes, secretos y datos", "pregunta": "¿Un «Secret» es secreto?", "ruta": "/capitulos/guardar" },
-    { "n": 25, "titulo": "Entrar desde fuera", "pregunta": "¿Quién abre la puerta?", "ruta": "/capitulos/puerta" }
+    { "n": 25, "titulo": "Entrar desde fuera", "pregunta": "¿Quién abre la puerta?", "ruta": "/capitulos/puerta" },
+    { "n": 26, "titulo": "La academia, con Compose", "pregunta": "¿Arranca en cualquier ordenador?", "ruta": "/capitulos/con-compose" },
+    { "n": 27, "titulo": "La academia, en Kubernetes", "pregunta": "¿Aguanta si apago una parte?", "ruta": "/capitulos/con-kubernetes" }
   ]
 }
