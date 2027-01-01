@@ -35,6 +35,9 @@
     { "n": 21, "titulo": "Ola a ola", "pregunta": "¿Por dónde se sale antes?", "ruta": "/capitulos/ola" },
     { "n": 22, "titulo": "Hasta el fondo", "pregunta": "¿Queda algo por mirar?", "ruta": "/capitulos/fondo" },
     { "n": 23, "titulo": "El camino más corto", "pregunta": "¿Y si unas calles son más largas que otras?", "ruta": "/capitulos/camino" },
-    { "n": 24, "titulo": "Unirlo todo por menos", "pregunta": "¿Cuánto cable hace falta?", "ruta": "/capitulos/unir" }
+    { "n": 24, "titulo": "Unirlo todo por menos", "pregunta": "¿Cuánto cable hace falta?", "ruta": "/capitulos/unir" },
+    { "n": 25, "titulo": "Problemas difíciles de verdad", "pregunta": "¿Nadie sabe hacerlo deprisa?", "ruta": "/capitulos/dificil" },
+    { "n": 26, "titulo": "Casi lo mejor", "pregunta": "¿Y si me conformo con uno muy bueno?", "ruta": "/capitulos/casi" },
+    { "n": 27, "titulo": "Que decida el azar", "pregunta": "¿Y si lo echo a suertes?", "ruta": "/capitulos/azar" }
   ]
 }
