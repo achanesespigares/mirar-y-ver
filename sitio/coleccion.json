@@ -108,5 +108,10 @@
     "nombre": "Programar con IA",
     "web": "https://programar.antonychanes.com",
     "publicado": true
+  },
+  "algoritmos": {
+    "nombre": "Algoritmos",
+    "web": "https://algoritmos.antonychanes.com",
+    "publicado": true
   }
 }

@@ -20,7 +20,7 @@ import urllib.request
 from pathlib import Path
 
 LIBROS = ["c", "cpp", "rust", "go", "haskell", "python", "r", "julia", "mojo", "typescript", "matlab", "sage", "lean", "rattle", "sql"]
-APARTE = ["git", "ia", "programar", "ciberseguridad", "frontend", "docker", "librerias"]  # sin columna en el cuadro: salen en «Alrededor del código»
+APARTE = ["algoritmos", "git", "ia", "programar", "ciberseguridad", "frontend", "docker", "librerias"]  # sin columna en el cuadro: salen en «Alrededor del código»
 CLAVES = ["ejecutar", "memoria", "falta", "falla", "tipos", "a-la-vez", "probar", "otro-lenguaje"]
 TIPOS = {"m", "c", "e", "n", "p"}
 

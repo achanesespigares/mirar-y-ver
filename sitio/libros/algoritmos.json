@@ -1,0 +1,26 @@
+{
+  "nombre": "Algoritmos",
+  "lema": "cómo piensa un problema",
+  "resumen": "Un algoritmo es una manera de resolver un problema que no depende de la suerte. Aquí se ve cómo se encuentra: qué probar primero, cuántos pasos cuesta cada idea y cómo saber si te puedes fiar. Los programas son cortos, en Python, y se ejecutan en la misma página.",
+  "partes": [
+    { "titulo": "Antes de programar", "capitulos": 4 },
+    { "titulo": "Buscar y ordenar", "capitulos": 5 },
+    { "titulo": "Ideas que se repiten", "capitulos": 7 },
+    { "titulo": "Dónde guardar las cosas", "capitulos": 3 },
+    { "titulo": "Caminos y conexiones", "capitulos": 5 },
+    { "titulo": "Cuando no hay manera", "capitulos": 3 },
+    { "titulo": "Proyectos", "capitulos": 3 }
+  ],
+  "capitulos": [
+    { "n": 1, "titulo": "Qué me están pidiendo", "pregunta": "¿Y si contesto a otra pregunta?", "ruta": "/capitulos/pregunta" },
+    { "n": 2, "titulo": "Contar pasos", "pregunta": "¿Qué pasa con mil veces más datos?", "ruta": "/capitulos/pasos" },
+    { "n": 3, "titulo": "Probarlo todo", "pregunta": "¿Y si miro todos los casos, y ya está?", "ruta": "/capitulos/todo" },
+    { "n": 4, "titulo": "Por qué funciona siempre", "pregunta": "¿Cómo lo sé, si no puedo probarlo todo?", "ruta": "/capitulos/siempre" },
+    { "n": 5, "titulo": "Por mitades", "pregunta": "¿Cómo se encuentra uno entre un millón?", "ruta": "/capitulos/mitades" },
+    { "n": 6, "titulo": "Ordenar como ordenas las cartas", "pregunta": "¿Por qué tarda tanto?", "ruta": "/capitulos/cartas" },
+    { "n": 7, "titulo": "Ordenar mezclando", "pregunta": "¿Y si lo parto en dos?", "ruta": "/capitulos/mezcla" },
+    { "n": 8, "titulo": "Ordenar repartiendo", "pregunta": "¿Y si dejo que elija el azar?", "ruta": "/capitulos/reparte" },
+    { "n": 9, "titulo": "¿Se puede ir más deprisa?", "pregunta": "¿Hay un límite, o falta ingenio?", "ruta": "/capitulos/limite" },
+    { "n": 14, "titulo": "Elegir lo mejor cada vez", "pregunta": "¿Basta con ser goloso?", "ruta": "/capitulos/goloso" }
+  ]
+}

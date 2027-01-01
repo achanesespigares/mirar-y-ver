@@ -165,7 +165,7 @@ h3{font-size:18px;margin:0 0 12px}
 .alr .lema{margin:4px 0 14px;color:var(--vino);font:600 15px/1.3 Montserrat,sans-serif}
 .alr .res{margin:0 0 20px}
 .partes{list-style:none;margin:0;padding:16px 18px;border-radius:10px;background:var(--suave);display:grid;gap:11px}
-.partes li{display:grid;grid-template-columns:minmax(0,1fr) 122px;gap:12px;align-items:center;font-size:14px;line-height:1.3}
+.partes li{display:grid;grid-template-columns:minmax(0,1fr) 136px;gap:12px;align-items:center;font-size:14px;line-height:1.3}
 .partes li>span:last-child{display:flex;gap:4px}
 .partes i{width:16px;height:16px;border-radius:4px;border:1.5px solid var(--mute)}
 .partes i.ya{background:var(--vinof);border-color:var(--vinof)}
@@ -179,7 +179,7 @@ h3{font-size:18px;margin:0 0 12px}
 </style>
 <section id="alrededor"><div class="w">
 <h2>Alrededor del código</h2>
-<p class="lead">Siete libros de la colección no tienen columna en el cuadro. Seis sirven con cualquiera de los quince lenguajes. El séptimo es el volumen 2 de Python: sus librerías. Cada cuadradito es un capítulo, y los rellenos ya se pueden leer.</p>
+<p class="lead">Ocho libros de la colección no tienen columna en el cuadro. Siete sirven con cualquiera de los quince lenguajes. El octavo es el volumen 2 de Python: sus librerías. Cada cuadradito es un capítulo, y los rellenos ya se pueden leer.</p>
 <div class="alr" id="alr"></div>
 </div></section>
 
@@ -268,7 +268,7 @@ fetch('usos.json').then(r=>r.json()).then(d=>{
  estrecho.addEventListener('change',()=>abre(uso<0&&!estrecho.matches?0:uso));
 }).catch(()=>{DU.textContent='No se ha podido cargar la lista de usos.'});
 // alrededor del código: los libros sin columna en el cuadro, cada uno en su libros/<libro>.json
-const ALR=['git','ia','programar','ciberseguridad','frontend','docker','librerias'],AL=document.getElementById('alr');
+const ALR=['algoritmos','git','ia','programar','ciberseguridad','frontend','docker','librerias'],AL=document.getElementById('alr');
 function alrededor(s,d){
  const ya=new Set(d.capitulos.map(c=>c.n)),total=d.partes.reduce((a,p)=>a+p.capitulos,0);let n=0;
  return `<article${total>15?' class="ancho"':''}><h3><a href="${web(s)}">${esc(d.nombre)}</a></h3><p class="lema">${esc(d.lema)}</p><p class="res">${esc(d.resumen)}</p><ol class="partes">`+
