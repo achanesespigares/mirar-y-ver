@@ -1,0 +1,39 @@
+{
+  "nombre": "Programar con IA",
+  "lema": "cómo piensa un encargo",
+  "resumen": "Le pides un programa a una IA con una frase, y te lo hace. Aquí se ve qué pasa después: cómo saber si funciona, cómo arreglarlo y cómo dejarlo trabajando sin ti. Con lo que contestó de verdad un modelo abierto.",
+  "partes": [
+    { "titulo": "Empezar sin saber programar", "capitulos": 4 },
+    { "titulo": "Que no se caiga", "capitulos": 4 },
+    { "titulo": "Tu programa usa un modelo", "capitulos": 4 },
+    { "titulo": "Automatizaciones", "capitulos": 5 },
+    { "titulo": "Cuaderno vivo", "capitulos": 4 },
+    { "titulo": "Proyectos", "capitulos": 3 }
+  ],
+  "capitulos": [
+    { "n": 1, "titulo": "Programar sin mirar el código", "pregunta": "¿Qué es el vibe coding, y qué no?", "ruta": "/capitulos/mirar" },
+    { "n": 2, "titulo": "De una frase a una página", "pregunta": "¿Qué sale a la primera?", "ruta": "/capitulos/pagina" },
+    { "n": 3, "titulo": "Decir lo que quieres", "pregunta": "¿Por qué no es lo que pedí?", "ruta": "/capitulos/decir" },
+    { "n": 4, "titulo": "Cuando se rompe", "pregunta": "¿Lo pido otra vez, o lo miro?", "ruta": "/capitulos/romper" },
+    { "n": 5, "titulo": "El plan, antes que el código", "pregunta": "¿Qué escribo antes de pedir?", "ruta": "/capitulos/plan" },
+    { "n": 6, "titulo": "Pruebas que pasa una máquina", "pregunta": "¿Cómo sé que sigue funcionando?", "ruta": "/capitulos/pruebas" },
+    { "n": 7, "titulo": "Leer lo justo", "pregunta": "¿Qué parte tengo que entender?", "ruta": "/capitulos/leer" },
+    { "n": 8, "titulo": "Antes de enseñarlo al mundo", "pregunta": "¿Qué se me puede escapar?", "ruta": "/capitulos/ensenar" },
+    { "n": 9, "titulo": "Llamar a un modelo", "pregunta": "¿Cómo le pregunta mi programa?", "ruta": "/capitulos/llamar" },
+    { "n": 10, "titulo": "Que conteste con forma", "pregunta": "¿Y si necesito una tabla, no un texto?", "ruta": "/capitulos/forma" },
+    { "n": 11, "titulo": "Darle herramientas", "pregunta": "¿Cómo consulta mis datos?", "ruta": "/capitulos/herramientas" },
+    { "n": 12, "titulo": "Cuánto acierta y cuánto cuesta", "pregunta": "¿Me sale a cuenta?", "ruta": "/capitulos/cuenta" },
+    { "n": 13, "titulo": "Qué la pone en marcha", "pregunta": "¿A una hora, o cuando llega algo?", "ruta": "/capitulos/marcha" },
+    { "n": 14, "titulo": "El modelo propone, el código decide", "pregunta": "¿Qué puede hacer solo?", "ruta": "/capitulos/decide" },
+    { "n": 15, "titulo": "Pedir permiso a una persona", "pregunta": "¿Cuándo tiene que parar?", "ruta": "/capitulos/permiso" },
+    { "n": 16, "titulo": "Un agente con un encargo", "pregunta": "¿Quién elige el siguiente paso?", "ruta": "/capitulos/encargo" },
+    { "n": 17, "titulo": "Cuando falla de noche", "pregunta": "¿Cómo me entero?", "ruta": "/capitulos/noche" },
+    { "n": 18, "titulo": "Las herramientas de hoy", "pregunta": "¿Cuál uso para esto?", "ruta": "/capitulos/hoy" },
+    { "n": 19, "titulo": "Lo que dicen los estudios", "pregunta": "¿De dónde sale ese número?", "ruta": "/capitulos/estudios" },
+    { "n": 20, "titulo": "Tendencias, con su prueba", "pregunta": "¿Es verdad, o es publicidad?", "ruta": "/capitulos/tendencias" },
+    { "n": 21, "titulo": "Qué ha cambiado", "pregunta": "¿Qué ya no vale?", "ruta": "/capitulos/cambios" },
+    { "n": 22, "titulo": "Una aplicación para tu clase", "pregunta": "¿La puede usar otro?", "ruta": "/capitulos/clase" },
+    { "n": 23, "titulo": "Arreglar la que hizo otro", "pregunta": "¿Por dónde empiezo?", "ruta": "/capitulos/heredada" },
+    { "n": 24, "titulo": "La bandeja de una academia", "pregunta": "¿Qué contesta sola, y qué no?", "ruta": "/capitulos/bandeja" }
+  ]
+}

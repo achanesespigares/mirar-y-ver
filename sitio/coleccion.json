@@ -103,5 +103,10 @@
     "nombre": "Python · Las librerías",
     "web": "https://librerias.antonychanes.com",
     "publicado": true
+  },
+  "programar": {
+    "nombre": "Programar con IA",
+    "web": "https://programar.antonychanes.com",
+    "publicado": true
   }
 }
