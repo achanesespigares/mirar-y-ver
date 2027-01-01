@@ -27,6 +27,9 @@
     { "n": 13, "titulo": "Podar", "pregunta": "¿Para qué mirar ahí, si ya sé que no?", "ruta": "/capitulos/podar" },
     { "n": 14, "titulo": "Elegir lo mejor cada vez", "pregunta": "¿Basta con ser goloso?", "ruta": "/capitulos/goloso" },
     { "n": 15, "titulo": "No calcularlo dos veces", "pregunta": "¿Esto no lo había contestado ya?", "ruta": "/capitulos/memoria" },
-    { "n": 16, "titulo": "Rellenar la tabla", "pregunta": "¿Qué meto en la mochila?", "ruta": "/capitulos/tabla" }
+    { "n": 16, "titulo": "Rellenar la tabla", "pregunta": "¿Qué meto en la mochila?", "ruta": "/capitulos/tabla" },
+    { "n": 17, "titulo": "El último, o el primero", "pregunta": "¿A quién atiendo ahora?", "ruta": "/capitulos/pila" },
+    { "n": 18, "titulo": "Ir directo", "pregunta": "¿Cómo encuentro algo sin buscarlo?", "ruta": "/capitulos/cajones" },
+    { "n": 19, "titulo": "Siempre el más urgente", "pregunta": "¿Tengo que ordenarlos todos?", "ruta": "/capitulos/monton" }
   ]
 }
