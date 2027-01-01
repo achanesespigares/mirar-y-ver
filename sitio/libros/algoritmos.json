@@ -38,6 +38,9 @@
     { "n": 24, "titulo": "Unirlo todo por menos", "pregunta": "¿Cuánto cable hace falta?", "ruta": "/capitulos/unir" },
     { "n": 25, "titulo": "Problemas difíciles de verdad", "pregunta": "¿Nadie sabe hacerlo deprisa?", "ruta": "/capitulos/dificil" },
     { "n": 26, "titulo": "Casi lo mejor", "pregunta": "¿Y si me conformo con uno muy bueno?", "ruta": "/capitulos/casi" },
-    { "n": 27, "titulo": "Que decida el azar", "pregunta": "¿Y si lo echo a suertes?", "ruta": "/capitulos/azar" }
+    { "n": 27, "titulo": "Que decida el azar", "pregunta": "¿Y si lo echo a suertes?", "ruta": "/capitulos/azar" },
+    { "n": 28, "titulo": "El horario de una academia", "pregunta": "¿Cabe todo, y con cuál me quedo?", "ruta": "/capitulos/horario" },
+    { "n": 29, "titulo": "Un corrector ortográfico", "pregunta": "¿Qué querías escribir?", "ruta": "/capitulos/corrector" },
+    { "n": 30, "titulo": "El plano del metro", "pregunta": "¿Por dónde voy?", "ruta": "/capitulos/metro" }
   ]
 }
