@@ -30,6 +30,11 @@
     { "n": 16, "titulo": "Rellenar la tabla", "pregunta": "¿Qué meto en la mochila?", "ruta": "/capitulos/tabla" },
     { "n": 17, "titulo": "El último, o el primero", "pregunta": "¿A quién atiendo ahora?", "ruta": "/capitulos/pila" },
     { "n": 18, "titulo": "Ir directo", "pregunta": "¿Cómo encuentro algo sin buscarlo?", "ruta": "/capitulos/cajones" },
-    { "n": 19, "titulo": "Siempre el más urgente", "pregunta": "¿Tengo que ordenarlos todos?", "ruta": "/capitulos/monton" }
+    { "n": 19, "titulo": "Siempre el más urgente", "pregunta": "¿Tengo que ordenarlos todos?", "ruta": "/capitulos/monton" },
+    { "n": 20, "titulo": "Dibujar el problema", "pregunta": "¿Qué importa, y qué sobra?", "ruta": "/capitulos/dibujar" },
+    { "n": 21, "titulo": "Ola a ola", "pregunta": "¿Por dónde se sale antes?", "ruta": "/capitulos/ola" },
+    { "n": 22, "titulo": "Hasta el fondo", "pregunta": "¿Queda algo por mirar?", "ruta": "/capitulos/fondo" },
+    { "n": 23, "titulo": "El camino más corto", "pregunta": "¿Y si unas calles son más largas que otras?", "ruta": "/capitulos/camino" },
+    { "n": 24, "titulo": "Unirlo todo por menos", "pregunta": "¿Cuánto cable hace falta?", "ruta": "/capitulos/unir" }
   ]
 }
