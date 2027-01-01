@@ -21,6 +21,12 @@
     { "n": 7, "titulo": "Ordenar mezclando", "pregunta": "¿Y si lo parto en dos?", "ruta": "/capitulos/mezcla" },
     { "n": 8, "titulo": "Ordenar repartiendo", "pregunta": "¿Y si dejo que elija el azar?", "ruta": "/capitulos/reparte" },
     { "n": 9, "titulo": "¿Se puede ir más deprisa?", "pregunta": "¿Hay un límite, o falta ingenio?", "ruta": "/capitulos/limite" },
-    { "n": 14, "titulo": "Elegir lo mejor cada vez", "pregunta": "¿Basta con ser goloso?", "ruta": "/capitulos/goloso" }
+    { "n": 10, "titulo": "Partir y juntar", "pregunta": "¿Y si lo resuelvo en pequeño?", "ruta": "/capitulos/partir" },
+    { "n": 11, "titulo": "Dos dedos", "pregunta": "¿Hace falta volver a empezar?", "ruta": "/capitulos/dedos" },
+    { "n": 12, "titulo": "Volver atrás", "pregunta": "¿Cómo salgo de un callejón?", "ruta": "/capitulos/atras" },
+    { "n": 13, "titulo": "Podar", "pregunta": "¿Para qué mirar ahí, si ya sé que no?", "ruta": "/capitulos/podar" },
+    { "n": 14, "titulo": "Elegir lo mejor cada vez", "pregunta": "¿Basta con ser goloso?", "ruta": "/capitulos/goloso" },
+    { "n": 15, "titulo": "No calcularlo dos veces", "pregunta": "¿Esto no lo había contestado ya?", "ruta": "/capitulos/memoria" },
+    { "n": 16, "titulo": "Rellenar la tabla", "pregunta": "¿Qué meto en la mochila?", "ruta": "/capitulos/tabla" }
   ]
 }
